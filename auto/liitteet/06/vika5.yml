@@ -1,0 +1,17 @@
+---
+- name: Kolme vikaa peräkkäin
+  hosts: web
+  become: true
+  vars:
+    aukioloaika: arkisin kello 9-16
+  tasks:
+    - name: Asenna jq
+      ansible.builtin.apt:
+        name: jqq
+        state: present
+
+    - name: Kirjoita aukioloaika
+      ansible.builtin.copy:
+        content: "Asiakaspalvelu on auki {{ aukioloajat }}.\n"
+        dest: /var/www/html/tiedot/aukiolo.txt
+        mode: "0644"

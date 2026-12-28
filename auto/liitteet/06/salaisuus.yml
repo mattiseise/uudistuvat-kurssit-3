@@ -1,0 +1,25 @@
+---
+- name: Varastoliittymän asetukset
+  hosts: web
+  become: true
+  vars_files:
+    - salaisuudet.yml
+  tasks:
+    - name: Tee kansio asetuksille
+      ansible.builtin.file:
+        path: /etc/sukkasato
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+
+    - name: Kirjoita varastoliittymän tunnus ja salasana
+      ansible.builtin.copy:
+        content: |
+          kayttaja=varasto
+          salasana={{ varasto_salasana }}
+        dest: /etc/sukkasato/varasto.conf
+        owner: root
+        group: root
+        mode: "0600"
+      no_log: true

@@ -1,0 +1,37 @@
+---
+- name: Uusi asetus yhdelle palvelimelle kerrallaan
+  hosts: web
+  become: true
+  serial: 1
+  vars:
+    asetus: expires 1h
+  tasks:
+    - name: Vaihda asetus niin, että virhe perutaan
+      block:
+        - name: Kopioi uusi asetus
+          ansible.builtin.copy:
+            content: "{{ asetus }}\n"
+            dest: /etc/nginx/conf.d/valimuisti.conf
+            owner: root
+            group: root
+            mode: "0644"
+          register: kopio
+
+        - name: Tarkista nginxin asetukset
+          ansible.builtin.command: nginx -t
+          changed_when: false
+
+        - name: Lataa asetukset uudelleen
+          ansible.builtin.service:
+            name: nginx
+            state: reloaded
+          when: kopio is changed
+      rescue:
+        - name: Poista viallinen asetus
+          ansible.builtin.file:
+            path: /etc/nginx/conf.d/valimuisti.conf
+            state: absent
+
+        - name: Keskeytä työ ja kerro syy
+          ansible.builtin.fail:
+            msg: "Asetus oli viallinen, ja se poistettiin palvelimelta {{ inventory_hostname }}."

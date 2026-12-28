@@ -1,0 +1,77 @@
+---
+- name: Palvelimet arvioitavan tehtävän lähtötilaan
+  hosts: web
+  become: true
+  tasks:
+    - name: Asenna ohjelmat, jotka lähtötilassa ovat
+      ansible.builtin.apt:
+        name:
+          - nginx
+          - ncdu
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Poista harjoituksista jäänyt ohjelma
+      ansible.builtin.apt:
+        name: tree
+        state: absent
+
+    - name: Poista omien harjoitusten ja kampanjan jäljet
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: absent
+      loop:
+        - /etc/nginx/conf.d/sukkasato.conf
+        - /etc/nginx/conf.d/valimuisti.conf
+        - /etc/nginx/conf.d/kampanja.conf
+
+    - name: Kirjoita vanha etusivu
+      ansible.builtin.copy:
+        content: "<h1>Sukkasato</h1>\n<p>Kesän sukat ovat täällä.</p>\n"
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: "{{ '0600' if inventory_hostname == 'web2' else '0644' }}"
+
+    - name: Kirjoita kesäalen sivu vain ensimmäiselle palvelimelle
+      ansible.builtin.copy:
+        content: "<h1>Kesäale</h1>\n"
+        dest: /var/www/html/kesaale.html
+        owner: root
+        group: root
+        mode: "0644"
+      when: inventory_hostname == "web1"
+
+    - name: Luo kesän vanha tunnus vain toiselle palvelimelle
+      ansible.builtin.user:
+        name: kesa.testaaja
+        comment: Kesän testitunnus
+        state: present
+      when: inventory_hostname == "web2"
+
+    - name: Poista kampanjan tunnukset
+      ansible.builtin.user:
+        name: "{{ item }}"
+        state: absent
+      loop:
+        - nelli.nurja
+        - osmo.oikea
+
+    - name: Poista kampanjan tunnusten kotikansiot
+      ansible.builtin.file:
+        path: "/home/{{ item }}"
+        state: absent
+      loop:
+        - nelli.nurja
+        - osmo.oikea
+
+    - name: Poista kampanjan ryhmä
+      ansible.builtin.group:
+        name: kampanja
+        state: absent
+
+    - name: Käynnistä nginx uudelleen, jotta vanhat asetukset poistuvat
+      ansible.builtin.service:
+        name: nginx
+        state: restarted

@@ -1,0 +1,15 @@
+---
+- name: Huollon kirjaus
+  hosts: web
+  become: true
+  tasks:
+    - name: Kirjaa huoltoaika
+      ansible.builtin.shell: echo "Huolto torstaisin kello 18-21" >> /etc/sukkasato-huolto.txt
+
+    - name: Lue vapaa levytila
+      ansible.builtin.command: df -h /
+      register: levy
+
+    - name: Näytä vapaa levytila
+      ansible.builtin.debug:
+        msg: "{{ levy.stdout_lines[1] }}"

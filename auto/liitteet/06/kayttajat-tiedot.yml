@@ -1,0 +1,22 @@
+---
+ryhmat:
+  - kauppa-yllapito
+  - kauppa-raportit
+
+kayttajat:
+  - tunnus: sisu.silmukka
+    nimi: Sisu Silmukka
+    ryhma: kauppa-yllapito
+    tila: present
+  - tunnus: vanessa.varsi
+    nimi: Vanessa Varsi
+    ryhma: kauppa-yllapito
+    tila: present
+  - tunnus: kerttu.kutoja
+    nimi: Kerttu Kutoja
+    ryhma: kauppa-raportit
+    tila: present
+  - tunnus: roope.raita
+    nimi: Roope Raita
+    ryhma: kauppa-raportit
+    tila: present

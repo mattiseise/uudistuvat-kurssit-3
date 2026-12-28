@@ -1,0 +1,18 @@
+﻿PAINOTALON MITTAUSRAPORTTI
+Naukulan Paino (keksitty). Ohjelma mittasi luvut tiedostosta. Se ei arvioi, ovatko ne oikein.
+
+Tiedosto: virheellinen-lehtinen.pdf
+Sivuja: 1
+PDF-sivun koko: 148 x 210 millimetriä
+
+KUVAT
+Kuva 1, kuppi ja korvapuusti: 350 x 262 pikseliä, CMYK, 60 pikseliä tuumalla
+Kuva 2, neljä kissaa: 1600 x 709 pikseliä, RGB, 677 pikseliä tuumalla
+
+FONTIT
+Baloo2-Bold: mukana
+Nunito-Regular: mukana
+
+TEKSTI
+Lähimpänä PDF-sivun reunaa: "Kehräkuja 3, Naukula", kirjainten alareunasta 1,6 millimetriä
+Mustetta 10 pisteen tekstissä: 0, 0, 0, 100

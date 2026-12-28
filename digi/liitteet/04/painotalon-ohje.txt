@@ -1,0 +1,16 @@
+﻿PAINOTALON OHJE TEKIJÄLLE
+Naukulan Paino. Painotalo on keksitty, mutta vaatimukset ovat tavallisia.
+
+1. Koko: sivut valmiissa koossa, jokainen sivu erikseen. Etupuoli on sivu 1, takapuoli sivu 2.
+2. Leikkuuvara: 3 millimetriä joka reunalla. Taustan ja kuvan pitää jatkua leikkuuvaran ulkoreunaan asti.
+3. Turva-alue: tekstit ja logot vähintään 5 millimetrin päässä leikattavasta reunasta.
+4. Kuvat: vähintään 300 pikseliä tuumalla siinä koossa, jossa kuva painetaan.
+5. Värit: CMYK. Emme ota vastaan RGB-kuvia.
+6. Teksti, joka on alle 12 pistettä: pelkkä musta (0, 0, 0, 100). Oili on hyväksynyt tämän,
+   vaikka kahvilan tekstiväri on muuten yönsininen. Isompi teksti saa olla yönsinistä.
+   Vaalea teksti tummalla pohjalla: vähintään 10 pistettä ja lihavoitu.
+7. Fontit: mukana PDF-tiedostossa.
+8. Tiedosto: PDF/X-1a. Emme tarvitse leikkuumerkkejä.
+   Kun leikkuuvara on mukana, A5-esitteen PDF-sivu on 154 kertaa 216 millimetriä.
+
+Emme korjaa hintoja, kirjoitusvirheitä tai kuvia. Painamme sen, mitä lähetät.

@@ -1,0 +1,13 @@
+---
+- name: Apuohjelmat palvelimille
+  hosts: web
+  become: true
+  tasks:
+    - name: Asenna kaksi apuohjelmaa
+      ansible.builtin.apt:
+        name:
+          - tree
+          - ncdu
+        state: present
+        update_cache: true
+        cache_valid_time: 3600

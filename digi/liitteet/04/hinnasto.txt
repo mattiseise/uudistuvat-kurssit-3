@@ -1,0 +1,10 @@
+﻿Kissahetki, 45 minuuttia	7,00 €
+Kahvi	3,00 €
+Tee	3,00 €
+Vahdin maitokahvi	4,50 €
+Vanukkaan kaakao	4,00 €
+Korvapuusti	3,80 €
+Juustosarvi	4,20 €
+Päivän kakkupala	5,50 €
+Viiksipaketti: kissahetki, kahvi ja korvapuusti	12,50 €
+Avaimenperä	6,00 €

@@ -1,0 +1,9 @@
+---
+- name: Asenna tree
+  hosts: web
+  become: true
+  tasks:
+    - name: Asenna tree
+      ansible.builtin.apt:
+        name: tree
+       state: present

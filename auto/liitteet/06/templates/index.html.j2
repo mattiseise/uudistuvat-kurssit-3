@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <title>{{ otsikko }}</title>
+</head>
+<body>
+  <h1>{{ otsikko }}</h1>
+  <p>{{ tiedote }}</p>
+  <ul>
+{% for tuote in tuotteet %}
+    <li>{{ tuote.nimi }}: {{ tuote.hinta }} €</li>
+{% endfor %}
+  </ul>
+  <p>Tämän sivun lähetti {{ inventory_hostname }}.</p>
+</body>
+</html>

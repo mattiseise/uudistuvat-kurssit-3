@@ -1,0 +1,27 @@
+---
+- name: Verkkokaupan palvelimet kuntoon
+  hosts: web
+  become: true
+  tasks:
+    - name: Asenna nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Pidä nginx käynnissä
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+
+    - name: Kopioi väliaikainen etusivu
+      ansible.builtin.copy:
+        content: |
+          <h1>Sukkasato</h1>
+          <p>Kauppa avataan pian.</p>
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: "0644"

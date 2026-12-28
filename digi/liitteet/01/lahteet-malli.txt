@@ -1,0 +1,45 @@
+LÄHDELUETTELO
+
+Työ:
+Tekijä:
+Päivitetty:
+
+Täytä jokaisesta kuvasta neljä tietoa heti, kun lataat sen.
+Osoite on sen sivun osoite, jolla kuvan tekijä ja ehdot näkyvät.
+Omaan kuvaan kirjoitat osoitteen paikalle: oma kuva.
+
+ESIMERKKI (keksitty, poista tämä)
+Kuva: kissa_ikkunassa.jpg
+Tekijä: M. Esimerkki
+Osoite: https://kuvapankki.example/kuva/10234
+Käyttöehto: Saa muokata ja käyttää mainoksessa. Ei saa käyttää logossa. Ehdot luettu 14.3.2027.
+Mitä muutin: Irrotin kissan taustasta ja tummensin sitä.
+
+KUVA 1
+Kuva:
+Tekijä:
+Osoite:
+Käyttöehto:
+Mitä muutin:
+
+KUVA 2
+Kuva:
+Tekijä:
+Osoite:
+Käyttöehto:
+Mitä muutin:
+
+KUVA 3
+Kuva:
+Tekijä:
+Osoite:
+Käyttöehto:
+Mitä muutin:
+
+FONTIT
+Nimi:
+Osoite:
+Lisenssi:
+
+TEKOÄLY
+Mihin käytin sitä (yksi virke) tai: en käyttänyt.

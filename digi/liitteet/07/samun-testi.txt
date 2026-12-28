@@ -1,0 +1,11 @@
+SAMUN TESTI: PÖYTÄNUMERON TELINE, VERSIO 1
+
+Samu teki telineestä pahvimallin mallin mitoilla ja kokeili sitä keittiössä.
+Kahvila ja ihmiset on keksitty.
+
+"Kortti jäi jumiin, kun painoin sen rakoon. Teline kaatui, kun Nappi kosketti sitä
+tassulla. Toinen korva oli niin terävä, että siitä jäi naarmu käteen. Muuten tykkään!"
+
+Mitä testistä ei tiedetä:
+- Pahvi on eri materiaalia kuin muovi, joten paino ja pinnan liukkaus ovat erilaiset.
+- Kortteja kokeiltiin vain yhtä.
