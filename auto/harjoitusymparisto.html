@@ -102,6 +102,22 @@ td code,li code,p code,h1,h3{overflow-wrap:anywhere}.tiedosto{background:#fff;bo
 </table></div>
 <p>Toimistossa ja varastossa on Windows-koneita, joita hallitaan toimialueen kautta. Verkkokauppa toimii kahdella Linux-palvelimella. Kaksi palvelinta on siksi, että kauppa pysyy auki, vaikka toinen sammuu.</p>
 <p>Muutoksia saa tehdä asiakkaan koneisiin torstaisin kello 18–21. Harjoituskoneissa voit tehdä muutoksia milloin vain.</p>
+<h2>Missä suoritan komennon?</h2>
+<ul>
+<li><strong>Isäntäkone</strong> on tietokone, jolla avaat VirtualBoxin. Tee siinä vain isäntäkoneelle merkityt vaiheet.</li>
+<li><strong>Windowsin harjoituskone</strong> on oma ikkunansa. Kirjoita <code>hostname</code> ja <code>whoami</code> ennen kuin muutat asetuksia. Vertaa koneen nimeä ja tunnusta tehtävän ohjeeseen.</li>
+<li><strong>Linuxin ohjain</strong> lähettää komentoja palvelimille. Jos kirjaudut palvelimeen SSH:lla, tarkista nimi komennolla <code>hostname</code>. Palaa ohjaimeen komennolla <code>exit</code> ja tarkista nimi uudelleen.</li>
+</ul>
+<h2>Jos jäät jumiin</h2>
+<p>Useimmat viat selviävät ilman opettajaa. Etene tässä järjestyksessä:</p>
+<ol>
+<li>Lue ensimmäinen virheilmoitus kokonaan. Myöhemmät virheet johtuvat usein siitä.</li>
+<li>Tarkista koneen nimi ja tunnus komennoilla <code>hostname</code> ja <code>whoami</code>. Väärä ikkuna on tavallinen syy.</li>
+<li>Avaa harjoituksen mallivastaus. Tavallisimmat viat ja niiden korjaukset ovat siellä.</li>
+<li>Hae verkosta virheilmoituksen teksti lainausmerkeissä. Voit myös pyytää tekoälyä selittämään ilmoituksen. Poista tekstistä ensin salasanat, avaimet ja omat tietosi.</li>
+<li>Kopioi omat tiedostosi talteen, palaa edelliseen tilannevedokseen ja tee vaiheet uudelleen. Se on usein nopeampaa kuin sekaisin menneen koneen korjaaminen.</li>
+</ol>
+<p>Jos vika ei löydy puolessa tunnissa, kirjaa osio, kone, komento ja ensimmäinen virheilmoitus. Jatka sillä välin teksteistä ja kysymyksistä, joihin et tarvitse konetta. Lähetä muistiinpanosi opettajalle, kun tavoitat hänet.</p>
 <h2>Omat harjoituskoneesi</h2>
 <p>Koneet ovat virtuaalikoneita eli tietokoneita tietokoneesi sisällä. Kaikki muutokset tehdään niissä. <strong>Älä suorita muuttavia skriptejä omassa tai koulun koneessa.</strong></p>
 <div class="taulu" tabindex="0" role="region" aria-label="Taulukko"><table>
@@ -159,7 +175,7 @@ td code,li code,p code,h1,h3{overflow-wrap:anywhere}.tiedosto{background:#fff;bo
 </tr>
 </tbody>
 </table></div>
-<p><strong>Kaikki kuusi konetta eivät ole päällä yhtä aikaa.</strong> Windows-töissä käytät kolmea ensimmäistä ja Linux-töissä kolmea viimeistä. Moneen harjoitukseen riittää yksi tai kaksi konetta, ja harjoituksen alussa kerrotaan, mitkä niistä tarvitset. Tietokoneessasi pitää olla vähintään 16 gigatavua muistia ja noin 150 gigatavua vapaata levytilaa. Jos kone ei riitä, kysy opettajalta koulun konetta.</p>
+<p><strong>Kaikki kuusi konetta eivät ole päällä yhtä aikaa.</strong> Windows-töissä käytät kolmea ensimmäistä ja Linux-töissä kolmea viimeistä. Moneen harjoitukseen riittää yksi tai kaksi konetta, ja harjoituksen alussa kerrotaan, mitkä niistä tarvitset. Tietokoneessasi pitää olla vähintään 16 gigatavua muistia ja noin 150 gigatavua vapaata levytilaa. Jos kone ei riitä, tarvitset toisen koneen, esimerkiksi koulun koneen. Tekstit, videot ja kysymykset voit tehdä millä tahansa laitteella sillä välin, kun järjestät koneen.</p>
 <p>Skriptien listoissa on joskus myös <code>Client03</code>. Sellaista konetta ei ole. Sen avulla kokeilet, mitä skriptisi tekee, kun kone ei vastaa.</p>
 <div class="taulu" tabindex="0" role="region" aria-label="Taulukko"><table>
 <thead>
@@ -242,7 +258,7 @@ td code,li code,p code,h1,h3{overflow-wrap:anywhere}.tiedosto{background:#fff;bo
 </table></div>
 <p>Keksit salasanat itse ja säilytät ne salasanojen hallintaohjelmassa. Jokaisella tunnuksella on eri salasana. Yksi poikkeus on: Linux-koneiden <code>oppija</code> on sama kolmessa koneessa, koska <code>web1</code> ja <code>web2</code> ovat kopioita. Älä käytä sitä salasanaa missään muualla.</p>
 <h2>Tilannevedokset, joihin voit palata</h2>
-<p>Tilannevedos on tallennettu hetki, johon virtuaalikone voidaan palauttaa. Palauta kaikki kolme Windows-konetta aina samaan vedokseen, koska muuten toimialue ei tunnista työasemaa.</p>
+<p>Tilannevedos tallentaa virtuaalikoneen senhetkisen tilan. Ennen kuin palaat vedokseen, kopioi uudet skriptit, raportit ja muut työsi talteen virtuaalikoneen ulkopuolelle. Vedokseen palaaminen voi hävittää sen jälkeen tekemäsi työt. Kun palaat koko toimialueen yhteiseen vedokseen, sammuta työasemat ensin ja DC1 viimeisenä. Palauta kaikki kolme samaan vaiheeseen. Käynnistä DC1 ensin.</p>
 <div class="taulu" tabindex="0" role="region" aria-label="Taulukko"><table>
 <thead>
 <tr>
