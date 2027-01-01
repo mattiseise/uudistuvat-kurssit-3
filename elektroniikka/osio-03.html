@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><title>Mittaa ja etsi vika</title><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABgFBMVEWmaVOokFfeoFjtnzLk0m7ozpuzo5Pcbx/pWU8pHxKDMB+ZbCz/fwx7VSnYUEz3lTb3lznctpHg1sN/fwB5ZVV/f3+wXh3/Pz/yeyTDbUv2p1Hnm1H/8HRkJBS1VRTBPzrufSHwli3/qlXoWU/7mTn6xyr8wxv4p0vwiS4AAACpShZSJhD1m0P7x3IwFQqyUxfttypvNhb3uhiURhfwykn51k73tVYoDARmKRKROS2PRSzYditIGg3wpjT4uWT+9NjWlxi1Qzn75m/LaSf56s/XU0napyvqqBdyRSyLPBT11W0YCQHneyf60zZ2NibRTET3YFWRVzDQmiqxZC7KiBCtPTSnaRS0eBTqWVCzlm/76o1yRBOSVhP/f3+veC7NehT+8YhaMg5LNyluVEaQaUnCWxnJZhvOk1XpWU6SZzaziC7bpBjYtkvLuGz/AAA1IxioWC/QhDLUiUfVtpLp1bL9+eRURjSJWki8gxnERTz5V1H11oxMLSN/AABwKSOPZBrOzJidAAAAgHRSTlP///vk////8qX/9vYC/xdPoP//Av8CFwRQ/06vCtau/5kRA/7+///+/gD+/v7+///////////+//7///7+/////////////////////v/+//////7/////0v////8C/////////////0///////wH//////////////wj//wL//8EWZyYAAAcJSURBVHjajZeHe6LKGsbHkr57tp56T7n3CgIBERQVUAyosWtiX6Mxyab3Xnaz5V8/31hRk03e51FkmPc3XxkVEAM6WWVO9qY/OJ6tD9N7J8zqCfYieK0yzN6Qe3HxGYy9thEDVpmfppcHV5YRQre36EHGIkp+yRvdedM/YQLC/g8m/+L7m4+gzaSyNOo20OYX/nRm5vcu4QMmoJPVz8Ph5xU2wwcCPPvFGPJ/ym9+5AN8IJ9H/TQ+r56gz4w5fgx2JC+sJRHmssqQ/+Y0wHrPRGUwfXma+YyYveWRUPNWV5igoyLP8/n+IGJZPqQGaTormgJb3mPQr6PdM1CY4iiKoktsINMjLIZ4PnkBoxwdVM29+BXtjVZaLYiiKLNiIRhV2W89ACtGOcpSEFlWZs3V3UPTowAlhCYvJ+ubPA8Z96pg/M5BWTIzqF5/z5s7PI3G9t+nzQWst5OZDM+GupMNVQ5NnmYyk7EJy7eh/YTGNsunretYLLZww/OZ0y25O1gJ1aGJfGbyOjYMcIwDHLcLALh+nzkNbNb7gK2FyQzPf4xdx5DyFECZAMLC2xt+5rI/2VCvrjf5mcmFhatb4ykArIYJsYm3bxq9gi+Ku1CW2PXCVT3veArgmK3H2nWc2B9EqxTewGDs6k3SeBqwmEKXV1cT9X110LAlpWS9fHNZTyqOpwGOxVlvab+giuaLindePSvIo/6HAZCye97tlk07Zlkpbc/Pp4zl5wEcSgkIrGKoWIpRMZYUa3DenR+f+RjgnN6JyjeWY7v9fsJ+XLe8ZCkq2FSeBVh2GGfJEkFkRbFG2iNdHTTPg6lvzwJU2P0Dq/V8be28KJADxYstd1JdegqwZNzW7VKxWoykpVwOfE5nF+Ahfb6I5aP66YcAY+t4ZT0SWY/cFSPkiDwk6UsXjlHlccBS4Xh9fQUU8flqR/YRgBOUO2itW4byMAMq+2lYfWVixUc6SaGWBk/P2BdZFSL25NKDgMq+SxMiePn2gvqRzzkOyB3oAmlPLj4AqFjWJSmdXk93IxZ037C3o2JNSJBH+XGAgdZJMhKRfP2cdfIhgND0eDzkQf/fAfXrtyJBn7Bd6HZOt+XG7OCt6kAQvP+MAFS7T8j5fNIh7J1DXD2nM1HMjfs9zvKax5OIHyFjCFCx2PGu8x+lIYiy0I7do+dMzv5HvQqAssdnMcwAtV06IQ4Hj6ecaAOEMomDBWlaHOvw8DABZjcMlvVEXDUBKhafB2ddBIuTLOtObIxbpYF8El5B8gu2eE3XE2triURnP3UAynF7z+g66QFv+U7wS6Z2jCgHkd5Va/p31AdU9o88eK+XdTJxGBckqTMRigpllUgIJh7XNC2hCbhDTlxjoXjXnO0BDEu6nIBhoVY+jJPYjr2SED9ofX/Z2Nhge9oQG81mtXYHFYBMhZZqdACqL7EmkB5NOMJeXMxi63tjg4X7lAAfAoFXllkWPvEwloFbjw1vVU+Q5JyCAUsvSdsaVFry5bD34HsDW/kQK4qplBdrHgQHfJJKiWyID+A/3kZVF+YUDJgjyzUbLppQrIkhfHskih3XsLxtAEAxBdYIye5iAwBGSytKUFq92r4xAjNMdnc0/6hS7AwryjUMmJ2D1RO1Bh8IiSkvuErRbXeXMRWNRoOgbDaLDztTU9ttLLydeUNso8miJdXiI2FxiEjEbnDAnB3wZWma6EijCILjuic0KBvcgUlASH5BL48lvboRgDs4+CvZie7AgtmesS/K76e4/meKAxpNA4M9TSKJgNQzvPfMvb0dDdIcvorncn6XizIjeiculyvcg6kb90hvQm/ZUsm9Q3PW8MDkSg/mjYRDdedoF+zlPWrCHaQMcXNgdg38FDUI+mFpFCVurYRRU+TFIE1QYE6nB0FrxFPSqAvW5eJQki9gFwa42otS4aHkHxeVLNxTHMpswXSO4MKdkNugiWcROHY3zHHI4uqk3B2E2uFQnuHXgqEwuFDbH57wExTunv/+uX5C84phOCAbvPnTvY7hDPyDAnLUaC443a5SyTBN2NBrUwLYMlR+7dyL7/EHveVKnV2qaQQtJ/008Rr98VC/ud6YN7khFloXXFvWVoFl1TYJSh6U8xRNvEJ/WscJ0Mn+olwLnh9kGf8iyfmtXao7QfIHZZYjbC8Q80fHzw1/dzjTSdgVtu7u7sJGD5vWinpDVu0Vg/7P/Ae2rQtv/UebjxlweXAdvtA0AKKv4aHrxc//s1HU7i7sfcpP0I8gaHptjTad0dlsdF7+68+v7xDzjvllFjKUvedQOwIj8E8GPUagzSfZqamge45hvuJH3xcMZMGV8iEvgVOku/rRJoIAprJ//4Kt+OEbDq9sGmUVRbr3m/VjAk5h6je8fgeA9fOr1zZKlNu2pwFT//3tHfO1/fj/L48h5QMGhAd9AAAAAElFTkSuQmCC"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}:root{color-scheme:light;--bg:#fff;--fg:#1d2528;--m:#566468;--l:#d5dcdd;--a:#9c1f18;--s:#f5e3e1;--w:#fff1dc;--wl:#b4520e}
+
+:root[data-theme=dark]{--bg:#15191a;--fg:#e7ecec;--m:#a3b0b2;--l:#364143;--a:#7fd0d8;--s:#1e2829;--w:#3a2913;--wl:#f0a860}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,sans-serif}main,header{max-width:46rem;margin:auto;padding:1.5rem 1.1rem}
+header p{color:var(--m)}a{color:var(--a)}section{border-top:4px solid var(--a);padding-top:1rem;margin-bottom:5rem}h1{font-size:clamp(1.5rem,7vw,2rem);line-height:1.2}h2{font-size:1.4rem;line-height:1.3;margin-top:3rem}
+li{margin:.45rem 0}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:1rem}th,td{text-align:left;vertical-align:top;padding:.5rem .7rem;border-bottom:1px solid var(--l)}
+pre{background:var(--s);padding:1rem;overflow-x:auto;border-radius:8px;font-size:.9rem}code{font-family:ui-monospace,monospace}figure{margin:1.5rem 0}figure svg{width:100%;height:auto;display:block;font-family:system-ui,sans-serif}figcaption{color:var(--m);font-size:.95rem;margin-top:.4rem}
+details{border:1px solid var(--l);border-radius:8px;padding:.7rem 1rem;margin:1rem 0}summary{cursor:pointer;font-weight:600;color:var(--a)}.vahv{background:var(--w);border-left:5px solid var(--wl);padding:.8rem 1rem;border-radius:4px}
+fieldset{border:1px solid var(--l);border-radius:8px;margin:1rem 0;padding:.6rem 1rem;min-width:0}legend{font-weight:600}label{display:block;padding:.4rem 0;cursor:pointer}.palaute{background:var(--s);padding:.6rem .8rem;border-radius:6px}.vt.vt{display:inline-flex;margin:0;align-items:center;gap:6px;border:2px solid #141527;border-radius:99px;padding:3px 11px 3px 7px;font-size:.86rem;line-height:1.3;font-weight:500;color:#141527!important;background:#fff;text-align:left}.vt.vt b{display:inline;font:inherit;font-weight:700;color:inherit!important}.vt svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.vt.vt-arvioidaan{background:#ffd23f}.vt.vt-loppuun{background:#8be0b3}.vt-kertaus{border-style:dashed}
+.vt-rivi{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0}.vt-laatikko{background:#fff;border-radius:20px;padding:18px 22px;margin:18px 0}.vt-laatikko h2,.vt-laatikko h3{font-size:1.1rem;margin:0 0 12px}.vt-laatikko.vt-lista{padding:18px 22px;margin:18px 0}.vt-laatikko>p{margin:0}.vt-lista.vt-lista{list-style:none;padding:0;margin:0;display:grid;gap:16px}.vt-lista li{margin:0;padding:0}.vt-lista.vt-lista p{margin:6px 0 0}.vt-lista.vt-lista .vt-missa{font-size:.94rem;opacity:.85;margin-top:2px}.vt-pieni{margin:14px 0 18px}.vt-pieni summary{cursor:pointer;font-weight:700}.vt-pieni[open] summary{margin-bottom:12px}.vt-pieni[open] .vt-rivi{display:none}
+.vt-taulu{position:relative;overflow-x:auto;background:#fff;border-radius:20px;padding:6px 12px}.vt-taulu table{border-collapse:collapse;width:100%;min-width:820px;font-size:.92rem}.vt-taulu th,.vt-taulu td{padding:8px;border-bottom:1px solid #e6ddd6;text-align:left;vertical-align:middle;color:#141527;background:none}.vt-taulu td:first-child{min-width:230px}.vt-taulu td+td,.vt-taulu thead th+th{text-align:center}.vt-taulu tr.vt-osio th{padding-top:18px;font-size:1rem}.vt-taulu .vt{padding:3px;border-radius:50%}.vt-taulu .vt svg{width:20px;height:20px}.vt-piilo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vt-selitys{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:14px 0}</style></head><body><header><h1>Mittaa ja etsi vika</h1><p><a href="index.html">Takaisin kurssin etusivulle</a></p><aside class="vahv"><strong>Kurssi on työn alla.</strong> Ohjeita ei ole vielä kokeiltu oikeilla laitteilla. Asiantuntija ei ole tarkistanut turvallisuusohjeita, kuten virran irrottamista ja akkujen käsittelyä, joten ne ovat vahvistamatta. Ohjeita ei anneta opiskelijoille ennen tarkistusta.</aside><ol><li><a href="#01-mittari-nayttaa">Mittari näyttää, mitä silmä ei näe</a>, 2 tuntia 25 minuuttia</li><li><a href="#02-piippaus-ja-vastus">Piippaus kertoo ehjästä reitistä</a>, 2 tuntia 25 minuuttia</li><li><a href="#03-seuraa-jannitetta">Seuraa jännitettä valon läpi</a>, 2 tuntia 30 minuuttia</li><li><a href="#04-puolita-ja-loyda">Puolita reitti ja löydä vika</a>, 2 tuntia 50 minuuttia</li><li><a href="#05-arvioitava-kolme-vikaa">02 Arvioitava tehtävä: Kolme vikaa piirissä</a>, 3 tuntia</li></ol></header><main><section id="01-mittari-nayttaa"><h1 id="01-mittari-nayttaa-mittari-näyttää-mitä-silmä-ei-näe">Mittari näyttää, mitä silmä ei näe</h1>
+<h2 id="01-mittari-nayttaa-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 25 minuuttia. <strong>Tarvitset:</strong> yleismittarin ja sen mittausjohdot, vähintään kolme eri-ikäistä sormiparistoa, Arduinon, USB-johdon, koekytkentälevyn, kaksi hyppylankaa ja teippiä.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> kytkeä mittausjohdot oikein, mitata jännitteen ja päättää tuloksen perusteella, kelpaako paristo.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Turvalliset työtavat</b> kertausta</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><p>Opiskelija käyttää huoltotöissä tarvittavia työkaluja, -menetelmiä ja mittauslaitteita.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Kolme vikaa piirissä.</p></li><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Turvalliset työtavat</b> kertausta</span><p>Opiskelija varmistaa turvalliset ja ergonomiset työtavat.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Turvallinen huoltopiste. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><p>Opiskelija opastaa ja tukee asiakasta laitteen käytössä.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut mittaamisen, oikosulun välttämisen ja virran irrottamisen ohjeita.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: kolme reikää ja yksi valitsin</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: tunne oma mittarisi</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Lue: jännite mitataan kahden pisteen väliltä</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: paristojen lajittelu</td>
+<td>45 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: mittaa Arduinon viisi volttia</td>
+<td>30 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: kerro, miksi kaukosäädin ei toimi</td>
+<td>26 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> paristot on lajiteltu mittauksen perusteella ja osaat kytkeä mittarin ilman ohjetta.</p>
+<h2 id="01-mittari-nayttaa-kolme-reikää-ja-yksi-valitsin">Kolme reikää ja yksi valitsin</h2>
+<p>Maija sanoo, että hänen kaukosäätimensä on rikki. Paristot ovat "ihan uudet". Ovatko ne? Niitä ei voi tietää katsomalla. Tarvitset laitteen, joka kertoo, mitä johdossa tai paristossa oikeasti tapahtuu.</p>
+<p><strong>Yleismittari</strong> on monta mittaria samassa kotelossa. Keskellä oleva valitsin kertoo, mitä mitataan. Tällä kurssilla tarvitset kolmea kohtaa.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Merkki</th>
+<th>Mitä se mittaa</th>
+<th>Milloin käytät sitä</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V ja suora viiva</td>
+<td>Tasajännite: paristot, Arduino ja laitteiden sisäosat</td>
+<td>Virta on päällä</td>
+</tr>
+<tr class="even">
+<td>Ω</td>
+<td>Vastus: kuinka paljon osa hidastaa virtaa</td>
+<td>Virta on pois</td>
+</tr>
+<tr class="odd">
+<td>Kaiutin tai ääniaallot</td>
+<td>Piippaus: onko reitti ehjä?</td>
+<td>Virta on pois</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mittarissa on myös V, jonka vieressä on aaltoviiva. Se on pistorasian vaihtojännitettä varten, etkä käytä sitä kurssilla lainkaan. <strong>Pistorasiaa, jatkojohtoa tai virtalähteen sisäosia ei mitata.</strong> Niihin tarvitaan sähköalan ammattilainen.</p>
+<p>Johdoille on alareunassa kolme tai neljä reikää. Musta johto menee aina reikään <strong>COM</strong>. Punainen menee reikään, jonka vieressä ovat merkit V ja Ω. Loput reiät on merkitty kirjaimella A. Ne ovat virran mittaamista varten, ja ne jätetään tyhjiksi.</p>
+<p>Syy on tärkeä. Kun punainen johto on A-reiässä, mittari päästää virran lävitseen lähes esteettä. Jos silloin kosketat pariston kumpaakin päätä, syntyy oikosulku. Mittarin sulake palaa, ja paristo kuumenee. Mittari näyttää sen jälkeen nollaa, vaikka jännitettä olisi, ja seuraava käyttäjä luulee ehjää laitetta rikkinäiseksi.</p>
+<p>Ennen jokaista mittausta katsot siis kaksi asiaa: missä reiässä punainen johto on, ja mihin valitsin osoittaa. Siihen kuluu kaksi sekuntia. Useimmat mittausvirheet löytyvät juuri niistä eivätkä laitteesta, jota mitataan.</p>
+<h2 id="01-mittari-nayttaa-harjoitus-tunne-oma-mittarisi">Harjoitus: Tunne oma mittarisi</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Mittareita on monta mallia, joten etsit merkit omastasi.</p>
+<figure><svg viewBox="0 0 860 500" role="img" aria-label="Yleismittarin piirros. Ylhäällä on ruutu, keskellä valitsin ja alhaalla kolme reikää. Musta johto on reiässä COM ja punainen reiässä V ja ohmi. A-reikä on peitetty."><rect width="860" height="500" rx="12" fill="#f7f5ef"/><rect x="290" y="20" width="280" height="460" rx="26" fill="#f2b632"/><rect x="306" y="36" width="248" height="428" rx="16" fill="#2b3438"/><rect x="330" y="56" width="200" height="74" rx="6" fill="#cfd8c4"/><text x="516" y="110" text-anchor="end" font-size="46" font-family="ui-monospace,monospace" fill="#1b241d">1.57</text><text x="344" y="76" font-size="14" fill="#1b241d">V</text><circle cx="430" cy="258" r="56" fill="#111" stroke="#8a9499" stroke-width="3"/><path d="M430 258 L388 222" stroke="#fff" stroke-width="9" stroke-linecap="round"/><text x="430" y="178" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">OFF</text><text x="352" y="206" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">V ⎓</text><text x="508" y="206" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">V ~</text><text x="346" y="296" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Ω</text><text x="430" y="346" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">A</text><text x="512" y="296" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">•)))</text><text x="352" y="386" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">COM</text><circle cx="352" cy="416" r="19" fill="#000" stroke="#aab" stroke-width="3"/><circle cx="352" cy="416" r="13" fill="#111" stroke="#fff" stroke-width="2"/><text x="430" y="386" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">V Ω</text><circle cx="430" cy="416" r="19" fill="#000" stroke="#aab" stroke-width="3"/><circle cx="430" cy="416" r="13" fill="#c62828" stroke="#fff" stroke-width="2"/><text x="508" y="386" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">A</text><circle cx="508" cy="416" r="19" fill="#000" stroke="#aab" stroke-width="3"/><rect x="480" y="404" width="56" height="24" fill="#e9dfb8"/><path d="M352 416 C352 500 170 500 120 440" fill="none" stroke="#111" stroke-width="7"/><path d="M430 416 C430 510 690 510 740 440" fill="none" stroke="#c62828" stroke-width="7"/><path d="M276 201 L330 202" stroke="#444" stroke-width="1.5"/><text x="270" y="206" text-anchor="end" font-size="16" font-weight="700" fill="#222">Tasajännite</text><text x="270" y="226" text-anchor="end" font-size="16" font-weight="400" fill="#222">paristo ja Arduino</text><path d="M276 285 L326 286" stroke="#444" stroke-width="1.5"/><text x="270" y="290" text-anchor="end" font-size="16" font-weight="700" fill="#222">Vastus</text><path d="M584 285 L540 286" stroke="#444" stroke-width="1.5"/><text x="590" y="290" text-anchor="start" font-size="16" font-weight="700" fill="#222">Piippaus</text><path d="M584 201 L536 202" stroke="#444" stroke-width="1.5"/><text x="590" y="206" text-anchor="start" font-size="16" font-weight="700" fill="#222">Vaihtojännite</text><text x="590" y="226" text-anchor="start" font-size="16" font-weight="400" fill="#222">ei käytetä</text><path d="M584 405 L542 410" stroke="#444" stroke-width="1.5"/><text x="590" y="410" text-anchor="start" font-size="16" font-weight="700" fill="#222">Virta</text><text x="590" y="430" text-anchor="start" font-size="16" font-weight="400" fill="#222">reikä peitetty</text><path d="M276 395 L328 408" stroke="#444" stroke-width="1.5"/><text x="270" y="400" text-anchor="end" font-size="16" font-weight="700" fill="#222">Musta johto</text></svg><figcaption>Esimerkki. Oman mittarisi merkit voivat olla eri paikoissa.</figcaption></figure>
+
+<ol type="1">
+<li>Katso johdot koko matkalta. Jos kuori on haljennut tai kärki heiluu, vaihda johto.</li>
+<li>Ota mittarista kuva. Kirjoita kuvaan, missä ovat tasajännite, vastus, piippaus, COM ja punaisen johdon reikä.</li>
+<li>Peitä A-reiät teipillä, jos opettaja antaa luvan. Silloin johto ei mene niihin vahingossa.</li>
+<li>Käännä valitsin tasajännitteelle. Onko siinä useita lukuja, kuten 2, 20 ja 200? Silloin valitset asteikon itse. Jos lukuja ei ole, mittari valitsee sen puolestasi.</li>
+<li>Valitse piippaus ja kosketa kärkiä yhteen. Kuuluuko ääni?</li>
+<li>Irrota kärjet toisistaan. Mitä ruudussa lukee nyt? Tavallisesti siinä on OL tai pelkkä 1 vasemmassa reunassa. Se tarkoittaa, ettei reittiä löydy.</li>
+<li>Käännä valitsin lopuksi asentoon OFF, jotta mittarin oma paristo säästyy.</li>
+</ol>
+<p><strong>Valmis, kun</strong> kuvassa on viisi merkintää ja mittari piippaa, kun kärjet koskettavat toisiaan.</p>
+<p><strong>Jos se ei toimi</strong></p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä näet</th>
+<th>Katso tätä</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ruutu on tyhjä tai himmeä</td>
+<td>Mittarin oma paristo on lopussa. Kerro opettajalle.</td>
+</tr>
+<tr class="even">
+<td>Ääntä ei kuulu, mutta luku on lähellä nollaa</td>
+<td>Piippaus voi vaatia vielä yhden napin painamisen. Katso mittarin ohjetta.</td>
+</tr>
+<tr class="odd">
+<td>Kärjet yhdessä, silti OL</td>
+<td>Johto on väärässä reiässä tai poikki.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="01-mittari-nayttaa-jännite-mitataan-kahden-pisteen-väliltä">Jännite mitataan kahden pisteen väliltä</h2>
+<p>Jännite on aina ero kahden pisteen välillä. Siksi mittarissa on kaksi kärkeä, ja siksi yhteen kohtaan koskeminen ei kerro mitään. Voit ajatella portaita. Et voi kysyä, kuinka korkealla kolmas askelma on, ellet kerro, mistä mittaat: lattiasta vai kellarista.</p>
+<p>Musta kärki on lattia. Se laitetaan pariston miinukseen tai laitteen maahan. Punainen kärki menee siihen kohtaan, josta haluat tietää. Jos kärjet ovat väärin päin, luvun eteen tulee miinusmerkki. Mikään ei mene rikki. Käännät vain kärjet.</p>
+<p>Jos valitset asteikon itse, ota seuraava luku, joka on suurempi kuin odotettu tulos. Sormiparistolle riittää 2 ja Arduinolle 20. Liian pieni asteikko näyttää, ettei luku mahdu ruutuun. Liian suuri jättää pois desimaaleja.</p>
+<p>Mieti tulos <strong>ennen</strong> mittaamista. Jos odotat puoltatoista volttia ja mittari näyttää 0,02, huomaat heti, että jokin on vialla: paristo, kosketus tai valitsin. Jos et odottanut mitään, kirjoitat väärän luvun ylös ja jatkat eteenpäin.</p>
+<p>Uudessa tavallisessa sormiparistossa on hieman yli 1,5 volttia. Ladattavassa on täytenäkin vähemmän, noin 1,2–1,4 volttia, joten se voi näyttää huonolta ja olla aivan kunnossa. Katso siis aina ensin, kumpi sinulla on kädessä.</p>
+<p>Mittari kertoo pariston jännitteen levossa. Se ei kerro, jaksaako paristo tehdä töitä. Väsynyt paristo voi näyttää 1,4 volttia pöydällä, mutta jännite romahtaa, kun laite käynnistyy. Sama ihminen voi seistä hyvin paikallaan ja silti väsyä ensimmäisessä mäessä. Siksi laite, joka sammuu heti käynnistyttyään, voi yhä kärsiä paristosta, vaikka mittaus näytti melkein hyvältä.</p>
+<h2 id="01-mittari-nayttaa-harjoitus-paristojen-lajittelu">Harjoitus: Paristojen lajittelu</h2>
+<p>Aikaa kuluu noin 45 minuuttia. Pajan laatikossa on paristoja, joiden ikää kukaan ei tiedä. Lajittelet ne.</p>
+<p>Tarkasta paristot ensin silmällä. Vuotavaan paristoon ei kosketa paljain käsin. Siinä on valkoista jauhetta tai kosteutta. Laita se sivuun ja kerro opettajalle.</p>
+<ol type="1">
+<li>Musta johto reikään COM, punainen reikään V. Valitsin tasajännitteelle.</li>
+<li>Numeroi paristot teipillä. Kirjoita jokaisesta, onko se tavallinen vai ladattava.</li>
+<li>Kirjoita arvaus: montako volttia?</li>
+<li>Laske paristo pöydälle. Paina musta kärki litteään päähän ja punainen nystyrään. Pidä kiinni kärkien muovista.</li>
+<li>Odota, että luku pysyy paikallaan. Kirjaa se.</li>
+<li>Käännä kärjet toisin päin. Kirjaa, mitä luvulle tapahtui.</li>
+<li>Mittaa ensimmäinen paristo lopuksi uudelleen. Jos tulos on sama, voit luottaa myös muihin.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Paristo</th>
+<th>Tavallinen vai ladattava?</th>
+<th>Arvaus, volttia</th>
+<th>Mitattu, volttia</th>
+<th>Päätös</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Käytä päätökseen tätä rajaa: tavallinen paristo, jossa on vähintään 1,45 volttia, menee käyttöön. Jos luku on 1,3–1,45, paristo sopii kelloon tai kaukosäätimeen. Sitä pienempi menee paristojen keräykseen. Raja on Pajan nyrkkisääntö, ei virallinen arvo.</p>
+<p><strong>Valmis, kun</strong> jokaisella paristolla on tulos ja päätös, ja ensimmäisen pariston tulos on sama kahdesti.</p>
+<details><summary>Mallivastaus</summary>
+<p>Esimerkki: paristo 1, tavallinen, arvaus 1,5, mitattu 1,58: käyttöön. Paristo 2, tavallinen, arvaus 1,5, mitattu 1,12: keräykseen. Paristo 3, ladattava, arvaus 1,2, mitattu 1,31: käyttöön, koska ladattavan raja on toinen.</p>
+<p>Kun kärjet käännetään, luku on sama mutta sen edessä on miinus.</p>
+</details>
+
+<h2 id="01-mittari-nayttaa-harjoitus-mittaa-arduinon-viisi-volttia">Harjoitus: Mittaa Arduinon viisi volttia</h2>
+<p>Aikaa kuluu noin 30 minuuttia. Kärjet eivät mahdu Arduinon liittimiin, joten jatkat niitä hyppylangoilla. Samaa tapaa käytät koko osion ajan.</p>
+<ol type="1">
+<li>Irrota USB-johto. Koekytkentälevyllä ei ole muita osia.</li>
+<li>Vie lanka Arduinon liittimestä <strong>5V</strong> reikään a5 ja toinen liittimestä <strong>GND</strong> reikään a25. Langat ovat kaukana toisistaan tarkoituksella. Jos ne koskettavat, syntyy oikosulku.</li>
+<li>Kirjoita arvaus tuloksesta.</li>
+<li>Aseta mittari tasajännitteelle ja kytke USB-johto.</li>
+<li>Paina musta kärki varovasti reiän a25 langan metalliin ja punainen reiän a5 langan metalliin. Jos metallia ei näy, nosta lankaa vähän.</li>
+<li>Kirjaa tulos.</li>
+<li>Siirrä USB-johto pois. Siirrä lanka liittimestä 5V liittimeen <strong>3.3V</strong> ja toista mittaus.</li>
+</ol>
+<p><strong>Valmis, kun</strong> sinulla on kaksi tulosta ja tiedät, kuinka kaukana ne ovat liittimien nimistä.</p>
+<details><summary>Mallivastaus</summary>
+<p>Liittimessä 5V on usein noin 4,7–5,2 volttia. USB-johto ja tietokone vaikuttavat tulokseen. Liittimessä 3.3V luku on lähellä 3,3:a. Jos tulos on nolla, katso USB-johto, langat ja valitsin.</p>
+</details>
+
+<h2 id="01-mittari-nayttaa-harjoitus-kerro-miksi-kaukosäädin-ei-toimi">Harjoitus: Kerro, miksi kaukosäädin ei toimi</h2>
+<p>Aikaa kuluu noin 26 minuuttia. Maijan kaukosäätimessä on kaksi tavallista paristoa. Mittasit niistä 1,57 ja 1,08 volttia.</p>
+<ol type="1">
+<li>Päättele, mitä on tapahtunut. Ovatko paristot yhtä vanhoja?</li>
+<li>Maija ehdottaa, että vain huonompi vaihdetaan. Mitä vastaat?</li>
+<li>Kirjoita Maijalle viesti, jossa on enintään viisi virkettä. Kerro tulos, syy ja mitä hän tekee. Selitä voltti niin, ettei sanaa tarvitse tuntea ennestään.</li>
+</ol>
+<p><strong>Valmis, kun</strong> viestissä on tulos, syy ja ohje, ja olet lukenut sen ääneen.</p>
+<details><summary>Mallivastaus</summary>
+<p>"Hei Maija! Mittasin paristot. Toinen on lähes uusi, mutta toinen on tyhjentynyt, ja kaukosäädin tarvitsee molemmat. Vaihda molemmat samalla kertaa, koska vanha paristo kuluttaa myös uutta. Vie vanhat paristojen keräykseen, esimerkiksi kauppaan. Kokeile sen jälkeen kaukosäädintä, ja kerro minulle, jos se ei vieläkään toimi."</p>
+</details>
+
+<h2 id="01-mittari-nayttaa-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="1"><legend>Punainen johto on A-reiässä, ja kosketat pariston kumpaakin päätä. Mitä tapahtuu?</legend><label><input type="radio" name="01-mittari-nayttaa0" value="0"> Mittari näyttää pariston virran oikein</label><label><input type="radio" name="01-mittari-nayttaa0" value="1"> Syntyy oikosulku, ja mittarin sulake voi palaa</label><label><input type="radio" name="01-mittari-nayttaa0" value="2"> Ei mitään, koska paristo on pieni</label><p class="palaute" hidden aria-live="polite">A-reiän kautta virta kulkee lähes esteettä. Siksi punainen johto pidetään reiässä V.</p></fieldset><fieldset data-o="0"><legend>Mittari näyttää −1,5 volttia. Mitä teet?</legend><label><input type="radio" name="01-mittari-nayttaa1" value="0"> Käännän kärjet toisin päin</label><label><input type="radio" name="01-mittari-nayttaa1" value="1"> Vien pariston keräykseen</label><label><input type="radio" name="01-mittari-nayttaa1" value="2"> Vaihdan mittarin pariston</label><p class="palaute" hidden aria-live="polite">Miinus kertoo vain, että kärjet ovat toisin päin. Paristo on kunnossa.</p></fieldset><fieldset data-o="2"><legend>Paristossa on 1,4 volttia, mutta laite sammuu heti käynnistyttyään. Mitä voit sanoa?</legend><label><input type="radio" name="01-mittari-nayttaa2" value="0"> Paristo on varmasti kunnossa</label><label><input type="radio" name="01-mittari-nayttaa2" value="1"> Laite on varmasti rikki</label><label><input type="radio" name="01-mittari-nayttaa2" value="2"> Paristo voi silti olla väsynyt</label><p class="palaute" hidden aria-live="polite">Mittaus kertoo jännitteen levossa. Kun laite tarvitsee virtaa, väsyneen pariston jännite voi romahtaa.</p></fieldset></div>
+</section><section id="02-piippaus-ja-vastus"><h1 id="02-piippaus-ja-vastus-piippaus-kertoo-ehjästä-reitistä">Piippaus kertoo ehjästä reitistä</h1>
+<h2 id="02-piippaus-ja-vastus-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 25 minuuttia. <strong>Tarvitset:</strong> yleismittarin, kymmenen hyppylankaa, joista ainakin yksi on opettajan valitsema katkennut lanka, painonapin, ledin, kuusi erikokoista vastusta, koekytkentälevyn, teippiä ja vettä.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> löytää katkenneen johdon, testata napin ja mitata vastuksen niin, että tulokseen voi luottaa.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><p>Opiskelija käyttää huoltotöissä tarvittavia työkaluja, -menetelmiä ja mittauslaitteita.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Kolme vikaa piirissä.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span><p>Opiskelija paikallistaa vian, vertailee eri ratkaisuvaihtoehtoja.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Jarin ja Annan Xbox 360.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut mittaamisen, oikosulun välttämisen ja virran irrottamisen ohjeita.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: mittari, joka kysyy tietä</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: kymmenen langan testi</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: selvitä napin jalat</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: miksi virta pitää ensin katkaista</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: sekaisin menneet vastukset</td>
+<td>40 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: mittaa itsesi</td>
+<td>26 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> katkennut lanka on löytynyt ja kaikki kuusi vastusta on lajiteltu oikein.</p>
+<h2 id="02-piippaus-ja-vastus-mittari-joka-kysyy-tietä">Mittari, joka kysyy tietä</h2>
+<p>Ovikello ei soi. Langat ovat oikeissa rei'issä, ja koodi on kunnossa. Yksi lanka on silti poikki muovin sisällä. Ulkoa se näyttää samalta kuin muut.</p>
+<p>Piippaus löytää sen sekunneissa. Mittari lähettää pienen virran toisesta kärjestä ja kuuntelee, palaako se toiseen. Jos reitti on ehjä, mittari piippaa. Jos reitti on poikki, se on hiljaa. Et tarvitse Arduinoa etkä koodia, koska mittari käyttää omaa paristoaan.</p>
+<p>Tästä syntyy tärkein sääntö. <strong>Piippausta käytetään vain, kun laitteessa ei ole virtaa.</strong> Jos laite antaa virtaa samaan aikaan, mittari ei tiedä, kumpi virta on sen oma. Se voi piipata väärin tai rikkoutua.</p>
+<p>Piippaus vastaa vain yhteen kysymykseen: pääseekö virta tästä tuohon lähes esteettä? Se ei kerro, onko laite kunnossa. Ledi on tästä hyvä esimerkki. Ehjä ledi ei yleensä piippaa, koska se tarvitsee enemmän jännitettä kuin mittari antaa. Moni heittää siksi ehjän osan pois. Myöskään 470 ohmin vastus ei piippaa useimmissa mittareissa, koska se hidastaa virtaa liikaa.</p>
+<p>Joskus piippaus on huono uutinen. Jos mittari piippaa laitteen plussan ja miinuksen välillä, niiden välissä on suora reitti eli <strong>oikosulku</strong>. Sellaiseen laitteeseen ei kytketä virtaa.</p>
+<p>Testaa aina ensin mittari. Kosketa kärkiä yhteen, kuuntele piippaus ja mittaa vasta sitten. Muuten hiljaisuus voi johtua tyhjästä paristosta, ja merkitset kymmenen hyvää johtoa rikkinäisiksi.</p>
+<p>Liikuta johtoa mittauksen aikana. Osittain katkennut johto toimii suorana ja pettää taivutettuna. Asiakas kuvaa sellaista sanoilla "toimii, kun pitää johtoa tietyssä asennossa". Kun kuulet tämän, tiedät jo, mistä aloittaa.</p>
+<h2 id="02-piippaus-ja-vastus-harjoitus-kymmenen-langan-testi">Harjoitus: Kymmenen langan testi</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Joukossa on ainakin yksi katkennut lanka. Opettaja tietää, kuinka monta niitä on.</p>
+<ol type="1">
+<li>Valitse piippaus. Kosketa kärkiä yhteen ja varmista, että ääni kuuluu.</li>
+<li>Laita langan toinen pää koekytkentälevyn reikään a5 ja toinen reikään a25. Silloin kätesi ovat vapaat.</li>
+<li>Laita reikiin c5 ja c25 kaksi varmasti ehjää lankaa. Paina mittarin kärjet niiden toisiin päihin.</li>
+<li>Kirjaa, piippaako mittari.</li>
+<li>Taivuta testattavaa lankaa päistä ja keskeltä. Katkeaako ääni?</li>
+<li>Vaihda seuraava lanka reikiin a5 ja a25. Testaa kaikki kymmenen.</li>
+<li>Kiedo rikkinäisen langan ympärille teippiä ja anna se opettajalle. Sitä ei palauteta laatikkoon.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Lanka</th>
+<th>Piippaa suorana?</th>
+<th>Piippaa taivutettuna?</th>
+<th>Päätös</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> kymmenellä langalla on päätös ja opettajan luku on sama kuin sinun.</p>
+<p>Miten tiedät, että apulangat c5 ja c25 ovat ehjiä? Testaa ne ensin keskenään laittamalla molemmat samalle numerolle. Jos käytät testaamatonta johtoa, et tiedä, kumpi on rikki.</p>
+<details><summary>Mallivastaus</summary>
+<p>Hyvä kirjaus: "Lanka 7: piippaa suorana, hiljenee, kun taivutan punaista päätä. Poistetaan käytöstä." Lanka 7 olisi läpäissyt testin, jos sitä ei olisi taivutettu.</p>
+</details>
+
+<h2 id="02-piippaus-ja-vastus-harjoitus-selvitä-napin-jalat">Harjoitus: Selvitä napin jalat</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Painonapissa on neljä jalkaa. Selvität mittarilla, mitkä niistä ovat yhdessä.</p>
+<ol type="1">
+<li>Paina nappi koekytkentälevyn uran päälle niin, että jalat ovat numeroilla 10 ja 12 uran kummallakin puolella.</li>
+<li>Laita hyppylanka jokaiseen neljästä jalasta: a10, a12, j10 ja j12.</li>
+<li>Testaa jokainen pari ensin napin ollessa ylhäällä ja sitten painettuna.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Pari</th>
+<th>Ylhäällä</th>
+<th>Painettuna</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a10 ja j10</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>a12 ja j12</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>a10 ja a12</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>j10 ja j12</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>a10 ja j12</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ol start="4" type="1">
+<li>Piirrä nappi ylhäältä päin. Yhdistä viivalla jalat, jotka ovat aina yhdessä.</li>
+<li>Kirjoita, miten testaisit Xboxin virtapainikkeen samalla tavalla.</li>
+</ol>
+<p><strong>Valmis, kun</strong> taulukko on täynnä ja piirros selittää kaikki viisi tulosta.</p>
+<details><summary>Mallivastaus</summary>
+<p>Useimmissa napeissa a10 ja j10 ovat aina yhdessä, samoin a12 ja j12. Muut parit piippaavat vain painettuna. Jos sinun nappisi toimii toisin, nappi on voinut mennä levyyn neljänneskierroksen väärin.</p>
+
+</details>
+
+<h2 id="02-piippaus-ja-vastus-miksi-virta-pitää-ensin-katkaista">Miksi virta pitää ensin katkaista</h2>
+<p>Piippaus vastaa kyllä tai ei. <strong>Vastusmittaus</strong> antaa luvun, ja sen merkki on Ω. Sillä näet, onko vastus sitä kokoa kuin pitäisi.</p>
+<p>Vastuksissa on värirenkaita, jotka kertovat koon. Niitä voi lukea taulukosta, mutta ruskea, punainen ja oranssi sekoittuvat helposti, varsinkin huonossa valossa. Mittari ei sekoita värejä.</p>
+<p>Lukema ei ole koskaan täsmälleen se, mitä vastuksen nimi sanoo. Tavallinen vastus saa poiketa viisi prosenttia. Jos nimi on 470 ohmia, kaikki noin 446 ja 494 välillä on oikein. Yksi kultainen rengas reunassa kertoo juuri tämän viiden prosentin.</p>
+<p>Suuret luvut mittari lyhentää. Pieni k tarkoittaa tuhatta, joten 10 k on 10 000 ohmia. Iso M on miljoona. Katso aina kirjain luvun vierestä. Jos näet vain luvun 4,7, se voi olla 4,7 ohmia tai 4 700, ja ero on valtava.</p>
+<p>Virran pitää olla pois samasta syystä kuin piippauksessa: mittari käyttää omaa pientä virtaansa ja laskee tuloksen siitä. Laitteesta tuleva virta sotkee laskun.</p>
+<p>Toinen ansa on vaikeampi huomata. Kun mittaat vastusta, joka on kiinni piirissä, mittarin virta voi kulkea myös muiden osien kautta. Silloin lukema on yleensä liian <strong>pieni</strong>. Vastus näyttää vialliselta, vaikka se on kunnossa. Korjaus on helppo: irrota vastuksen toinen jalka, jolloin jäljellä on vain yksi reitti.</p>
+<p>Myös sinä olet reitti. Jos pidät molemmista kärjistä kiinni sormilla, virtaa kulkee kehosi kautta. Pienessä vastuksessa sitä ei huomaa, mutta suuressa tulos muuttuu. Siksi vastus painetaan koekytkentälevyyn ja kärjistä pidetään kiinni muovista.</p>
+<h2 id="02-piippaus-ja-vastus-harjoitus-sekaisin-menneet-vastukset">Harjoitus: Sekaisin menneet vastukset</h2>
+<p>Aikaa kuluu noin 40 minuuttia. Joku on kaatanut vastuslaatikon. Lajittelet kuusi vastusta niin, että seuraava rakentaja saa oikean.</p>
+<ol type="1">
+<li>Paina vastukset koekytkentälevyyn niin, että niiden jalat ovat eri numeroilla. Arduino ei ole kiinni levyssä.</li>
+<li>Valitse vastusmittaus. Jos valitset asteikon itse, aloita luvusta 2k ja vaihda suurempaan, jos ruudussa on OL.</li>
+<li>Kosketa kärjillä vastuksen jalkoja ja kirjaa luku kirjaimineen.</li>
+<li>Muuta tulos ohmeiksi.</li>
+<li>Päätä, mikä vastus on kyseessä. Tavallisia kokoja ovat 220, 470, 560, 1 000, 4 700 ja 10 000 ohmia.</li>
+<li>Laske, mahtuuko tulos viiteen prosenttiin.</li>
+<li>Mittaa suurin vastus vielä kerran niin, että pidät molemmista jaloista kiinni sormilla. Muuttuiko luku?</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Vastus</th>
+<th>Ruudussa lukee</th>
+<th>Ohmeina</th>
+<th>Oikea koko</th>
+<th>Mahtuuko viiteen prosenttiin?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Esimerkki</td>
+<td>0,463 k</td>
+<td>463</td>
+<td>470</td>
+<td>Kyllä, raja on 446–494</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> kuusi vastusta on lajiteltu ja pari on mitannut niistä kaksi uudelleen samalla tuloksella. Jos olet yksin, mittaa ne itse uudelleen eri järjestyksessä.</p>
+<details><summary>Mallivastaus</summary>
+<p>Viisi prosenttia lasketaan kertomalla 0,05:llä. Esimerkki: 10 000 kertaa 0,05 on 500, joten hyväksytty tulos on 9 500–10 500.</p>
+<p>Sormilla pidettäessä suuren vastuksen luku yleensä pienenee, koska virralla on toinen reitti kehosi kautta.</p>
+</details>
+
+<h2 id="02-piippaus-ja-vastus-harjoitus-mittaa-itsesi">Harjoitus: Mittaa itsesi</h2>
+<p>Aikaa kuluu noin 26 minuuttia. Mittarin oma virta on niin pieni, ettet tunne sitä. Mittaat itsestäsi vain vastuksen. <strong>Kärkiä ei kosketeta paljain sormilla koskaan silloin, kun mitataan laitetta, jossa on virta.</strong></p>
+<ol type="1">
+<li>Varmista, että valitsin on kohdassa Ω ja että kärjet eivät koske mihinkään laitteeseen.</li>
+<li>Purista toista kärkeä oikealla kädellä ja toista vasemmalla. Kirjaa luku. Jos se hyppii, kirjaa pienin ja suurin.</li>
+<li>Kostuta sormet vedellä ja toista.</li>
+<li>Purista kovempaa ja toista.</li>
+<li>Kuivaa kädet ja kärjet.</li>
+</ol>
+<p>Kirjoita kolme virkettä: mitä kosteus teki, miksi se on vaarallista sähkön lähellä ja mitä se tarkoittaa huoltopöydällä.</p>
+<p><strong>Valmis, kun</strong> sinulla on kolme tulosta ja kolme virkettä.</p>
+<details><summary>Mallivastaus</summary>
+<p>Kuiva iho voi näyttää satoja tuhansia ohmeja tai miljoonia, märkä selvästi vähemmän. Tulokset vaihtelevat ihmisestä toiseen. Kun vastus pienenee, samasta jännitteestä kulkee kehoon enemmän virtaa. Siksi vesi ja hikiset kädet pidetään poissa huoltopöydältä, eikä märkiin laitteisiin kosketa ennen kuin johto on irti.</p>
+</details>
+
+<h2 id="02-piippaus-ja-vastus-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="1"><legend>Ledi ei piippaa kumpaankaan suuntaan. Mitä päättelet?</legend><label><input type="radio" name="02-piippaus-ja-vastus0" value="0"> Ledi on rikki</label><label><input type="radio" name="02-piippaus-ja-vastus0" value="1"> Ledi voi olla ehjä, joten testaan sen toisella tavalla</label><label><input type="radio" name="02-piippaus-ja-vastus0" value="2"> Mittari on rikki</label><p class="palaute" hidden aria-live="polite">Moni mittari ei anna piippauksessa niin paljon jännitettä, että ledi päästäisi virran läpi.</p></fieldset><fieldset data-o="2"><legend>470 ohmin vastus näyttää piirissä mitattuna 200 ohmia. Mitä teet seuraavaksi?</legend><label><input type="radio" name="02-piippaus-ja-vastus1" value="0"> Vaihdan vastuksen heti</label><label><input type="radio" name="02-piippaus-ja-vastus1" value="1"> Kirjaan vian ja jatkan</label><label><input type="radio" name="02-piippaus-ja-vastus1" value="2"> Irrotan vastuksen toisen jalan ja mittaan uudelleen</label><p class="palaute" hidden aria-live="polite">Mittarin virta voi kulkea myös muiden osien kautta, jolloin lukema on liian pieni.</p></fieldset><fieldset data-o="0"><legend>Miksi johtoa taivutetaan mittauksen aikana?</legend><label><input type="radio" name="02-piippaus-ja-vastus2" value="0"> Osittain katkennut johto voi piipata suorana</label><label><input type="radio" name="02-piippaus-ja-vastus2" value="1"> Lämmin johto johtaa paremmin</label><label><input type="radio" name="02-piippaus-ja-vastus2" value="2"> Taivuttaminen puhdistaa liittimen</label><p class="palaute" hidden aria-live="polite">Moni vika tulee esiin vain tietyssä asennossa, aivan kuten asiakas kuvaa.</p></fieldset></div>
+</section><section id="03-seuraa-jannitetta"><h1 id="03-seuraa-jannitetta-seuraa-jännitettä-valon-läpi">Seuraa jännitettä valon läpi</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="04-puolita-ja-loyda"><h1 id="04-puolita-ja-loyda-puolita-reitti-ja-löydä-vika">Puolita reitti ja löydä vika</h1>
+<h2 id="04-puolita-ja-loyda-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 50 minuuttia. <strong>Tarvitset:</strong> yleismittarin, Arduino UNO -levyn, USB-johdon, koekytkentälevyn, punaisen, keltaisen ja vihreän ledin, neljä 470 ohmin vastusta, yhden 10 000 ohmin vastuksen, katkenneen hyppylangan, kahdeksan ehjää hyppylankaa ja parin tai opettajan, joka tekee viat.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> löytää vian kolmella tai neljällä mittauksella ja kirjata työn niin, että toinen voi jatkaa siitä.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Työkalut ja mittaaminen</b> osittain</span><p>Opiskelija käyttää huoltotöissä tarvittavia työkaluja, -menetelmiä ja mittauslaitteita.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Kolme vikaa piirissä.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span><p>Opiskelija paikallistaa vian, vertailee eri ratkaisuvaihtoehtoja.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Jarin ja Annan Xbox 360.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut mittaamisen, oikosulun välttämisen ja virran irrottamisen ohjeita.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: älä aloita alusta</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: mittaa terve liikennevalo</td>
+<td>45 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Lue: kun jännite näyttää oikealta</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: neljä vikaa parin kanssa</td>
+<td>65 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: päättele luvuista</td>
+<td>22 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: kirjaa kuin Pajalla</td>
+<td>19 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> olet löytänyt neljä vikaa mittaamalla ja jokaisesta on rivi mittauspöytäkirjassa.</p>
+<h2 id="04-puolita-ja-loyda-älä-aloita-alusta">Älä aloita alusta</h2>
+<p>Ajattele numeroa 1 ja 100 väliltä. Jos kaveri arvaa yksi, kaksi, kolme, hänellä menee kauan. Jos hän kysyy, onko luku yli viisikymmentä, puolet luvuista putoaa pois yhdellä kysymyksellä. Vianhaku toimii samalla tavalla.</p>
+<p>Laitteessa on reitti, jonka alussa kaikki on hyvin ja jonka lopussa jokin ei toimi. Aloittelija lähtee alusta ja tarkistaa jokaisen osan järjestyksessä. Kokenut mittaa <strong>keskeltä</strong>. Jos keskellä luku on oikein, alkupuoli on kunnossa, ja vika on loppupuolella. Jos luku on väärä, vika on alkupuolella. Sitten hän jakaa jäljellä olevan osan taas kahtia.</p>
+<p>Ledin reitillä on vähän osia, joten ero on pieni. Oikeassa laitteessa niitä voi olla kymmeniä. Kuudentoista osan reitistä vika löytyy puolittamalla neljällä mittauksella, kun alusta aloittava voi tarvita kuusitoista.</p>
+<p>Ennen mittaamista katsotaan ja kysytään. Mitä toimii yhä? Liikennevaloissa kolme lediä käyttää samaa maata. Jos yksi on pimeä ja kaksi palaa, yhteinen maa on kunnossa. Säästit yhden mittauksen pelkällä katseella. Jos kaikki ovat pimeinä, syy on todennäköisesti jossain, mikä on kaikille yhteistä.</p>
+<p>Toimi aina samassa järjestyksessä:</p>
+<ol type="1">
+<li><strong>Katso</strong>, mikä toimii ja mikä ei.</li>
+<li><strong>Arvaa</strong> yksi syy ja kirjoita se.</li>
+<li><strong>Mittaa</strong> kohdasta, joka kertoo, onko arvaus oikea.</li>
+<li><strong>Korjaa</strong> yksi asia, kun USB-johto on irti.</li>
+<li><strong>Testaa</strong>, että vika poistui ja muu toimii yhä.</li>
+</ol>
+<p>Viides kohta unohtuu usein. Kun valo syttyy, tekee mieli lopettaa. Tarkista kuitenkin kaikki kolme valoa, koska korjatessa on helppo irrottaa viereinen lanka.</p>
+<h2 id="04-puolita-ja-loyda-harjoitus-mittaa-terve-liikennevalo">Harjoitus: Mittaa terve liikennevalo</h2>
+<p>Aikaa kuluu noin 45 minuuttia. Rakennat liikennevalot uudelleen ja keräät niistä terveen laitteen luvut.</p>
+<p><strong>Ennen kuin aloitat:</strong> irrota Arduinon USB-johto ja pura edellinen kytkentä.</p>
+<figure><svg viewBox="0 0 860 420" role="img" aria-label="Kytkentäkuva. Sama kytkentä on kerrottu sanoina kuvan alla."><rect width="860" height="420" rx="12" fill="#f7f5ef"/><rect x="24" y="14" width="812" height="70" rx="12" fill="#1d6f78"/><text x="40" y="42" fill="#fff" font-size="18" font-weight="700">Arduino UNO</text><rect x="24" y="128" width="812" height="276" rx="8" fill="#fff" stroke="#b8b3a6"/><path d="M70 150 H824" stroke="#c62828" stroke-width="2" opacity=".55"/><text x="46" y="157" text-anchor="middle" font-size="22" font-weight="700" fill="#c62828">+</text><circle cx="84" cy="150" r="3" fill="#777"/><circle cx="110" cy="150" r="3" fill="#777"/><circle cx="136" cy="150" r="3" fill="#777"/><circle cx="162" cy="150" r="3" fill="#777"/><circle cx="188" cy="150" r="3" fill="#777"/><circle cx="214" cy="150" r="3" fill="#777"/><circle cx="240" cy="150" r="3" fill="#777"/><circle cx="266" cy="150" r="3" fill="#777"/><circle cx="292" cy="150" r="3" fill="#777"/><circle cx="318" cy="150" r="3" fill="#777"/><circle cx="344" cy="150" r="3" fill="#777"/><circle cx="370" cy="150" r="3" fill="#777"/><circle cx="396" cy="150" r="3" fill="#777"/><circle cx="422" cy="150" r="3" fill="#777"/><circle cx="448" cy="150" r="3" fill="#777"/><circle cx="474" cy="150" r="3" fill="#777"/><circle cx="500" cy="150" r="3" fill="#777"/><circle cx="526" cy="150" r="3" fill="#777"/><circle cx="552" cy="150" r="3" fill="#777"/><circle cx="578" cy="150" r="3" fill="#777"/><circle cx="604" cy="150" r="3" fill="#777"/><circle cx="630" cy="150" r="3" fill="#777"/><circle cx="656" cy="150" r="3" fill="#777"/><circle cx="682" cy="150" r="3" fill="#777"/><circle cx="708" cy="150" r="3" fill="#777"/><circle cx="734" cy="150" r="3" fill="#777"/><circle cx="760" cy="150" r="3" fill="#777"/><circle cx="786" cy="150" r="3" fill="#777"/><circle cx="812" cy="150" r="3" fill="#777"/><path d="M70 176 H824" stroke="#1565c0" stroke-width="2" opacity=".55"/><text x="46" y="183" text-anchor="middle" font-size="22" font-weight="700" fill="#1565c0">−</text><circle cx="84" cy="176" r="3" fill="#777"/><circle cx="110" cy="176" r="3" fill="#777"/><circle cx="136" cy="176" r="3" fill="#777"/><circle cx="162" cy="176" r="3" fill="#777"/><circle cx="188" cy="176" r="3" fill="#777"/><circle cx="214" cy="176" r="3" fill="#777"/><circle cx="240" cy="176" r="3" fill="#777"/><circle cx="266" cy="176" r="3" fill="#777"/><circle cx="292" cy="176" r="3" fill="#777"/><circle cx="318" cy="176" r="3" fill="#777"/><circle cx="344" cy="176" r="3" fill="#777"/><circle cx="370" cy="176" r="3" fill="#777"/><circle cx="396" cy="176" r="3" fill="#777"/><circle cx="422" cy="176" r="3" fill="#777"/><circle cx="448" cy="176" r="3" fill="#777"/><circle cx="474" cy="176" r="3" fill="#777"/><circle cx="500" cy="176" r="3" fill="#777"/><circle cx="526" cy="176" r="3" fill="#777"/><circle cx="552" cy="176" r="3" fill="#777"/><circle cx="578" cy="176" r="3" fill="#777"/><circle cx="604" cy="176" r="3" fill="#777"/><circle cx="630" cy="176" r="3" fill="#777"/><circle cx="656" cy="176" r="3" fill="#777"/><circle cx="682" cy="176" r="3" fill="#777"/><circle cx="708" cy="176" r="3" fill="#777"/><circle cx="734" cy="176" r="3" fill="#777"/><circle cx="760" cy="176" r="3" fill="#777"/><circle cx="786" cy="176" r="3" fill="#777"/><circle cx="812" cy="176" r="3" fill="#777"/><rect x="205" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><rect x="413" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><rect x="361" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><rect x="569" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><rect x="153" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><rect x="621" y="222" width="18" height="116" rx="6" fill="#ffe08a"/><text x="84" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">1</text><circle cx="84" cy="232" r="3" fill="#777"/><circle cx="84" cy="256" r="3" fill="#777"/><circle cx="84" cy="280" r="3" fill="#777"/><circle cx="84" cy="304" r="3" fill="#777"/><circle cx="84" cy="328" r="3" fill="#777"/><text x="110" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">2</text><circle cx="110" cy="232" r="3" fill="#777"/><circle cx="110" cy="256" r="3" fill="#777"/><circle cx="110" cy="280" r="3" fill="#777"/><circle cx="110" cy="304" r="3" fill="#777"/><circle cx="110" cy="328" r="3" fill="#777"/><text x="136" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">3</text><circle cx="136" cy="232" r="3" fill="#777"/><circle cx="136" cy="256" r="3" fill="#777"/><circle cx="136" cy="280" r="3" fill="#777"/><circle cx="136" cy="304" r="3" fill="#777"/><circle cx="136" cy="328" r="3" fill="#777"/><text x="162" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">4</text><circle cx="162" cy="232" r="3" fill="#777"/><circle cx="162" cy="256" r="3" fill="#777"/><circle cx="162" cy="280" r="3" fill="#777"/><circle cx="162" cy="304" r="3" fill="#777"/><circle cx="162" cy="328" r="3" fill="#777"/><text x="188" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">5</text><circle cx="188" cy="232" r="3" fill="#777"/><circle cx="188" cy="256" r="3" fill="#777"/><circle cx="188" cy="280" r="3" fill="#777"/><circle cx="188" cy="304" r="3" fill="#777"/><circle cx="188" cy="328" r="3" fill="#777"/><text x="214" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">6</text><circle cx="214" cy="232" r="3" fill="#777"/><circle cx="214" cy="256" r="3" fill="#777"/><circle cx="214" cy="280" r="3" fill="#777"/><circle cx="214" cy="304" r="3" fill="#777"/><circle cx="214" cy="328" r="3" fill="#777"/><text x="240" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">7</text><circle cx="240" cy="232" r="3" fill="#777"/><circle cx="240" cy="256" r="3" fill="#777"/><circle cx="240" cy="280" r="3" fill="#777"/><circle cx="240" cy="304" r="3" fill="#777"/><circle cx="240" cy="328" r="3" fill="#777"/><text x="266" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">8</text><circle cx="266" cy="232" r="3" fill="#777"/><circle cx="266" cy="256" r="3" fill="#777"/><circle cx="266" cy="280" r="3" fill="#777"/><circle cx="266" cy="304" r="3" fill="#777"/><circle cx="266" cy="328" r="3" fill="#777"/><text x="292" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">9</text><circle cx="292" cy="232" r="3" fill="#777"/><circle cx="292" cy="256" r="3" fill="#777"/><circle cx="292" cy="280" r="3" fill="#777"/><circle cx="292" cy="304" r="3" fill="#777"/><circle cx="292" cy="328" r="3" fill="#777"/><text x="318" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">10</text><circle cx="318" cy="232" r="3" fill="#777"/><circle cx="318" cy="256" r="3" fill="#777"/><circle cx="318" cy="280" r="3" fill="#777"/><circle cx="318" cy="304" r="3" fill="#777"/><circle cx="318" cy="328" r="3" fill="#777"/><text x="344" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">11</text><circle cx="344" cy="232" r="3" fill="#777"/><circle cx="344" cy="256" r="3" fill="#777"/><circle cx="344" cy="280" r="3" fill="#777"/><circle cx="344" cy="304" r="3" fill="#777"/><circle cx="344" cy="328" r="3" fill="#777"/><text x="370" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">12</text><circle cx="370" cy="232" r="3" fill="#777"/><circle cx="370" cy="256" r="3" fill="#777"/><circle cx="370" cy="280" r="3" fill="#777"/><circle cx="370" cy="304" r="3" fill="#777"/><circle cx="370" cy="328" r="3" fill="#777"/><text x="396" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">13</text><circle cx="396" cy="232" r="3" fill="#777"/><circle cx="396" cy="256" r="3" fill="#777"/><circle cx="396" cy="280" r="3" fill="#777"/><circle cx="396" cy="304" r="3" fill="#777"/><circle cx="396" cy="328" r="3" fill="#777"/><text x="422" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">14</text><circle cx="422" cy="232" r="3" fill="#777"/><circle cx="422" cy="256" r="3" fill="#777"/><circle cx="422" cy="280" r="3" fill="#777"/><circle cx="422" cy="304" r="3" fill="#777"/><circle cx="422" cy="328" r="3" fill="#777"/><text x="448" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">15</text><circle cx="448" cy="232" r="3" fill="#777"/><circle cx="448" cy="256" r="3" fill="#777"/><circle cx="448" cy="280" r="3" fill="#777"/><circle cx="448" cy="304" r="3" fill="#777"/><circle cx="448" cy="328" r="3" fill="#777"/><text x="474" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">16</text><circle cx="474" cy="232" r="3" fill="#777"/><circle cx="474" cy="256" r="3" fill="#777"/><circle cx="474" cy="280" r="3" fill="#777"/><circle cx="474" cy="304" r="3" fill="#777"/><circle cx="474" cy="328" r="3" fill="#777"/><text x="500" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">17</text><circle cx="500" cy="232" r="3" fill="#777"/><circle cx="500" cy="256" r="3" fill="#777"/><circle cx="500" cy="280" r="3" fill="#777"/><circle cx="500" cy="304" r="3" fill="#777"/><circle cx="500" cy="328" r="3" fill="#777"/><text x="526" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">18</text><circle cx="526" cy="232" r="3" fill="#777"/><circle cx="526" cy="256" r="3" fill="#777"/><circle cx="526" cy="280" r="3" fill="#777"/><circle cx="526" cy="304" r="3" fill="#777"/><circle cx="526" cy="328" r="3" fill="#777"/><text x="552" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">19</text><circle cx="552" cy="232" r="3" fill="#777"/><circle cx="552" cy="256" r="3" fill="#777"/><circle cx="552" cy="280" r="3" fill="#777"/><circle cx="552" cy="304" r="3" fill="#777"/><circle cx="552" cy="328" r="3" fill="#777"/><text x="578" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">20</text><circle cx="578" cy="232" r="3" fill="#777"/><circle cx="578" cy="256" r="3" fill="#777"/><circle cx="578" cy="280" r="3" fill="#777"/><circle cx="578" cy="304" r="3" fill="#777"/><circle cx="578" cy="328" r="3" fill="#777"/><text x="604" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">21</text><circle cx="604" cy="232" r="3" fill="#777"/><circle cx="604" cy="256" r="3" fill="#777"/><circle cx="604" cy="280" r="3" fill="#777"/><circle cx="604" cy="304" r="3" fill="#777"/><circle cx="604" cy="328" r="3" fill="#777"/><text x="630" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#222">22</text><circle cx="630" cy="232" r="3" fill="#777"/><circle cx="630" cy="256" r="3" fill="#777"/><circle cx="630" cy="280" r="3" fill="#777"/><circle cx="630" cy="304" r="3" fill="#777"/><circle cx="630" cy="328" r="3" fill="#777"/><text x="656" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">23</text><circle cx="656" cy="232" r="3" fill="#777"/><circle cx="656" cy="256" r="3" fill="#777"/><circle cx="656" cy="280" r="3" fill="#777"/><circle cx="656" cy="304" r="3" fill="#777"/><circle cx="656" cy="328" r="3" fill="#777"/><text x="682" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">24</text><circle cx="682" cy="232" r="3" fill="#777"/><circle cx="682" cy="256" r="3" fill="#777"/><circle cx="682" cy="280" r="3" fill="#777"/><circle cx="682" cy="304" r="3" fill="#777"/><circle cx="682" cy="328" r="3" fill="#777"/><text x="708" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">25</text><circle cx="708" cy="232" r="3" fill="#777"/><circle cx="708" cy="256" r="3" fill="#777"/><circle cx="708" cy="280" r="3" fill="#777"/><circle cx="708" cy="304" r="3" fill="#777"/><circle cx="708" cy="328" r="3" fill="#777"/><text x="734" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">26</text><circle cx="734" cy="232" r="3" fill="#777"/><circle cx="734" cy="256" r="3" fill="#777"/><circle cx="734" cy="280" r="3" fill="#777"/><circle cx="734" cy="304" r="3" fill="#777"/><circle cx="734" cy="328" r="3" fill="#777"/><text x="760" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">27</text><circle cx="760" cy="232" r="3" fill="#777"/><circle cx="760" cy="256" r="3" fill="#777"/><circle cx="760" cy="280" r="3" fill="#777"/><circle cx="760" cy="304" r="3" fill="#777"/><circle cx="760" cy="328" r="3" fill="#777"/><text x="786" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">28</text><circle cx="786" cy="232" r="3" fill="#777"/><circle cx="786" cy="256" r="3" fill="#777"/><circle cx="786" cy="280" r="3" fill="#777"/><circle cx="786" cy="304" r="3" fill="#777"/><circle cx="786" cy="328" r="3" fill="#777"/><text x="812" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#222">29</text><circle cx="812" cy="232" r="3" fill="#777"/><circle cx="812" cy="256" r="3" fill="#777"/><circle cx="812" cy="280" r="3" fill="#777"/><circle cx="812" cy="304" r="3" fill="#777"/><circle cx="812" cy="328" r="3" fill="#777"/><text x="46" y="237" text-anchor="middle" font-size="14" fill="#222">a</text><text x="46" y="261" text-anchor="middle" font-size="14" fill="#222">b</text><text x="46" y="285" text-anchor="middle" font-size="14" fill="#222">c</text><text x="46" y="309" text-anchor="middle" font-size="14" fill="#222">d</text><text x="46" y="333" text-anchor="middle" font-size="14" fill="#222">e</text><rect x="151" y="62" width="22" height="22" fill="#111"/><text x="162" y="56" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">8</text><path d="M162 84 V232" stroke="#c62828" stroke-width="5"/><circle cx="162" cy="232" r="5" fill="#111"/><rect x="359" y="62" width="22" height="22" fill="#111"/><text x="370" y="56" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">9</text><path d="M370 84 V232" stroke="#d9a400" stroke-width="5"/><circle cx="370" cy="232" r="5" fill="#111"/><rect x="567" y="62" width="22" height="22" fill="#111"/><text x="578" y="56" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">10</text><path d="M578 84 V232" stroke="#2e7d32" stroke-width="5"/><circle cx="578" cy="232" r="5" fill="#111"/><rect x="775" y="62" width="22" height="22" fill="#111"/><text x="786" y="56" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">GND</text><path d="M786 84 V176" stroke="#111" stroke-width="5"/><circle cx="786" cy="176" r="5" fill="#111"/><path d="M162 280 L182.0 308 M214 280 L194.0 308" stroke="#666" stroke-width="3"/><circle cx="188.0" cy="316" r="14" fill="#ef4444" stroke="#222" stroke-width="2"/><circle cx="162" cy="280" r="5" fill="#111"/><circle cx="214" cy="280" r="5" fill="#111"/><text x="150" y="304" text-anchor="end" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">pidempi jalka</text><path d="M370 280 L390.0 308 M422 280 L402.0 308" stroke="#666" stroke-width="3"/><circle cx="396.0" cy="316" r="14" fill="#facc15" stroke="#222" stroke-width="2"/><circle cx="370" cy="280" r="5" fill="#111"/><circle cx="422" cy="280" r="5" fill="#111"/><text x="358" y="304" text-anchor="end" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">pidempi jalka</text><path d="M578 280 L598.0 308 M630 280 L610.0 308" stroke="#666" stroke-width="3"/><circle cx="604.0" cy="316" r="14" fill="#22c55e" stroke="#222" stroke-width="2"/><circle cx="578" cy="280" r="5" fill="#111"/><circle cx="630" cy="280" r="5" fill="#111"/><text x="566" y="304" text-anchor="end" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">pidempi jalka</text><path d="M214 232 V176" stroke="#666" stroke-width="3"/><rect x="207" y="186" width="14" height="36" rx="6" fill="#d8b98a" stroke="#7a5b2e"/><circle cx="214" cy="176" r="5" fill="#111"/><text x="227" y="209" text-anchor="start" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">470 ohmia</text><circle cx="214" cy="232" r="5" fill="#111"/><path d="M422 232 V176" stroke="#666" stroke-width="3"/><rect x="415" y="186" width="14" height="36" rx="6" fill="#d8b98a" stroke="#7a5b2e"/><circle cx="422" cy="176" r="5" fill="#111"/><text x="435" y="209" text-anchor="start" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">470 ohmia</text><circle cx="422" cy="232" r="5" fill="#111"/><path d="M630 232 V176" stroke="#666" stroke-width="3"/><rect x="623" y="186" width="14" height="36" rx="6" fill="#d8b98a" stroke="#7a5b2e"/><circle cx="630" cy="176" r="5" fill="#111"/><text x="643" y="209" text-anchor="start" font-size="14" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="5">470 ohmia</text><circle cx="630" cy="232" r="5" fill="#111"/></svg><figcaption>Kuva on yksinkertaistettu. Liitinten paikat oikealla Arduinolla ovat eri kohdissa, joten etsi ne numeroiden avulla. Keltainen väri näyttää, mitkä reiät ovat yhdessä.</figcaption></figure>
+
+<p><strong>Sama kytkentä sanoina</strong></p>
+<ol type="1">
+<li>Paina <strong>punaisen ledin</strong> pidempi jalka reikään c4 ja lyhyempi jalka reikään c6.</li>
+<li>Paina <strong>keltaisen ledin</strong> pidempi jalka reikään c12 ja lyhyempi jalka reikään c14.</li>
+<li>Paina <strong>vihreän ledin</strong> pidempi jalka reikään c20 ja lyhyempi jalka reikään c22.</li>
+<li>Laita <strong>470 ohmin vastuksen</strong> toinen jalka reikään a6 ja toinen miinusriville.</li>
+<li>Laita <strong>470 ohmin vastuksen</strong> toinen jalka reikään a14 ja toinen miinusriville.</li>
+<li>Laita <strong>470 ohmin vastuksen</strong> toinen jalka reikään a22 ja toinen miinusriville.</li>
+<li>Punainen lanka Arduinon liittimestä <strong>8</strong> reikään a4.</li>
+<li>Keltainen lanka Arduinon liittimestä <strong>9</strong> reikään a12.</li>
+<li>Vihreä lanka Arduinon liittimestä <strong>10</strong> reikään a20.</li>
+<li>Musta lanka Arduinon liittimestä <strong>GND</strong> miinusriville.</li>
+</ol>
+<p>Lähetä ohjelma, joka pitää kaikki kolme valoa päällä.</p>
+<pre class="cpp"><code>const int PUNAINEN = 8;
+const int KELTAINEN = 9;
+const int VIHREA = 10;
+
+void setup() {
+  pinMode(PUNAINEN, OUTPUT);
+  pinMode(KELTAINEN, OUTPUT);
+  pinMode(VIHREA, OUTPUT);
+  digitalWrite(PUNAINEN, HIGH);   // kaikki kolme palavat
+  digitalWrite(KELTAINEN, HIGH);
+  digitalWrite(VIHREA, HIGH);
+}
+
+void loop() {
+  // tyhjä: mikään ei muutu mittauksen aikana
+}</code></pre>
+<p><strong>Mittaus.</strong> Yksi mittauslanka jää koko ajaksi miinusriville. Musta kärki on siinä. Punainen mittauslanka siirtyy, ja <strong>USB-johto irrotetaan jokaisen siirron ajaksi</strong>.</p>
+<ol type="1">
+<li>Paina musta mittauslanka miinusrivin reikään, joka on kaukana muista langoista.</li>
+<li>Paina punainen mittauslanka reikään e4. Se on punaisen ledin etupuoli. Kytke USB-johto ja lue jännite.</li>
+<li>Siirrä punainen mittauslanka reikään e6. Se on ledin ja vastuksen väli.</li>
+<li>Tee sama muille väreille: e12 ja e14 sekä e20 ja e22.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Väri</th>
+<th>Ennen lediä</th>
+<th>Ledin ja vastuksen välissä</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Punainen</td>
+<td>e4:</td>
+<td>e6:</td>
+</tr>
+<tr class="even">
+<td>Keltainen</td>
+<td>e12:</td>
+<td>e14:</td>
+</tr>
+<tr class="odd">
+<td>Vihreä</td>
+<td>e20:</td>
+<td>e22:</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="5" type="1">
+<li>Merkitse mittauspisteet kuvaan tai omaan piirrokseesi.</li>
+</ol>
+<p><strong>Valmis, kun</strong> kaikki kolme lediä palavat ja taulukossa on kuusi lukua.</p>
+<details><summary>Mallivastaus</summary>
+<p>Ennen lediä on jokaisessa noin 4,7–5,0 volttia. Ledin ja vastuksen välissä on punaisella ja keltaisella noin 3 volttia ja vihreällä noin 2–3 volttia. Jos kaikki luvut ovat nollia, musta lanka ei ole miinusrivillä tai miinusriviltä puuttuu lanka liittimeen GND.</p>
+</details>
+
+<h2 id="04-puolita-ja-loyda-kun-jännite-näyttää-oikealta">Kun jännite näyttää oikealta</h2>
+<p>Joskus mittaat jokaisen pisteen, ja kaikki on niin kuin pitää. Silti laite ei toimi oikein. Mitä silloin?</p>
+<p>Kuvittele, että keltainen ledi palaa niin himmeästi, että sen näkee vain pimeässä. Ennen lediä on viisi volttia, ledin jälkeen noin kolme. Luvut ovat samat kuin terveessä piirissä. Joku on kuitenkin vaihtanut 470 ohmin tilalle 10 000 ohmin vastuksen, joka on yli kaksikymmentä kertaa liian suuri. Jännite jakautuu yhä melkein samalla tavalla, koska ledi ottaa omat kaksi volttiaan. Virtaa kulkee vain murto-osa.</p>
+<p>Jännite ei siis kerro kaikkea. Se kertoo, mihin asti sähkö pääsee. Se ei kerro, kuinka paljon sitä kulkee. Kun jännite on oikein mutta toiminta on heikkoa, vaihda mittaustapaa: katkaise virta, irrota vastuksen toinen jalka ja mittaa vastus.</p>
+<p>Tämä on yleinen tilanne oikeissa laitteissa. Tuuletin pyörii hitaasti, valo on himmeä tai akku latautuu hitaasti, vaikka jännite näyttää hyvältä. Syy voi olla hapettunut liitin tai osittain katkennut johto, joka toimii kuin ylimääräinen vastus.</p>
+<p>Yhteen mittaustapaan on helppo jäädä kiinni. Kun jännite on kerran löytänyt vian, sitä mitataan uudelleen ja uudelleen. Jos olet saanut saman tuloksen kahdesti, kolmas kerta tuskin kertoo uutta. Kysy silloin, mitä et ole vielä mitannut.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä näet</th>
+<th>Hyvä seuraava mittaus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Täysin pimeä</td>
+<td>Jännite keskeltä reittiä</td>
+</tr>
+<tr class="even">
+<td>Himmeä tai heikko</td>
+<td>Vastus, virta katkaistuna</td>
+</tr>
+<tr class="odd">
+<td>Välillä toimii, välillä ei</td>
+<td>Piippaus, kun taivutat johtoa</td>
+</tr>
+<tr class="even">
+<td>Kaikki pimeänä</td>
+<td>Yhteinen virta ja yhteinen maa</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sama taulukko toimii konsolissa ja tulostimessa, kun vaihdat ledin tilalle sen osan, joka ei toimi.</p>
+<h2 id="04-puolita-ja-loyda-harjoitus-neljä-vikaa-parin-kanssa">Harjoitus: Neljä vikaa parin kanssa</h2>
+<p>Aikaa kuluu noin 65 minuuttia. Toinen tekee vian, toinen etsii sen mittarilla. Yhteen vikaan kuluu noin 15 minuuttia, ja lopuksi puratte kokemuksen.</p>
+<p><strong>Vian tekijä</strong> irrottaa USB-johdon, valitsee yhden vian, tekee sen niin, ettei etsijä näe, ja kytkee johdon takaisin:</p>
+<ul>
+<li>vaihda yksi lanka katkenneeseen</li>
+<li>käännä yksi ledi väärin päin</li>
+<li>vaihda yksi 470 ohmin vastus 10 000 ohmiin</li>
+<li>siirrä yhden vastuksen jalka viereiselle numerolle</li>
+<li>irrota lanka miinusrivin ja liittimen GND väliltä.</li>
+</ul>
+<p>Muita vikoja ei tehdä. Väärä kytkentä voi rikkoa levyn tai tehdä oikosulun.</p>
+<p><strong>Vian etsijä</strong> saa katsoa valoja, mutta ei saa aluksi kumartua tutkimaan lankoja. Tässä harjoitellaan mittaamista, joten luvut kertovat ensin.</p>
+<ol type="1">
+<li>Kirjaa, mikä toimii.</li>
+<li>Kirjoita arvaus.</li>
+<li>Mittaa ja vertaa terveen laitteen lukuihin.</li>
+<li>Kun tiedät paikan, sano se ääneen <strong>ennen</strong> kuin korjaat.</li>
+<li>Korjaa USB-johto irti ja testaa kaikki kolme valoa.</li>
+<li>Laske, montako mittausta tarvitsit.</li>
+</ol>
+<p>Vaihtakaa osia jokaisen vian jälkeen, kunnes molemmat ovat löytäneet neljä. Jos aika loppuu, jatkakaa seuraavalla kerralla.</p>
+<p><strong>Valmis, kun</strong> sinulla on neljä löydettyä vikaa ja mittausten määrä jokaisesta.</p>
+<p>Jos teet yksin, pyydä opettajaa tekemään viat tai sekoita viisi lappua, nosta niistä yksi, tee vika ja mittaa se vasta seuraavana päivänä. Voit myös tehdä seuraavan harjoituksen ensin, sillä siinä luvut on annettu valmiina.</p>
+<details><summary>Mallivastaus: mitä luvut näyttävät</summary>
+<p><strong>Katkennut lanka:</strong> ennen lediä on lähes 0 volttia. Liittimessä on silti 5.</p>
+<p><strong>Ledi väärin päin:</strong> ennen lediä 5, ledin jälkeen lähes 0.</p>
+<p><strong>Vastus 10 000 ohmia:</strong> luvut lähes kuin terveessä, valo hyvin himmeä. Vastusmittaus paljastaa koon.</p>
+<p><strong>Jalka väärällä numerolla:</strong> ledi on pimeä, mutta ledin jälkeen on yhä pari volttia, koska sieltä ei ole reittiä maahan. Vastuksen omien jalkojen välillä on 0.</p>
+<p><strong>GND-lanka puuttuu:</strong> kaikki ledit ovat pimeitä. Kun musta kärki siirretään miinusriviltä Arduinon liittimeen GND, luvut muuttuvat. Se kertoo, etteivät ne ole yhdessä.</p>
+</details>
+
+<h2 id="04-puolita-ja-loyda-harjoitus-päättele-luvuista">Harjoitus: Päättele luvuista</h2>
+<p>Aikaa kuluu noin 22 minuuttia. Kolmesta laitteesta on jo mitattu. Terveessä ennen lediä on 4,9 ja ledin jälkeen 2,9 volttia. Mikä on vikana, ja mitä mittaat seuraavaksi?</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Laite</th>
+<th>Mitä näkyy</th>
+<th>Ennen lediä</th>
+<th>Ledin jälkeen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Ledi pimeä</td>
+<td>4,9</td>
+<td>0,0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Ledi pimeä</td>
+<td>0,0</td>
+<td>0,0</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Ledi himmeä</td>
+<td>4,9</td>
+<td>3,2</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> jokaiselle laitteelle on arvaus ja seuraava mittaus.</p>
+<details><summary>Mallivastaus</summary>
+<ol><li>Jännite tulee ledille mutta ei sen läpi. Ledi on väärin päin tai rikki. Seuraavaksi: USB-johto irti, ledi toisin päin, uusi mittaus.</li>
+<li>Jännite ei pääse ledille asti. Mittaa Arduinon liittimestä. Jos siellä on 4,9, lanka on poikki. Testaa se piippauksella. Jos siellä on nolla, katso koodi ja liittimen numero.</li>
+<li>Jännite on lähes oikein, mutta virtaa kulkee vähän. Katkaise virta, irrota vastuksen toinen jalka ja mittaa vastus.</li></ol>
+</details>
+
+<h2 id="04-puolita-ja-loyda-harjoitus-kirjaa-kuin-pajalla">Harjoitus: Kirjaa kuin Pajalla</h2>
+<p>Aikaa kuluu noin 19 minuuttia. <strong>Mittauspöytäkirja</strong> on taulukko, josta toinen huoltaja näkee, mitä on jo tehty. Siirrä neljä vikaasi siihen.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Vika</th>
+<th>Mitä näin</th>
+<th>Mitä mittasin ja mistä</th>
+<th>Tulos</th>
+<th>Terveessä</th>
+<th>Syy</th>
+<th>Korjaus</th>
+<th>Testi jälkeen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Esimerkki</td>
+<td>Punainen pimeä, muut palavat</td>
+<td>Jännite, e4 ja miinusrivi</td>
+<td>0,0 volttia</td>
+<td>4,9 volttia</td>
+<td>Lanka poikki</td>
+<td>Vaihdoin langan</td>
+<td>Kaikki kolme palavat</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Kirjaa myös mittaukset, jotka eivät löytäneet mitään. Ne säästävät seuraavan ihmisen aikaa.</p>
+<p><strong>Valmis, kun</strong> neljä riviä on täynnä ja pari ymmärtää yhden niistä ilman selitystä. Jos teet yksin, lue pöytäkirja seuraavana päivänä ja korjaa kohdat, joita et enää itse ymmärrä.</p>
+<h2 id="04-puolita-ja-loyda-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="0"><legend>Reitin keskellä jännite on oikein, mutta lopussa oleva osa ei toimi. Missä vika on?</legend><label><input type="radio" name="04-puolita-ja-loyda0" value="0"> Keskikohdan jälkeen</label><label><input type="radio" name="04-puolita-ja-loyda0" value="1"> Ennen keskikohtaa</label><label><input type="radio" name="04-puolita-ja-loyda0" value="2"> Virtalähteessä</label><p class="palaute" hidden aria-live="polite">Alkupuoli tuo jännitteen keskelle asti, joten se on kunnossa.</p></fieldset><fieldset data-o="1"><legend>Tuuletin pyörii hitaasti, ja sen jännite näyttää hyvältä, kun se mitataan. Mitä kokeilet seuraavaksi?</legend><label><input type="radio" name="04-puolita-ja-loyda1" value="0"> Mittaan saman jännitteen kolmannen kerran</label><label><input type="radio" name="04-puolita-ja-loyda1" value="1"> Katkaisen virran ja mittaan johdon ja liittimen</label><label><input type="radio" name="04-puolita-ja-loyda1" value="2"> Totean, että tuuletin on kunnossa</label><p class="palaute" hidden aria-live="polite">Kun jännite ei selitä vikaa, vaihdetaan mittaustapaa.</p></fieldset><fieldset data-o="2"><legend>Korjasit punaisen valon, ja se palaa. Mitä teet viimeiseksi?</legend><label><input type="radio" name="04-puolita-ja-loyda2" value="0"> Kirjaan työn valmiiksi</label><label><input type="radio" name="04-puolita-ja-loyda2" value="1"> Vaihdan varmuuden vuoksi muutkin osat</label><label><input type="radio" name="04-puolita-ja-loyda2" value="2"> Tarkistan, että myös muut valot palavat yhä</label><p class="palaute" hidden aria-live="polite">Korjatessa voi irrota viereinen lanka. Testi koskee koko laitetta.</p></fieldset></div>
+</section><section id="05-arvioitava-kolme-vikaa"><h1 id="05-arvioitava-kolme-vikaa-02-arvioitava-tehtävä-kolme-vikaa-piirissä">02 Arvioitava tehtävä: Kolme vikaa piirissä</h1>
+<h2 id="05-arvioitava-kolme-vikaa-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 3 tuntia. <strong>Tarvitset:</strong> yleismittarin, liikennevalot, joihin opettaja on tehnyt kolme vikaa, terveen liikennevalon luvut, ehjiä hyppylankoja ja osia, paperia ja puhelimen kuvaamiseen.</p>
+<p><strong>Tässä tehtävässä näytät</strong>, että osaat valita oikean mittaustavan, käyttää yleismittaria turvallisesti ja löytää vian mittaamalla.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-loppuun"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M7.500 12.300l3.200 3.200 6-6.500"/></svg><b>Työkalut ja mittaaminen</b> tehdään loppuun</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-loppuun"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M7.500 12.300l3.200 3.200 6-6.500"/></svg><b>Työkalut ja mittaaminen</b> tehdään loppuun</span><p>Opiskelija käyttää huoltotöissä tarvittavia työkaluja, -menetelmiä ja mittauslaitteita.</p><p class="vt-missa">Teet vaatimuksen loppuun tässä osassa.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Vian etsiminen</b> osittain</span><p>Opiskelija paikallistaa vian, vertailee eri ratkaisuvaihtoehtoja.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Jarin ja Annan Xbox 360.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut mittaamisen, oikosulun välttämisen ja virran irrottamisen ohjeita.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: tilanne ja mitä palautat</td>
+<td>8 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: tarkista mittari ja laite</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: löydä kolme vikaa</td>
+<td>85 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: kerro löydöistä</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: kokoa palautus</td>
+<td>27 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> kaikki kolme valoa toimivat ja mittauspöytäkirja on palautettu.</p>
+<h2 id="05-arvioitava-kolme-vikaa-tilanne-ja-mitä-palautat">Tilanne ja mitä palautat</h2>
+<p>Koulun avoimiin oviin rakennettu liikennevalo ei toimi. Tapahtuma on iltapäivällä. Rakentaja on lomalla, mutta hänen terve laitteensa on mitattu, ja luvut ovat sinulla. Laitteessa on <strong>kolme vikaa</strong>, ja osa niistä voi olla sellaisia, joita ei näe katsomalla.</p>
+<p>Opettaja tekee viat ennen kuin aloitat. Hän käyttää vain vikoja, jotka eivät riko laitetta.</p>
+<p><strong>Palauta nämä tehtävään Kolme vikaa piirissä:</strong></p>
+<ol type="1">
+<li>Mittauspöytäkirja, jossa on rivi jokaisesta viasta.</li>
+<li>Kuva kolmesta mittauksesta. Kuvassa näkyvät mittarin ruutu, valitsimen asento ja mittauspaikka.</li>
+<li>Kuva tai lyhyt video toimivasta laitteesta.</li>
+<li>Selostus rakentajalle. Se on enintään kymmenen virkettä tai kahden minuutin äänite.</li>
+</ol>
+<p>Voit myös näyttää mittaukset opettajalle paikan päällä. Silloin mittauskuvia ei tarvita.</p>
+<p><strong>Näin työ arvioidaan</strong></p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Arvioidaan</th>
+<th>S-: vähän vajaa</th>
+<th>S: riittävä</th>
+<th>S+: lisäosaamista</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mittarin käyttö</td>
+<td>Mittaukset onnistuvat, mutta tarvitset neuvon johtojen tai valitsimen kanssa</td>
+<td>Valitset jännitteen, vastuksen tai piippauksen oikein ja katkaiset virran, kun se pitää katkaista</td>
+<td>Lisäksi kerrot, miksi toinen mittaustapa olisi antanut väärän tuloksen</td>
+</tr>
+<tr class="even">
+<td>Vian etsiminen mittaamalla</td>
+<td>Kaksi vikaa löytyy itse ja kolmas vihjeen avulla</td>
+<td>Kolme vikaa löytyy, ja jokainen on osoitettu mittauksella</td>
+<td>Lisäksi valitset mittauspaikan niin, että löydät vian vähillä mittauksilla, ja perustelet valinnan</td>
+</tr>
+<tr class="odd">
+<td>Työkalut ja työtapa</td>
+<td>Laite toimii, mutta yksi muutos on tehty USB-johto kiinni tai testi jäi vajaaksi</td>
+<td>USB-johto irrotetaan muutosten ajaksi, yksi asia muutetaan kerrallaan ja kaikki valot testataan</td>
+<td>Lisäksi huomaat ja merkitset osan, joka toimii vielä mutta on kulunut</td>
+</tr>
+<tr class="even">
+<td>Kirjaaminen</td>
+<td>Pöytäkirjasta puuttuu muutama tieto, esimerkiksi mittauspaikka</td>
+<td>Jokaisesta viasta on havainto, mittaus, paikka, tulos, syy, korjaus ja testi</td>
+<td>Lisäksi kirjaat myös mittaukset, jotka sulkivat jonkin syyn pois</td>
+</tr>
+</tbody>
+</table></div>
+<p>S on tavoite. Myös S- on hyväksytty. Jos yhtäkään vikaa ei ole osoitettu mittaamalla, täydennät työtä ennen arviointia.</p>
+<h2 id="05-arvioitava-kolme-vikaa-harjoitus-tarkista-mittari-ja-laite">Harjoitus: Tarkista mittari ja laite</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Et etsi vielä vikaa. Varmistat, että voit luottaa mittariin.</p>
+<ol type="1">
+<li>Tarkista johdot ja reiät. Kokeile piippaus ja mittaa yksi paristo.</li>
+<li>Ota kuva laitteesta ennen kuin kosket siihen.</li>
+<li>Kytke USB-johto. Kirjaa, mitkä valot palavat ja kuinka kirkkaasti.</li>
+<li>Jos jokin osa on kuuma tai haisee, irrota USB-johto heti ja kutsu opettaja.</li>
+<li>Kirjoita jokaisesta valosta yksi arvaus.</li>
+</ol>
+<p><strong>Valmis, kun</strong> mittari on testattu ja sinulla on kolme arvausta.</p>
+<h2 id="05-arvioitava-kolme-vikaa-harjoitus-löydä-kolme-vikaa">Harjoitus: Löydä kolme vikaa</h2>
+<p>Aikaa kuluu noin 85 minuuttia. Etsi yksi vika kerrallaan. Korjaa se ja testaa ennen kuin siirryt seuraavaan.</p>
+<ol type="1">
+<li>Valitse valo, josta tiedät eniten.</li>
+<li>Mittaa keskeltä reittiä ja vertaa terveen laitteen lukuun.</li>
+<li>Päätä seuraava mittaus tuloksen perusteella.</li>
+<li>Ota kuva mittauksesta, joka osoitti vian.</li>
+<li>Irrota USB-johto, korjaa yksi asia ja testaa.</li>
+<li>Kirjaa rivi heti. Lopuksi kirjoitettu pöytäkirja on arvailua.</li>
+</ol>
+<p><strong>Jos et pääse eteenpäin</strong>, kirjoita, mitä jo tiedät varmasti. Vaihda mittaustapaa. Jos kymmenen minuuttia kuluu ilman uutta tietoa, pyydä opettajalta yksi vihje. Vihje ei estä hyväksyttyä suoritusta.</p>
+<p><strong>Valmis, kun</strong> kaikki kolme valoa palavat kirkkaasti ja pöytäkirjassa on kolme riviä.</p>
+<h2 id="05-arvioitava-kolme-vikaa-harjoitus-kerro-löydöistä">Harjoitus: Kerro löydöistä</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Rakentaja palaa lomalta ja haluaa tietää, mitä hänen laitteelleen tehtiin. Hän tuntee osat, mutta ei ole mitannut niitä koskaan.</p>
+<p>Kerro</p>
+<ol type="1">
+<li>mitkä kolme vikaa löysit</li>
+<li>mistä mittauksesta tiesit kunkin vian</li>
+<li>mikä niistä ei näkynyt silmällä</li>
+<li>miten sama vika vältetään ensi kerralla.</li>
+</ol>
+<p>Vastaa lisäksi yhdellä tai kahdella virkkeellä: missä kohdassa valitsit ensin väärän mittauksen, ja mitä se opetti? Jos sellaista ei ollut, kerro, mikä valinta säästi eniten aikaa.</p>
+<p><strong>Valmis, kun</strong> selostuksessa on neljä asiaa ja vastaus kysymykseen.</p>
+<h2 id="05-arvioitava-kolme-vikaa-harjoitus-kokoa-palautus">Harjoitus: Kokoa palautus</h2>
+<p>Aikaa kuluu noin 27 minuuttia. Käy lista läpi.</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Pöytäkirjassa on jokaisesta viasta havainto, mittaus, paikka, tulos, syy, korjaus ja testi.</label></li>
+<li><label><input type="checkbox" />Mittauskuvissa näkyvät ruutu, valitsin ja paikka, tai näytin mittaukset opettajalle.</label></li>
+<li><label><input type="checkbox" />Kuva tai video näyttää kaikki kolme valoa.</label></li>
+<li><label><input type="checkbox" />Selostus on lyhyt ja siinä on neljä asiaa.</label></li>
+<li><label><input type="checkbox" />Rikkinäiset osat on merkitty, eivätkä ne ole laatikossa ehjien seassa.</label></li>
+<li><label><input type="checkbox" />Mittari on pois päältä.</label></li>
+</ul>
+<p>Jos yksi vika jäi löytämättä, palauta työ silti. Kirjoita, mitä mittasit, mitä se sulki pois ja mitä mittaisit seuraavaksi.</p>
+<p><strong>Valmis, kun</strong> lista on merkitty ja työ on palautettu.</p>
+</section></main><script>document.querySelectorAll('fieldset').forEach(f=>{const p=f.querySelector('.palaute'),t=p.textContent;f.addEventListener('change',e=>{p.hidden=false;p.textContent=(e.target.value===f.dataset.o?'Oikein. ':'Ei aivan. Mieti uudelleen: ')+t})});</script><footer class="ai-merkinta"><style>.ai-merkinta{clear:both;box-sizing:border-box;width:100%;margin:0;padding:22px 24px;display:flex;justify-content:center;background:none;border:0}.ai-merkinta img{display:block;height:22px;width:99px;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}</style><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJDYWxxdWVfMSIgZGF0YS1uYW1lPSJDYWxxdWUgMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIyMjYgMTM5IDEyNDEgMjc3Ij48ZGVmcz48c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbC1ydWxlOiBldmVub2RkOwogICAgICAgIG9wYWNpdHk6IC41OwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM3Ni42NSw0MTAuNzdoOTM5LjQ4Yzg1LjU1LDAsMTQ1LjU0LTU5Ljk0LDE0NS41NC0xMzMuMmgwYzAtNzMuMjctNTkuOTktMTMzLjIxLTE0NS41NC0xMzMuMjFIMzgxLjY1Yy04NS41NSwwLTE1MC41NCw1OS45NC0xNTAuNTQsMTMzLjJoMGMwLDczLjI2LDY0Ljk5LDEzMy4yLDE1MC41NCwxMzMuMiIvPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTYyNi40NiwzMjUuNjNjLS45MiwwLTEuNzItLjMyLTIuNC0uOTYtLjY5LS42NC0xLjAzLTEuNDYtMS4wMy0yLjQ3di04OS4yNWMwLTEuMDEuMzQtMS44MywxLjAzLTIuNDcuNjktLjY0LDEuNDktLjk2LDIuNC0uOTZoMTIuNzdjMS4zNywwLDIuNC4zNywzLjA5LDEuMS42OS43MywxLjE3LDEuMjgsMS40NCwxLjY1bDI1LjI3LDQ2LjU1LDI1LjU0LTQ2LjU1Yy4xOC0uMzcuNjItLjkxLDEuMy0xLjY1LjY5LS43MywxLjcyLTEuMSwzLjA5LTEuMWgxMi43N2MxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtMTQuMDFjLS45MiwwLTEuNjktLjMyLTIuMzMtLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTU1LjQ3bC0xNy40NCwzMi42OGMtLjQ2LjgyLTEuMDUsMS41Ni0xLjc5LDIuMi0uNzMuNjQtMS42OS45Ni0yLjg4Ljk2aC02LjQ1Yy0xLjE5LDAtMi4xNS0uMzItMi44OC0uOTYtLjczLS42NC0xLjMzLTEuMzctMS43OS0yLjJsLTE3LjQ0LTMyLjY4djU1LjQ3YzAsMS4wMS0uMzIsMS44My0uOTYsMi40Ny0uNjQuNjQtMS40Mi45Ni0yLjMzLjk2aC0xNC4wMVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik03ODQuMjgsMzI3Yy04LjMzLDAtMTUuNTItMS4zNy0yMS41Ni00LjEyLTYuMDQtMi43NS0xMC43Ni02Ljg5LTE0LjE0LTEyLjQzLTMuMzktNS41NC01LjIyLTEyLjUyLTUuNDktMjAuOTQtLjA5LTMuOTMtLjE0LTcuODUtLjE0LTExLjc0cy4wNC03Ljg1LjE0LTExLjg4Yy4yNy04LjI0LDIuMTMtMTUuMTcsNS41Ni0yMC44LDMuNDMtNS42Myw4LjE5LTkuODYsMTQuMjgtMTIuNyw2LjA5LTIuODQsMTMuMi00LjI2LDIxLjM1LTQuMjZzMTUuMTMsMS40MiwyMS4yMSw0LjI2YzYuMDksMi44NCwxMC44Nyw3LjA3LDE0LjM1LDEyLjcsMy40OCw1LjYzLDUuMzEsMTIuNTYsNS40OSwyMC44LjE4LDQuMDMuMjgsNy45OS4yOCwxMS44OHMtLjA5LDcuODEtLjI4LDExLjc0Yy0uMjcsOC40Mi0yLjExLDE1LjQtNS40OSwyMC45NC0zLjM5LDUuNTQtOC4xLDkuNjgtMTQuMTQsMTIuNDMtNi4wNCwyLjc1LTEzLjE4LDQuMTItMjEuNDIsNC4xMlpNNzg0LjI4LDMwOS4yOWM1LjMxLDAsOS42OC0xLjYyLDEzLjExLTQuODgsMy40My0zLjI1LDUuMjQtOC40NCw1LjQyLTE1LjU4LjE4LTQuMDMuMjctNy44LjI3LTExLjMzcy0uMDktNy4yNS0uMjctMTEuMTljLS4wOS00Ljc2LS45Ni04LjY1LTIuNjEtMTEuNjctMS42NS0zLjAyLTMuODItNS4yNC02LjUyLTYuNjYtMi43LTEuNDItNS44NC0yLjEzLTkuNDEtMi4xM3MtNi43My43MS05LjQ3LDIuMTNjLTIuNzUsMS40Mi00LjkyLDMuNjQtNi41Miw2LjY2LTEuNiwzLjAyLTIuNSw2LjkxLTIuNjgsMTEuNjctLjA5LDMuOTQtLjE0LDcuNjctLjE0LDExLjE5cy4wNCw3LjMuMTQsMTEuMzNjLjI3LDcuMTQsMi4xLDEyLjM0LDUuNDksMTUuNTgsMy4zOSwzLjI1LDcuNzgsNC44OCwxMy4xOCw0Ljg4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg1Ni42OSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgzNC40N2M5LjE1LDAsMTYuOCwxLjQ0LDIyLjkzLDQuMzMsNi4xMywyLjg4LDEwLjgyLDcuMDksMTQuMDcsMTIuNjMsMy4yNSw1LjU0LDQuOTYsMTIuMzgsNS4xNSwyMC41My4wOSw0LjAzLjE0LDcuNTUuMTQsMTAuNTdzLS4wNSw2LjUtLjE0LDEwLjQ0Yy0uMjcsOC41MS0xLjk3LDE1LjU2LTUuMDgsMjEuMTUtMy4xMSw1LjU4LTcuNjksOS43My0xMy43MywxMi40My02LjA0LDIuNy0xMy41OSw0LjA1LTIyLjY2LDQuMDVoLTM1LjE1Wk04NzUuMDksMzA3LjkyaDE2LjA3YzQuNTgsMCw4LjMzLS42OSwxMS4yNi0yLjA2LDIuOTMtMS4zNyw1LjEtMy41NSw2LjUyLTYuNTIsMS40Mi0yLjk3LDIuMTctNi44NCwyLjI3LTExLjYuMDktMi42NS4xNi01LjAzLjIxLTcuMTQuMDQtMi4xMS4wNC00LjIxLDAtNi4zMi0uMDUtMi4xLS4xMi00LjQ0LS4yMS03LS4xOC02Ljg3LTEuOTUtMTEuOTItNS4yOS0xNS4xNy0zLjM0LTMuMjUtOC40OS00Ljg4LTE1LjQ1LTQuODhoLTE1LjM4djYwLjY5WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTk2NC42NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAxOCwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2MS4yNGMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3YxMS42N2MwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDMuMjV2MjMuMjFoNDAuNTFjMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTEuNjdjMCwuOTItLjMyLDEuNy0uOTYsMi4zM3MtMS40Ni45Ni0yLjQ3Ljk2aC00MC41MXYzMi41NGMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTQuNTZaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTExMi4yNSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTE2NS41NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2Mi4yYzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ni45NiwyLjQ3djEwLjk5YzAsLjkyLS4zMiwxLjY5LS45NiwyLjMzcy0xLjQ3Ljk2LTIuNDcuOTZoLTQ0LjQ5djIxLjU2aDQxLjQ3YzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ny45NiwyLjQ3djEwLjE2YzAsLjkyLS4zMiwxLjctLjk2LDIuMzMtLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDEuNDd2MjIuMjVoNDUuNTljMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTAuODVjMCwxLjAxLS4zMiwxLjgzLS45NiwyLjQ3LS42NC42NC0xLjQ3Ljk2LTIuNDcuOTZoLTYzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTI2Mi43LDMyNS42M2MtMS4wMSwwLTEuODMtLjMyLTIuNDctLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTg5LjI1YzAtMS4wMS4zMi0xLjgzLjk2LTIuNDcuNjQtLjY0LDEuNDYtLjk2LDIuNDctLjk2aDM0LjQ3YzkuMTUsMCwxNi44LDEuNDQsMjIuOTMsNC4zMyw2LjEzLDIuODgsMTAuODIsNy4wOSwxNC4wNywxMi42MywzLjI1LDUuNTQsNC45NiwxMi4zOCw1LjE1LDIwLjUzLjA5LDQuMDMuMTQsNy41NS4xNCwxMC41N3MtLjA1LDYuNS0uMTQsMTAuNDRjLS4yNyw4LjUxLTEuOTcsMTUuNTYtNS4wOCwyMS4xNS0zLjExLDUuNTgtNy42OSw5LjczLTEzLjczLDEyLjQzLTYuMDQsMi43LTEzLjU5LDQuMDUtMjIuNjYsNC4wNWgtMzUuMTVaTTEyODEuMSwzMDcuOTJoMTYuMDdjNC41OCwwLDguMzMtLjY5LDExLjI2LTIuMDYsMi45My0xLjM3LDUuMS0zLjU1LDYuNTItNi41MiwxLjQyLTIuOTcsMi4xNy02Ljg0LDIuMjctMTEuNi4wOS0yLjY1LjE2LTUuMDMuMjEtNy4xNC4wNC0yLjExLjA0LTQuMjEsMC02LjMyLS4wNS0yLjEtLjEyLTQuNDQtLjIxLTctLjE4LTYuODctMS45NS0xMS45Mi01LjI5LTE1LjE3LTMuMzQtMy4yNS04LjQ5LTQuODgtMTUuNDUtNC44OGgtMTUuMzh2NjAuNjlaIi8+PC9nPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTM0OS45LDM0MWMtLjk4LDAtMS44Ny0uNC0yLjY2LTEuMTktLjgtLjc5LTEuMTktMS42OC0xLjE5LTIuNjYsMC0uNjEuMDYtMS4xNi4xOC0xLjY1bDQzLjE4LTExNy45NmMuMzctMS4zNSwxLjEzLTIuNTQsMi4zLTMuNTgsMS4xNi0xLjA0LDIuNzgtMS41Niw0Ljg3LTEuNTZoMjcuMTljMi4wOCwwLDMuNy41Miw0Ljg3LDEuNTYsMS4xNiwxLjA0LDEuOTMsMi4yNCwyLjMsMy41OGw0Mi45OSwxMTcuOTZjLjI0LjQ5LjM3LDEuMDQuMzcsMS42NSwwLC45OC0uNCwxLjg3LTEuMTksMi42Ni0uOC44LTEuNzUsMS4xOS0yLjg1LDEuMTloLTIyLjZjLTEuODQsMC0zLjIyLS40Ni00LjEzLTEuMzgtLjkyLS45Mi0xLjUtMS43NS0xLjc1LTIuNDhsLTcuMTctMTguNzRoLTQ5LjA2bC02Ljk4LDE4Ljc0Yy0uMjUuNzQtLjgsMS41Ni0xLjY1LDIuNDgtLjg2LjkyLTIuMzMsMS4zOC00LjQxLDEuMzhoLTIyLjZaTTM5My4wOCwyOTEuOTRoMzQuMThsLTE3LjI3LTQ4LjUxLTE2LjksNDguNTFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNDkzLjM5LDM0MWMtMS4zNSwwLTIuNDUtLjQzLTMuMzEtMS4yOS0uODYtLjg2LTEuMjktMS45Ni0xLjI5LTMuMzF2LTExOS40M2MwLTEuMzUuNDMtMi40NSwxLjI5LTMuMzFzMS45Ni0xLjI5LDMuMzEtMS4yOWgyNC42MmMxLjM1LDAsMi40NS40MywzLjMxLDEuMjkuODYuODYsMS4yOSwxLjk2LDEuMjksMy4zMXYxMTkuNDNjMCwxLjM1LS40MywyLjQ1LTEuMjksMy4zMXMtMS45NiwxLjI5LTMuMzEsMS4yOWgtMjQuNjJaIi8+PC9nPjwvc3ZnPg==" width="99" height="22" alt="Sisältöä on muokattu tekoälyllä"></footer></body></html>

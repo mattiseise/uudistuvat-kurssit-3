@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><title>Avaa pöytäkone</title><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABgFBMVEWmaVOokFfeoFjtnzLk0m7ozpuzo5Pcbx/pWU8pHxKDMB+ZbCz/fwx7VSnYUEz3lTb3lznctpHg1sN/fwB5ZVV/f3+wXh3/Pz/yeyTDbUv2p1Hnm1H/8HRkJBS1VRTBPzrufSHwli3/qlXoWU/7mTn6xyr8wxv4p0vwiS4AAACpShZSJhD1m0P7x3IwFQqyUxfttypvNhb3uhiURhfwykn51k73tVYoDARmKRKROS2PRSzYditIGg3wpjT4uWT+9NjWlxi1Qzn75m/LaSf56s/XU0napyvqqBdyRSyLPBT11W0YCQHneyf60zZ2NibRTET3YFWRVzDQmiqxZC7KiBCtPTSnaRS0eBTqWVCzlm/76o1yRBOSVhP/f3+veC7NehT+8YhaMg5LNyluVEaQaUnCWxnJZhvOk1XpWU6SZzaziC7bpBjYtkvLuGz/AAA1IxioWC/QhDLUiUfVtpLp1bL9+eRURjSJWki8gxnERTz5V1H11oxMLSN/AABwKSOPZBrOzJidAAAAgHRSTlP///vk////8qX/9vYC/xdPoP//Av8CFwRQ/06vCtau/5kRA/7+///+/gD+/v7+///////////+//7///7+/////////////////////v/+//////7/////0v////8C/////////////0///////wH//////////////wj//wL//8EWZyYAAAcJSURBVHjajZeHe6LKGsbHkr57tp56T7n3CgIBERQVUAyosWtiX6Mxyab3Xnaz5V8/31hRk03e51FkmPc3XxkVEAM6WWVO9qY/OJ6tD9N7J8zqCfYieK0yzN6Qe3HxGYy9thEDVpmfppcHV5YRQre36EHGIkp+yRvdedM/YQLC/g8m/+L7m4+gzaSyNOo20OYX/nRm5vcu4QMmoJPVz8Ph5xU2wwcCPPvFGPJ/ym9+5AN8IJ9H/TQ+r56gz4w5fgx2JC+sJRHmssqQ/+Y0wHrPRGUwfXma+YyYveWRUPNWV5igoyLP8/n+IGJZPqQGaTormgJb3mPQr6PdM1CY4iiKoktsINMjLIZ4PnkBoxwdVM29+BXtjVZaLYiiKLNiIRhV2W89ACtGOcpSEFlWZs3V3UPTowAlhCYvJ+ubPA8Z96pg/M5BWTIzqF5/z5s7PI3G9t+nzQWst5OZDM+GupMNVQ5NnmYyk7EJy7eh/YTGNsunretYLLZww/OZ0y25O1gJ1aGJfGbyOjYMcIwDHLcLALh+nzkNbNb7gK2FyQzPf4xdx5DyFECZAMLC2xt+5rI/2VCvrjf5mcmFhatb4ykArIYJsYm3bxq9gi+Ku1CW2PXCVT3veArgmK3H2nWc2B9EqxTewGDs6k3SeBqwmEKXV1cT9X110LAlpWS9fHNZTyqOpwGOxVlvab+giuaLindePSvIo/6HAZCye97tlk07Zlkpbc/Pp4zl5wEcSgkIrGKoWIpRMZYUa3DenR+f+RjgnN6JyjeWY7v9fsJ+XLe8ZCkq2FSeBVh2GGfJEkFkRbFG2iNdHTTPg6lvzwJU2P0Dq/V8be28KJADxYstd1JdegqwZNzW7VKxWoykpVwOfE5nF+Ahfb6I5aP66YcAY+t4ZT0SWY/cFSPkiDwk6UsXjlHlccBS4Xh9fQUU8flqR/YRgBOUO2itW4byMAMq+2lYfWVixUc6SaGWBk/P2BdZFSL25NKDgMq+SxMiePn2gvqRzzkOyB3oAmlPLj4AqFjWJSmdXk93IxZ037C3o2JNSJBH+XGAgdZJMhKRfP2cdfIhgND0eDzkQf/fAfXrtyJBn7Bd6HZOt+XG7OCt6kAQvP+MAFS7T8j5fNIh7J1DXD2nM1HMjfs9zvKax5OIHyFjCFCx2PGu8x+lIYiy0I7do+dMzv5HvQqAssdnMcwAtV06IQ4Hj6ecaAOEMomDBWlaHOvw8DABZjcMlvVEXDUBKhafB2ddBIuTLOtObIxbpYF8El5B8gu2eE3XE2triURnP3UAynF7z+g66QFv+U7wS6Z2jCgHkd5Va/p31AdU9o88eK+XdTJxGBckqTMRigpllUgIJh7XNC2hCbhDTlxjoXjXnO0BDEu6nIBhoVY+jJPYjr2SED9ofX/Z2Nhge9oQG81mtXYHFYBMhZZqdACqL7EmkB5NOMJeXMxi63tjg4X7lAAfAoFXllkWPvEwloFbjw1vVU+Q5JyCAUsvSdsaVFry5bD34HsDW/kQK4qplBdrHgQHfJJKiWyID+A/3kZVF+YUDJgjyzUbLppQrIkhfHskih3XsLxtAEAxBdYIye5iAwBGSytKUFq92r4xAjNMdnc0/6hS7AwryjUMmJ2D1RO1Bh8IiSkvuErRbXeXMRWNRoOgbDaLDztTU9ttLLydeUNso8miJdXiI2FxiEjEbnDAnB3wZWma6EijCILjuic0KBvcgUlASH5BL48lvboRgDs4+CvZie7AgtmesS/K76e4/meKAxpNA4M9TSKJgNQzvPfMvb0dDdIcvorncn6XizIjeiculyvcg6kb90hvQm/ZUsm9Q3PW8MDkSg/mjYRDdedoF+zlPWrCHaQMcXNgdg38FDUI+mFpFCVurYRRU+TFIE1QYE6nB0FrxFPSqAvW5eJQki9gFwa42otS4aHkHxeVLNxTHMpswXSO4MKdkNugiWcROHY3zHHI4uqk3B2E2uFQnuHXgqEwuFDbH57wExTunv/+uX5C84phOCAbvPnTvY7hDPyDAnLUaC443a5SyTBN2NBrUwLYMlR+7dyL7/EHveVKnV2qaQQtJ/008Rr98VC/ud6YN7khFloXXFvWVoFl1TYJSh6U8xRNvEJ/WscJ0Mn+olwLnh9kGf8iyfmtXao7QfIHZZYjbC8Q80fHzw1/dzjTSdgVtu7u7sJGD5vWinpDVu0Vg/7P/Ae2rQtv/UebjxlweXAdvtA0AKKv4aHrxc//s1HU7i7sfcpP0I8gaHptjTad0dlsdF7+68+v7xDzjvllFjKUvedQOwIj8E8GPUagzSfZqamge45hvuJH3xcMZMGV8iEvgVOku/rRJoIAprJ//4Kt+OEbDq9sGmUVRbr3m/VjAk5h6je8fgeA9fOr1zZKlNu2pwFT//3tHfO1/fj/L48h5QMGhAd9AAAAAElFTkSuQmCC"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}:root{color-scheme:light;--bg:#fff;--fg:#1d2528;--m:#566468;--l:#d5dcdd;--a:#9c1f18;--s:#f5e3e1;--w:#fff1dc;--wl:#b4520e}
+
+:root[data-theme=dark]{--bg:#15191a;--fg:#e7ecec;--m:#a3b0b2;--l:#364143;--a:#7fd0d8;--s:#1e2829;--w:#3a2913;--wl:#f0a860}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,sans-serif}main,header{max-width:46rem;margin:auto;padding:1.5rem 1.1rem}
+header p{color:var(--m)}a{color:var(--a)}section{border-top:4px solid var(--a);padding-top:1rem;margin-bottom:5rem}h1{font-size:clamp(1.5rem,7vw,2rem);line-height:1.2}h2{font-size:1.4rem;line-height:1.3;margin-top:3rem}
+li{margin:.45rem 0}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:1rem}th,td{text-align:left;vertical-align:top;padding:.5rem .7rem;border-bottom:1px solid var(--l)}
+pre{background:var(--s);padding:1rem;overflow-x:auto;border-radius:8px;font-size:.9rem}code{font-family:ui-monospace,monospace}figure{margin:1.5rem 0}figure svg{width:100%;height:auto;display:block;font-family:system-ui,sans-serif}figcaption{color:var(--m);font-size:.95rem;margin-top:.4rem}
+details{border:1px solid var(--l);border-radius:8px;padding:.7rem 1rem;margin:1rem 0}summary{cursor:pointer;font-weight:600;color:var(--a)}.vahv{background:var(--w);border-left:5px solid var(--wl);padding:.8rem 1rem;border-radius:4px}
+fieldset{border:1px solid var(--l);border-radius:8px;margin:1rem 0;padding:.6rem 1rem;min-width:0}legend{font-weight:600}label{display:block;padding:.4rem 0;cursor:pointer}.palaute{background:var(--s);padding:.6rem .8rem;border-radius:6px}.vt.vt{display:inline-flex;margin:0;align-items:center;gap:6px;border:2px solid #141527;border-radius:99px;padding:3px 11px 3px 7px;font-size:.86rem;line-height:1.3;font-weight:500;color:#141527!important;background:#fff;text-align:left}.vt.vt b{display:inline;font:inherit;font-weight:700;color:inherit!important}.vt svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.vt.vt-arvioidaan{background:#ffd23f}.vt.vt-loppuun{background:#8be0b3}.vt-kertaus{border-style:dashed}
+.vt-rivi{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0}.vt-laatikko{background:#fff;border-radius:20px;padding:18px 22px;margin:18px 0}.vt-laatikko h2,.vt-laatikko h3{font-size:1.1rem;margin:0 0 12px}.vt-laatikko.vt-lista{padding:18px 22px;margin:18px 0}.vt-laatikko>p{margin:0}.vt-lista.vt-lista{list-style:none;padding:0;margin:0;display:grid;gap:16px}.vt-lista li{margin:0;padding:0}.vt-lista.vt-lista p{margin:6px 0 0}.vt-lista.vt-lista .vt-missa{font-size:.94rem;opacity:.85;margin-top:2px}.vt-pieni{margin:14px 0 18px}.vt-pieni summary{cursor:pointer;font-weight:700}.vt-pieni[open] summary{margin-bottom:12px}.vt-pieni[open] .vt-rivi{display:none}
+.vt-taulu{position:relative;overflow-x:auto;background:#fff;border-radius:20px;padding:6px 12px}.vt-taulu table{border-collapse:collapse;width:100%;min-width:820px;font-size:.92rem}.vt-taulu th,.vt-taulu td{padding:8px;border-bottom:1px solid #e6ddd6;text-align:left;vertical-align:middle;color:#141527;background:none}.vt-taulu td:first-child{min-width:230px}.vt-taulu td+td,.vt-taulu thead th+th{text-align:center}.vt-taulu tr.vt-osio th{padding-top:18px;font-size:1rem}.vt-taulu .vt{padding:3px;border-radius:50%}.vt-taulu .vt svg{width:20px;height:20px}.vt-piilo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vt-selitys{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:14px 0}</style></head><body><header><h1>Avaa pöytäkone</h1><p><a href="index.html">Takaisin kurssin etusivulle</a></p><aside class="vahv"><strong>Kurssi on työn alla.</strong> Ohjeita ei ole vielä kokeiltu oikeilla laitteilla. Asiantuntija ei ole tarkistanut turvallisuusohjeita, kuten virran irrottamista ja akkujen käsittelyä, joten ne ovat vahvistamatta. Ohjeita ei anneta opiskelijoille ennen tarkistusta.</aside><ol><li><a href="#01-tutki-kone-kiinni">Tutki kone ennen kuin avaat sen</a>, 2 tuntia 20 minuuttia</li><li><a href="#02-avaa-ja-nimea">Avaa kone ja nimeä osat</a>, 2 tuntia 40 minuuttia</li><li><a href="#03-puhdista-ja-jarjesta">Puhdista kone ja järjestä johdot</a>, 2 tuntia 5 minuuttia</li><li><a href="#04-vaihda-muisti-ja-levy">Vaihda muisti ja levy</a>, 2 tuntia 55 minuuttia</li><li><a href="#05-kun-ruutu-on-musta">Kun ruutu on musta</a>, 2 tuntia 30 minuuttia</li><li><a href="#06-ota-kone-kayttoon">Ota kone käyttöön Pajan tiskillä</a>, 2 tuntia 55 minuuttia</li></ol></header><main><section id="01-tutki-kone-kiinni"><h1 id="01-tutki-kone-kiinni-tutki-kone-ennen-kuin-avaat-sen">Tutki kone ennen kuin avaat sen</h1>
+<h2 id="01-tutki-kone-kiinni-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 20 minuuttia. <strong>Tarvitset:</strong> HP:n pöytäkoneen, näytön, näppäimistön, hiiren, paperia, kynän, puhelimen kuvaamiseen ja toisen laitteen, jolla voit hakea ohjeita.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> selvittää, mikä kone sinulla on, kirjata sen kunnon ennen huoltoa ja löytää valmistajan huolto-ohjeen.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Työkalut ja mittaaminen</b> kertausta</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan ja laitteen tarpeet</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Työkalut ja mittaaminen</b> kertausta</span><p>Opiskelija käyttää huoltotöissä tarvittavia työkaluja, -menetelmiä ja mittauslaitteita.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Kolme vikaa piirissä. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan ja laitteen tarpeet</b> osittain</span><p>Opiskelija selvittää asiakkaan tarpeet ja laitteen asennus- ja huoltotarpeet.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Jarin ja Annan Xbox 360.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita virran irrottamisesta, koneen avaamisesta ja maadoitusrannekkeesta.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: Paja tarvitsee tiskikoneen</td>
+<td>6 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: tee koneen henkilökortti</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: mittaa lähtötilanne</td>
+<td>40 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: huolto-ohje on tehty sinulle</td>
+<td>6 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: etsi ohje ja suunnittele</td>
+<td>48 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> koneella on henkilökortti, lähtötilanne on mitattu ja tiedät ohjeen avulla, missä järjestyksessä kone avataan.</p>
+<h2 id="01-tutki-kone-kiinni-paja-tarvitsee-tiskikoneen">Paja tarvitsee tiskikoneen</h2>
+<p>Pajan vastaanottotiskille tarvitaan tietokone, jolla kirjataan työt. Uutta ei osteta, koska hyllyssä on muutama vanha HP:n pöytäkone. Kukaan ei tiedä, missä kunnossa ne ovat. Sinä otat niistä yhden, avaat sen, puhdistat sen ja otat käyttöön.</p>
+<p>Pöytäkone on hyvä ensimmäinen avattava laite. Osat ovat suuria, niiden väliin mahtuu käsi, ja melkein kaikki irtoaa ilman voimaa. Sama rakenne on kannettavassa, mutta siellä kaikki on ohuempaa ja tiukemmassa. Kun tunnet pöytäkoneen, tunnistat osat myös ahtaasta paikasta.</p>
+<p>Ennen avaamista kone tutkitaan kotelo kiinni. Miksi, jos se avataan kuitenkin? Kuvittele, että kone ei huollon jälkeen yhdistä verkkoon. Rikoitko jotain, vai oliko se rikki jo valmiiksi? Jos et kokeillut sitä ennen avaamista, et saa koskaan tietää. Käytät ehkä tunnin etsiessäsi vikaa, jota et aiheuttanut.</p>
+<p>Lähtötilanteesta hyötyy myös asiakas. "Kone käynnistyi ennen huoltoa 75 sekunnissa ja nyt 25:ssä" on vahvempi lause kuin "se on nyt paljon nopeampi". Jälkimmäinen on mielipide. Ensimmäisen voi tarkistaa.</p>
+<p>Joskus tutkiminen paljastaa, että konetta ei kannata korjata lainkaan. Jos kone on liian vanha siihen käyttöön, johon se tulee, asia on parempi huomata ennen kuin olet käyttänyt siihen päivän. Siksi kirjaat heti alussa, mitä koneelta odotetaan. Tiskillä riittää, että selain, taulukko ja tulostin toimivat. Pelikoneeksi tästä ei ole, eikä tarvitse olla. Kirjoita odotus näkyviin henkilökortin alkuun. Kun työ on valmis, palaat siihen ja kysyt, tekeekö kone sen, mitä siltä pyydettiin.</p>
+<h2 id="01-tutki-kone-kiinni-harjoitus-tee-koneen-henkilökortti">Harjoitus: Tee koneen henkilökortti</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Kotelo pysyy kiinni.</p>
+<ol type="1">
+<li>Kuvaa kone joka puolelta. Kirjaa naarmut ja puuttuvat osat.</li>
+<li>Etsi kotelosta tarra, jossa on mallin nimi ja sarjanumero. Kirjaa molemmat.</li>
+<li>Katso takaa, mihin virtajohto menee. Minkä värisen lapun annat koneelle?</li>
+<li>Kirjaa liittimet edestä ja takaa. Ota liittimistä kuva. Siitä näet myöhemmin, mihin mikäkin johto kuuluu.</li>
+<li>Kytke näyttö, näppäimistö, hiiri ja virtajohto. Käynnistä kone.</li>
+<li>Jos Windows avautuu, paina Windows-näppäintä ja kirjoita <strong>Järjestelmätiedot</strong>. Kirjaa suoritin, muistin määrä ja Windowsin versio.</li>
+<li>Katso <strong>Tehtävienhallinnasta</strong> levyn tyyppi ja koko. Avaa se painamalla yhtä aikaa Ctrl, Shift ja Esc.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Tieto</th>
+<th>Koneessa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Malli ja sarjanumero</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Väri ja perustelu</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Suoritin</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Muistia, gigatavua</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Levyn tyyppi ja koko</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Käyttöjärjestelmä ja versio</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Näkyvät vauriot</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> kaikki rivit on täytetty tai niissä lukee, miksi tietoa ei saa.</p>
+<p>Jos kone ei käynnisty tai vaatii salasanan, älä arvaa salasanoja. Kirjaa havainto ja jatka niillä tiedoilla, jotka näet ulkoa. Loput selviävät, kun kone on auki.</p>
+<h2 id="01-tutki-kone-kiinni-harjoitus-mittaa-lähtötilanne">Harjoitus: Mittaa lähtötilanne</h2>
+<p>Aikaa kuluu noin 40 minuuttia. Teet testit, jotka toistat huollon jälkeen täsmälleen samalla tavalla.</p>
+<ol type="1">
+<li>Sammuta kone. Ota aika virtanapin painamisesta siihen, että työpöytä näkyy.</li>
+<li>Kuuntele kone viiden minuutin kuluttua. Arvioi ääni asteikolla 1–5. Kirjaa, missä kuuntelit.</li>
+<li>Tunnustele kädellä ilman tuloa takaa. Onko se viileää, lämmintä vai kuumaa? Tuleeko sitä paljon?</li>
+<li>Kokeile jokaista USB-liitintä samalla muistitikulla.</li>
+<li>Kokeile ääni, verkko ja näyttö.</li>
+<li>Avaa selain ja viisi sivua. Kirjaa, tuntuuko kone nopealta vai hitaalta ja missä kohdassa se hidastuu.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Testi</th>
+<th>Ennen huoltoa</th>
+<th>Huollon jälkeen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Käynnistyminen, sekuntia</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Ääni, 1–5</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Ilma takaa</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Toimivat USB-liittimet</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Verkko ja ääni</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Viisi sivua selaimessa</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> vasen sarake on täynnä ja osaat tehdä testit uudelleen samalla tavalla.</p>
+<h2 id="01-tutki-kone-kiinni-huolto-ohje-on-tehty-sinulle">Huolto-ohje on tehty sinulle</h2>
+<p>HP julkaisee yrityskoneistaan huolto-ohjeen, jossa jokainen osa irrotetaan kuvien avulla. Sen englanninkielinen nimi on <strong>Maintenance and Service Guide</strong>. Se on eri kirja kuin käyttöohje. Käyttöohje kertoo, miten kone kytketään. Huolto-ohje kertoo, mikä ruuvi aukeaa ensin.</p>
+<p>Moni avaa videopalvelun ennen ohjetta. Videosta näkee liikkeen hyvin, mutta se kuvaa usein toista mallia, eikä tekijä aina kerro sitä. Ohjeessa on oman koneesi malli. Käytä ensin ohjetta ja katso video sen lisäksi, jos jokin kohta jää epäselväksi.</p>
+<p>Englantia ei tarvitse osata täydellisesti. Samat sanat toistuvat.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Ohjeessa lukee</th>
+<th>Se tarkoittaa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>access panel</td>
+<td>kotelon sivu, joka avataan</td>
+</tr>
+<tr class="even">
+<td>front bezel</td>
+<td>etupaneeli</td>
+</tr>
+<tr class="odd">
+<td>drive cage</td>
+<td>levyn kehikko</td>
+</tr>
+<tr class="even">
+<td>latch</td>
+<td>salpa</td>
+</tr>
+<tr class="odd">
+<td>slide, lift, pull</td>
+<td>liu'uta, nosta, vedä</td>
+</tr>
+<tr class="even">
+<td>caution</td>
+<td>laite voi rikkoutua</td>
+</tr>
+<tr class="odd">
+<td>warning</td>
+<td>ihminen voi loukkaantua</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kaksi viimeistä ovat tärkeimmät. Ne eivät ole koristeita. Esimerkiksi HP:n <a href="https://h10032.www1.hp.com/ctg/Manual/c06442415.pdf">ProDesk 600 G5:n huolto-ohjeessa</a> varoitetaan, että emolevyllä on jännite aina, kun johto on kiinni pistorasiassa, vaikka kone olisi sammutettu. Muistia irrotettaessa ohje neuvoo irrottamaan johdon ja odottamaan noin 30 sekuntia.</p>
+<p>Jos oman mallin ohjetta ei löydy, etsi saman sarjan lähin malli ja vertaa kuvia koneeseen. Kirjaa silloin, että ohje on toiselle mallille. Siinä kohdassa, missä kuva ja kone eroavat, usko konetta. Ota siitä kuva ja kirjoita viereen, mikä oli toisin, niin seuraava huoltaja ei ihmettele samaa.</p>
+<h2 id="01-tutki-kone-kiinni-harjoitus-etsi-ohje-ja-suunnittele">Harjoitus: Etsi ohje ja suunnittele</h2>
+<p>Aikaa kuluu noin 48 minuuttia.</p>
+<ol type="1">
+<li>Hae koneen malli ja sanat "Maintenance and Service Guide".</li>
+<li>Tarkista osoite. Ohjeen pitää olla HP:n omalla sivustolla. Älä lataa ohjetta sivulta, joka pyytää asentamaan ohjelman.</li>
+<li>Etsi sisällysluettelosta kohdat: kotelon avaaminen, muisti, levy ja tuuletin.</li>
+<li>Lue ne läpi. Voit kääntää tekstin selaimessa tai kysyä tekoälyltä yhden lauseen merkitystä. Tarkista kuvasta, että vastaus sopii.</li>
+<li>Kirjoita omin sanoin järjestys, jossa irrotat osat. Merkitse jokaiseen ruuvien määrä ja tarvittava meisseli.</li>
+<li>Kirjaa jokainen kohta, jossa lukee warning.</li>
+<li>Näytä suunnitelma opettajalle.</li>
+</ol>
+<p><strong>Valmis, kun</strong> suunnitelmassa on järjestys, työkalut ja kaikki varoitukset, ja opettaja on nähnyt sen.</p>
+<details><summary>Mallivastaus</summary>
+<p>Esimerkki yhdestä pienikokoisesta mallista: 1. johdot irti. 2. Kotelon sivu, yksi sormiruuvi takana. 3. Etupaneeli, kolme salpaa. 4. Levyn kehikko kääntyy tai liukuu pois. 5. Muistit, kaksi salpaa kummassakin. Oma koneesi voi olla erilainen.</p>
+</details>
+
+<h2 id="01-tutki-kone-kiinni-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="0"><legend>Miksi koneen verkko kokeillaan ennen avaamista?</legend><label><input type="radio" name="01-tutki-kone-kiinni0" value="0"> Jotta tiedän, toimiko se jo ennen huoltoa</label><label><input type="radio" name="01-tutki-kone-kiinni0" value="1"> Jotta kone ehtii päivittyä</label><label><input type="radio" name="01-tutki-kone-kiinni0" value="2"> Jotta levy lämpenee</label><p class="palaute" hidden aria-live="polite">Ilman lähtötilannetta et tiedä, aiheutitko vian itse.</p></fieldset><fieldset data-o="2"><legend>Huolto-ohjeessa lukee warning. Mitä se tarkoittaa?</legend><label><input type="radio" name="01-tutki-kone-kiinni1" value="0"> Vaihe on vapaaehtoinen</label><label><input type="radio" name="01-tutki-kone-kiinni1" value="1"> Laite voi naarmuuntua</label><label><input type="radio" name="01-tutki-kone-kiinni1" value="2"> Ihminen voi loukkaantua</label><p class="palaute" hidden aria-live="polite">Warning varoittaa ihmistä koskevasta vaarasta, caution laitteen rikkoutumisesta.</p></fieldset><fieldset data-o="1"><legend>Ohje on samalle sarjalle mutta eri mallille, ja kuva ei vastaa konettasi. Mitä teet?</legend><label><input type="radio" name="01-tutki-kone-kiinni2" value="0"> Noudatan ohjetta tarkasti</label><label><input type="radio" name="01-tutki-kone-kiinni2" value="1"> Uskon konetta ja kirjaan, että ohje on toiselle mallille</label><label><input type="radio" name="01-tutki-kone-kiinni2" value="2"> Käytän enemmän voimaa</label><p class="palaute" hidden aria-live="polite">Ohje auttaa suunnassa, mutta koneesi rakenne ratkaisee.</p></fieldset></div>
+</section><section id="02-avaa-ja-nimea"><h1 id="02-avaa-ja-nimea-avaa-kone-ja-nimeä-osat">Avaa kone ja nimeä osat</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="03-puhdista-ja-jarjesta"><h1 id="03-puhdista-ja-jarjesta-puhdista-kone-ja-järjestä-johdot">Puhdista kone ja järjestä johdot</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="04-vaihda-muisti-ja-levy"><h1 id="04-vaihda-muisti-ja-levy-vaihda-muisti-ja-levy">Vaihda muisti ja levy</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="05-kun-ruutu-on-musta"><h1 id="05-kun-ruutu-on-musta-kun-ruutu-on-musta">Kun ruutu on musta</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="06-ota-kone-kayttoon"><h1 id="06-ota-kone-kayttoon-ota-kone-käyttöön-pajan-tiskillä">Ota kone käyttöön Pajan tiskillä</h1>
+<h2 id="06-ota-kone-kayttoon-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 55 minuuttia. <strong>Tarvitset:</strong> huolletun pöytäkoneen, näytön, näppäimistön, hiiren, verkkoyhteyden, tulostimen tai luvan käyttää koulun tulostinta, lähtötilanteen testit ja henkilökortin.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> arvioida, sopiiko vanha kone käyttöön, asentaa sen turvallisesti työpisteeseen ja luovuttaa sen ihmiselle, joka alkaa käyttää sitä.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Turvallinen asennus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Turvallinen asennus</b> osittain</span><p>Opiskelija varmistaa, että asennus on turvallinen.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Lumin tulostin.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><p>Opiskelija testaa laitteen toiminnan ja varmistaa, että se on luovutettavissa asiakkaalle.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><p>Opiskelija opastaa ja tukee asiakasta laitteen käytössä.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita virran irrottamisesta, koneen avaamisesta ja maadoitusrannekkeesta.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: vanha kone ja uusi vastuu</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: päätä, mihin kone kelpaa</td>
+<td>30 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: asenna kone tiskille</td>
+<td>55 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: luovutus alkaa käyttäjästä</td>
+<td>6 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: testaa ja kirjaa</td>
+<td>40 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: luovuta kone</td>
+<td>32 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> kone on tiskillä, testit on tehty ja käyttäjä osaa kirjata sillä työn ilman apuasi.</p>
+<h2 id="06-ota-kone-kayttoon-vanha-kone-ja-uusi-vastuu">Vanha kone ja uusi vastuu</h2>
+<p>Kone käynnistyy, on puhdas ja hiljainen. Onko se valmis tiskille? Siitä puuttuu vielä yksi kysymys: saako se päivityksiä?</p>
+<p>Windows 10:n tuki <a href="https://support.microsoft.com/windows/windows-10-supports-ends-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281">päättyi 14.10.2025</a>. Sen jälkeen Microsoft ei enää tavallisesti korjaa siitä löytyviä tietoturva-aukkoja. Kone toimii kuten ennenkin, ja siksi asiaa ei huomaa. Ovi on kuitenkin jäänyt auki, ja tiskikoneella käsitellään asiakkaiden nimiä ja puhelinnumeroita.</p>
+<p>Vaihtoehtoja on kolme. Jos kone täyttää vaatimukset, siihen päivitetään <strong>Windows 11</strong>. Microsoftin ohjelma PC Health Check kertoo, kelpaako kone. Jos ei kelpaa, koneeseen voi asentaa toisen käyttöjärjestelmän, esimerkiksi <strong>Linux Mintin</strong>, joka toimii myös vanhemmissa koneissa. Kolmas vaihtoehto on käyttää konetta vain harjoitteluun ilman verkkoa ja asiakastietoja, tai kierrättää se.</p>
+<p>Vaatimusten kiertämiseen löytyy netistä ohjeita. Niillä Windows 11 voi asentua koneeseen, jota Microsoft ei tue. Kuka vastaa, jos päivitykset lakkaavat puolen vuoden päästä? Asiakkaan koneeseen et tee ratkaisua, jonka jatkosta et tiedä mitään. Kerro sen sijaan rehellisesti, mitä vaihtoehtoja on ja mitä ne maksavat.</p>
+<p>Aloittelijan on vaikea sanoa, ettei huolella puhdistettu kone kelpaa. Työtä on takana monta tuntia. Aika ei kuitenkaan mennyt hukkaan. Tiedät nyt koneesta kaiken, mitä päätökseen tarvitaan, ja voit käyttää sen osia muualla. Kerro asiakkaalle sekin, mitä osaa kannattaa säästää.</p>
+<p>Kone, jota ei voi pitää turvallisena, ei ole valmis, vaikka siinä ei olisi yhtään vikaa.</p>
+<h2 id="06-ota-kone-kayttoon-harjoitus-päätä-mihin-kone-kelpaa">Harjoitus: Päätä, mihin kone kelpaa</h2>
+<p>Aikaa kuluu noin 30 minuuttia.</p>
+<ol type="1">
+<li>Katso henkilökortista koneen suoritin, muisti, levy ja käyttöjärjestelmä.</li>
+<li>Jos koneessa on Windows 10, tarkista PC Health Check -ohjelmalla, kelpaako kone Windows 11:een. Lataa ohjelma vain Microsoftin sivulta. Jos asentamiseen tarvitaan oikeudet, pyydä opettajaa.</li>
+<li>Täytä taulukko kolmesta vaihtoehdosta.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Vaihtoehto</th>
+<th>Onko mahdollinen?</th>
+<th>Hyöty</th>
+<th>Haitta</th>
+<th>Hinta ja aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Windows 11</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Linux Mint</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Vain harjoitteluun tai kierrätykseen</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ol start="4" type="1">
+<li>Valitse yksi ja perustele se kahdella virkkeellä. Näytä päätös opettajalle.</li>
+</ol>
+<p><strong>Valmis, kun</strong> taulukko on täynnä ja opettaja on hyväksynyt valinnan.</p>
+<p>Jos asennat uuden käyttöjärjestelmän, varmista ensin opettajalta, että levyn saa tyhjentää. Asennus vie lisäaikaa noin tunnin, ja se onnistuu samalla tavalla kuin virtuaalikoneelle.</p>
+<h2 id="06-ota-kone-kayttoon-harjoitus-asenna-kone-tiskille">Harjoitus: Asenna kone tiskille</h2>
+<p>Aikaa kuluu noin 55 minuuttia. Jos oikeaa tiskiä ei ole, käytä pöytää, jonka ääressä joku muu alkaa työskennellä.</p>
+<ol type="1">
+<li><strong>Katso paikka.</strong> Mihin kone mahtuu niin, että sen edessä ja takana on vähintään kymmenen senttimetriä tilaa? Jaloille pitää jäädä paikka.</li>
+<li><strong>Katso sähkö.</strong> Käytä ehjää pistorasiaa. Jatkojohtoja ei laiteta peräkkäin. Johto ei jää tuolin pyörän alle.</li>
+<li><strong>Kytke johdot kuvan mukaan.</strong> Näyttö, näppäimistö, hiiri, verkko ja viimeiseksi virta.</li>
+<li><strong>Niputa johdot</strong> niin, ettei kukaan kompastu. Merkitse virtajohdon pää tarralla.</li>
+<li><strong>Päivitä käyttöjärjestelmä.</strong> Käynnistä kone uudelleen, kunnes uusia päivityksiä ei löydy.</li>
+<li><strong>Tee käyttäjätili</strong>, jolla ei ole ylläpitäjän oikeuksia. Kirjaudu sillä sisään. Salasanan keksii käyttäjä itse, etkä kirjoita sitä mihinkään.</li>
+<li><strong>Lisää tulostin</strong> ja tulosta testisivu.</li>
+<li><strong>Säädä näyttö</strong> sopivalle korkeudelle. Yläreuna on suunnilleen silmien tasolla.</li>
+<li>Aseta näyttö lukittumaan, kun kone on ollut viisi minuuttia käyttämättä. Tiskillä asiakkaat näkevät ruudun.</li>
+</ol>
+<p><strong>Valmis, kun</strong> yhdeksän kohtaa on tehty ja sinulla on kuva valmiista paikasta.</p>
+<details><summary>Mallivastaus: turvallinen asennus</summary>
+<p>Hyvä kirjaus: "Kone on tiskin alla hyllyllä, edessä ja takana 15 senttimetriä tilaa. Johto menee suoraan seinään. Johdot on niputettu tiskin takareunaan. Näyttö lukittuu viidessä minuutissa, ja se on käännetty niin, ettei asiakas näe sitä."</p>
+</details>
+
+<h2 id="06-ota-kone-kayttoon-luovutus-alkaa-käyttäjästä">Luovutus alkaa käyttäjästä</h2>
+<p>Olet viettänyt koneen kanssa monta päivää. Tiedät, mistä se aukeaa ja mitä siinä oli vikana. Käyttäjä tietää siitä vain sen, että se on hänen pöydällään. Hän ei kysy muistin sukupolvea. Hän kysyy, mistä se käynnistyy ja mihin hän soittaa, jos se ei toimi.</p>
+<p>Siksi luovutus alkaa käyttäjän ensimmäisestä työstä. Tiskillä se on uuden työn kirjaaminen. Anna hänen tehdä se itse, ja pidä omat kätesi poissa hiirestä. Se on vaikeaa, koska näet, mitä pitäisi painaa. Jos teet sen hänen puolestaan, kumpikaan ei tiedä, osaako hän.</p>
+<p>Kuuntele, missä hän pysähtyy. Se kohta tarvitsee ohjeen. Ohje on lyhyt: kolme riviä, jotka voi teipata näytön alareunaan. Salasanaa siihen ei kirjoiteta, vaikka käyttäjä pyytäisi.</p>
+<p>Kerro myös, mitä koneelle on tehty, mutta käyttäjän kielellä. "Puhdistin jäähdytyksen, joten kone on hiljaisempi ja kestää kesän paremmin" kertoo hyödyn. "Poistin pölyn rivoista" kertoo vain, mitä teit.</p>
+<p>Ole suora siitä, mitä et voinut luvata. Kone on vanha. Jokin osa voi pettää vuoden päästä. Jos sanot sen nyt, se on tieto. Jos sanot sen vasta silloin, se kuulostaa selittelyltä. Sovi, miten tärkeät tiedot kopioidaan, sillä rikkoutunut kone on pieni ongelma ja kadonneet tiedot suuri.</p>
+<p>Lopuksi kysy: "Mitä teet, jos kone ei huomenna käynnisty?" Hyvä vastaus on, että hän tarkistaa johdon ja näytön ja ottaa sitten yhteyttä sinuun. Jos hän ei tiedä, kerro se ja lisää se kolmen rivin ohjeeseen.</p>
+<p>Luovutuksen jälkeen kone on hänen. Käy silti kysymässä viikon päästä, toimiiko se. Se vie minuutin, ja usein kuulet jotain, mitä testi ei löytänyt.</p>
+<h2 id="06-ota-kone-kayttoon-harjoitus-testaa-ja-kirjaa">Harjoitus: Testaa ja kirjaa</h2>
+<p>Aikaa kuluu noin 40 minuuttia.</p>
+<ol type="1">
+<li>Tee kaikki lähtötilanteen testit uudelleen ja täytä oikea sarake.</li>
+<li>Lisää kolme testiä: tulostus, käyttäjän kirjautuminen ja näytön lukittuminen.</li>
+<li>Käynnistä kone uudelleen kolme kertaa. Onnistuuko se joka kerta?</li>
+<li>Kirjoita <strong>huoltoraportti</strong>. Siinä on seitsemän kohtaa.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Kohta</th>
+<th>Mitä siihen kirjoitetaan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Laite</td>
+<td>Malli, sarjanumero ja missä se on</td>
+</tr>
+<tr class="even">
+<td>Miksi</td>
+<td>Mihin konetta tarvittiin</td>
+</tr>
+<tr class="odd">
+<td>Mitä löysin</td>
+<td>Havainnot ennen avaamista ja sen jälkeen</td>
+</tr>
+<tr class="even">
+<td>Mitä tein</td>
+<td>Työvaiheet ja vaihdetut osat</td>
+</tr>
+<tr class="odd">
+<td>Testit</td>
+<td>Ennen ja jälkeen</td>
+</tr>
+<tr class="even">
+<td>Mitä jäi</td>
+<td>Puutteet ja suositus</td>
+</tr>
+<tr class="odd">
+<td>Kuka ja milloin</td>
+<td>Nimi, päivämäärä ja käytetty aika</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> raportissa on seitsemän kohtaa ja testeissä luvut ennen ja jälkeen.</p>
+<h2 id="06-ota-kone-kayttoon-harjoitus-luovuta-kone">Harjoitus: Luovuta kone</h2>
+<p>Aikaa kuluu noin 32 minuuttia. Pyydä joku käyttäjäksi: toinen opiskelija, opettaja tai kuka tahansa, joka ei ole nähnyt konetta.</p>
+<ol type="1">
+<li>Pyydä häntä käynnistämään kone ja kirjaamaan yksi työ taulukkoon: asiakkaan nimi keksittynä, laite ja vika.</li>
+<li>Pidä kädet selän takana. Kirjaa kohdat, joissa hän pysähtyy.</li>
+<li>Kirjoita kolmen rivin ohje.</li>
+<li>Kerro kahdella virkkeellä, mitä teit koneelle ja mitä hyötyä siitä on.</li>
+<li>Kysy, mitä hän tekee, jos kone ei käynnisty.</li>
+<li>Pyydä palaute: mikä oli epäselvää? Korjaa ohje.</li>
+</ol>
+<p>Jos ketään ei ole paikalla, pyydä tekoälyä esittämään käyttäjää: "Esitä Pajan uutta tiskityöntekijää, joka pelkää rikkovansa koneen. Luovutan sinulle huolletun tietokoneen. Kysy minulta yksi kysymys kerrallaan. Kerro lopuksi, mikä jäi epäselväksi."</p>
+<p><strong>Valmis, kun</strong> käyttäjä onnistui ilman apua ja kolmen rivin ohje on koneen vieressä.</p>
+<details><summary>Mallivastaus: kolmen rivin ohje</summary>
+<p>1. Kone käynnistyy edessä olevasta pyöreästä napista. Odota puoli minuuttia.<br>2. Lukitse näyttö, kun lähdet: paina yhtä aikaa Windows-näppäintä ja L-kirjainta.<br>3. Jos kuvaa ei tule, tarkista näytön virta ja johto. Kerro sitten Pajan huoltopöydälle.</p>
+</details>
+
+<h2 id="06-ota-kone-kayttoon-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="1"><legend>Windows 10 -kone toimii hyvin. Miksi se ei silti sovi tiskille sellaisenaan?</legend><label><input type="radio" name="06-ota-kone-kayttoon0" value="0"> Sen ohjelmat lakkaavat toimimasta</label><label><input type="radio" name="06-ota-kone-kayttoon0" value="1"> Siihen ei enää saa tavallisia tietoturvakorjauksia</label><label><input type="radio" name="06-ota-kone-kayttoon0" value="2"> Se ei voi tulostaa</label><p class="palaute" hidden aria-live="polite">Tiskillä käsitellään asiakkaiden tietoja, joten koneen pitää saada korjauksia.</p></fieldset><fieldset data-o="0"><legend>Käyttäjä pysähtyy luovutuksessa. Mitä teet?</legend><label><input type="radio" name="06-ota-kone-kayttoon1" value="0"> Kirjaan kohdan ja annan hänen yrittää</label><label><input type="radio" name="06-ota-kone-kayttoon1" value="1"> Otan hiiren ja näytän nopeasti</label><label><input type="radio" name="06-ota-kone-kayttoon1" value="2"> Sanon, että ohje löytyy netistä</label><p class="palaute" hidden aria-live="polite">Pysähtyminen näyttää, mihin kohtaan ohje tarvitaan.</p></fieldset><fieldset data-o="2"><legend>Käyttäjä pyytää kirjoittamaan salasanan lapulle näytön viereen. Mitä vastaat?</legend><label><input type="radio" name="06-ota-kone-kayttoon2" value="0"> Kirjoitan sen pienellä</label><label><input type="radio" name="06-ota-kone-kayttoon2" value="1"> Kirjoitan vain puolet</label><label><input type="radio" name="06-ota-kone-kayttoon2" value="2"> En kirjoita sitä lapulle, mutta autan valitsemaan muistettavan salasanan</label><p class="palaute" hidden aria-live="polite">Tiskillä lapun voi lukea kuka tahansa asiakas.</p></fieldset></div>
+</section></main><script>document.querySelectorAll('fieldset').forEach(f=>{const p=f.querySelector('.palaute'),t=p.textContent;f.addEventListener('change',e=>{p.hidden=false;p.textContent=(e.target.value===f.dataset.o?'Oikein. ':'Ei aivan. Mieti uudelleen: ')+t})});</script><footer class="ai-merkinta"><style>.ai-merkinta{clear:both;box-sizing:border-box;width:100%;margin:0;padding:22px 24px;display:flex;justify-content:center;background:none;border:0}.ai-merkinta img{display:block;height:22px;width:99px;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}</style><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJDYWxxdWVfMSIgZGF0YS1uYW1lPSJDYWxxdWUgMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIyMjYgMTM5IDEyNDEgMjc3Ij48ZGVmcz48c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbC1ydWxlOiBldmVub2RkOwogICAgICAgIG9wYWNpdHk6IC41OwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM3Ni42NSw0MTAuNzdoOTM5LjQ4Yzg1LjU1LDAsMTQ1LjU0LTU5Ljk0LDE0NS41NC0xMzMuMmgwYzAtNzMuMjctNTkuOTktMTMzLjIxLTE0NS41NC0xMzMuMjFIMzgxLjY1Yy04NS41NSwwLTE1MC41NCw1OS45NC0xNTAuNTQsMTMzLjJoMGMwLDczLjI2LDY0Ljk5LDEzMy4yLDE1MC41NCwxMzMuMiIvPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTYyNi40NiwzMjUuNjNjLS45MiwwLTEuNzItLjMyLTIuNC0uOTYtLjY5LS42NC0xLjAzLTEuNDYtMS4wMy0yLjQ3di04OS4yNWMwLTEuMDEuMzQtMS44MywxLjAzLTIuNDcuNjktLjY0LDEuNDktLjk2LDIuNC0uOTZoMTIuNzdjMS4zNywwLDIuNC4zNywzLjA5LDEuMS42OS43MywxLjE3LDEuMjgsMS40NCwxLjY1bDI1LjI3LDQ2LjU1LDI1LjU0LTQ2LjU1Yy4xOC0uMzcuNjItLjkxLDEuMy0xLjY1LjY5LS43MywxLjcyLTEuMSwzLjA5LTEuMWgxMi43N2MxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtMTQuMDFjLS45MiwwLTEuNjktLjMyLTIuMzMtLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTU1LjQ3bC0xNy40NCwzMi42OGMtLjQ2LjgyLTEuMDUsMS41Ni0xLjc5LDIuMi0uNzMuNjQtMS42OS45Ni0yLjg4Ljk2aC02LjQ1Yy0xLjE5LDAtMi4xNS0uMzItMi44OC0uOTYtLjczLS42NC0xLjMzLTEuMzctMS43OS0yLjJsLTE3LjQ0LTMyLjY4djU1LjQ3YzAsMS4wMS0uMzIsMS44My0uOTYsMi40Ny0uNjQuNjQtMS40Mi45Ni0yLjMzLjk2aC0xNC4wMVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik03ODQuMjgsMzI3Yy04LjMzLDAtMTUuNTItMS4zNy0yMS41Ni00LjEyLTYuMDQtMi43NS0xMC43Ni02Ljg5LTE0LjE0LTEyLjQzLTMuMzktNS41NC01LjIyLTEyLjUyLTUuNDktMjAuOTQtLjA5LTMuOTMtLjE0LTcuODUtLjE0LTExLjc0cy4wNC03Ljg1LjE0LTExLjg4Yy4yNy04LjI0LDIuMTMtMTUuMTcsNS41Ni0yMC44LDMuNDMtNS42Myw4LjE5LTkuODYsMTQuMjgtMTIuNyw2LjA5LTIuODQsMTMuMi00LjI2LDIxLjM1LTQuMjZzMTUuMTMsMS40MiwyMS4yMSw0LjI2YzYuMDksMi44NCwxMC44Nyw3LjA3LDE0LjM1LDEyLjcsMy40OCw1LjYzLDUuMzEsMTIuNTYsNS40OSwyMC44LjE4LDQuMDMuMjgsNy45OS4yOCwxMS44OHMtLjA5LDcuODEtLjI4LDExLjc0Yy0uMjcsOC40Mi0yLjExLDE1LjQtNS40OSwyMC45NC0zLjM5LDUuNTQtOC4xLDkuNjgtMTQuMTQsMTIuNDMtNi4wNCwyLjc1LTEzLjE4LDQuMTItMjEuNDIsNC4xMlpNNzg0LjI4LDMwOS4yOWM1LjMxLDAsOS42OC0xLjYyLDEzLjExLTQuODgsMy40My0zLjI1LDUuMjQtOC40NCw1LjQyLTE1LjU4LjE4LTQuMDMuMjctNy44LjI3LTExLjMzcy0uMDktNy4yNS0uMjctMTEuMTljLS4wOS00Ljc2LS45Ni04LjY1LTIuNjEtMTEuNjctMS42NS0zLjAyLTMuODItNS4yNC02LjUyLTYuNjYtMi43LTEuNDItNS44NC0yLjEzLTkuNDEtMi4xM3MtNi43My43MS05LjQ3LDIuMTNjLTIuNzUsMS40Mi00LjkyLDMuNjQtNi41Miw2LjY2LTEuNiwzLjAyLTIuNSw2LjkxLTIuNjgsMTEuNjctLjA5LDMuOTQtLjE0LDcuNjctLjE0LDExLjE5cy4wNCw3LjMuMTQsMTEuMzNjLjI3LDcuMTQsMi4xLDEyLjM0LDUuNDksMTUuNTgsMy4zOSwzLjI1LDcuNzgsNC44OCwxMy4xOCw0Ljg4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg1Ni42OSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgzNC40N2M5LjE1LDAsMTYuOCwxLjQ0LDIyLjkzLDQuMzMsNi4xMywyLjg4LDEwLjgyLDcuMDksMTQuMDcsMTIuNjMsMy4yNSw1LjU0LDQuOTYsMTIuMzgsNS4xNSwyMC41My4wOSw0LjAzLjE0LDcuNTUuMTQsMTAuNTdzLS4wNSw2LjUtLjE0LDEwLjQ0Yy0uMjcsOC41MS0xLjk3LDE1LjU2LTUuMDgsMjEuMTUtMy4xMSw1LjU4LTcuNjksOS43My0xMy43MywxMi40My02LjA0LDIuNy0xMy41OSw0LjA1LTIyLjY2LDQuMDVoLTM1LjE1Wk04NzUuMDksMzA3LjkyaDE2LjA3YzQuNTgsMCw4LjMzLS42OSwxMS4yNi0yLjA2LDIuOTMtMS4zNyw1LjEtMy41NSw2LjUyLTYuNTIsMS40Mi0yLjk3LDIuMTctNi44NCwyLjI3LTExLjYuMDktMi42NS4xNi01LjAzLjIxLTcuMTQuMDQtMi4xMS4wNC00LjIxLDAtNi4zMi0uMDUtMi4xLS4xMi00LjQ0LS4yMS03LS4xOC02Ljg3LTEuOTUtMTEuOTItNS4yOS0xNS4xNy0zLjM0LTMuMjUtOC40OS00Ljg4LTE1LjQ1LTQuODhoLTE1LjM4djYwLjY5WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTk2NC42NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAxOCwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2MS4yNGMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3YxMS42N2MwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDMuMjV2MjMuMjFoNDAuNTFjMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTEuNjdjMCwuOTItLjMyLDEuNy0uOTYsMi4zM3MtMS40Ni45Ni0yLjQ3Ljk2aC00MC41MXYzMi41NGMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTQuNTZaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTExMi4yNSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTE2NS41NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2Mi4yYzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ni45NiwyLjQ3djEwLjk5YzAsLjkyLS4zMiwxLjY5LS45NiwyLjMzcy0xLjQ3Ljk2LTIuNDcuOTZoLTQ0LjQ5djIxLjU2aDQxLjQ3YzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ny45NiwyLjQ3djEwLjE2YzAsLjkyLS4zMiwxLjctLjk2LDIuMzMtLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDEuNDd2MjIuMjVoNDUuNTljMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTAuODVjMCwxLjAxLS4zMiwxLjgzLS45NiwyLjQ3LS42NC42NC0xLjQ3Ljk2LTIuNDcuOTZoLTYzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTI2Mi43LDMyNS42M2MtMS4wMSwwLTEuODMtLjMyLTIuNDctLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTg5LjI1YzAtMS4wMS4zMi0xLjgzLjk2LTIuNDcuNjQtLjY0LDEuNDYtLjk2LDIuNDctLjk2aDM0LjQ3YzkuMTUsMCwxNi44LDEuNDQsMjIuOTMsNC4zMyw2LjEzLDIuODgsMTAuODIsNy4wOSwxNC4wNywxMi42MywzLjI1LDUuNTQsNC45NiwxMi4zOCw1LjE1LDIwLjUzLjA5LDQuMDMuMTQsNy41NS4xNCwxMC41N3MtLjA1LDYuNS0uMTQsMTAuNDRjLS4yNyw4LjUxLTEuOTcsMTUuNTYtNS4wOCwyMS4xNS0zLjExLDUuNTgtNy42OSw5LjczLTEzLjczLDEyLjQzLTYuMDQsMi43LTEzLjU5LDQuMDUtMjIuNjYsNC4wNWgtMzUuMTVaTTEyODEuMSwzMDcuOTJoMTYuMDdjNC41OCwwLDguMzMtLjY5LDExLjI2LTIuMDYsMi45My0xLjM3LDUuMS0zLjU1LDYuNTItNi41MiwxLjQyLTIuOTcsMi4xNy02Ljg0LDIuMjctMTEuNi4wOS0yLjY1LjE2LTUuMDMuMjEtNy4xNC4wNC0yLjExLjA0LTQuMjEsMC02LjMyLS4wNS0yLjEtLjEyLTQuNDQtLjIxLTctLjE4LTYuODctMS45NS0xMS45Mi01LjI5LTE1LjE3LTMuMzQtMy4yNS04LjQ5LTQuODgtMTUuNDUtNC44OGgtMTUuMzh2NjAuNjlaIi8+PC9nPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTM0OS45LDM0MWMtLjk4LDAtMS44Ny0uNC0yLjY2LTEuMTktLjgtLjc5LTEuMTktMS42OC0xLjE5LTIuNjYsMC0uNjEuMDYtMS4xNi4xOC0xLjY1bDQzLjE4LTExNy45NmMuMzctMS4zNSwxLjEzLTIuNTQsMi4zLTMuNTgsMS4xNi0xLjA0LDIuNzgtMS41Niw0Ljg3LTEuNTZoMjcuMTljMi4wOCwwLDMuNy41Miw0Ljg3LDEuNTYsMS4xNiwxLjA0LDEuOTMsMi4yNCwyLjMsMy41OGw0Mi45OSwxMTcuOTZjLjI0LjQ5LjM3LDEuMDQuMzcsMS42NSwwLC45OC0uNCwxLjg3LTEuMTksMi42Ni0uOC44LTEuNzUsMS4xOS0yLjg1LDEuMTloLTIyLjZjLTEuODQsMC0zLjIyLS40Ni00LjEzLTEuMzgtLjkyLS45Mi0xLjUtMS43NS0xLjc1LTIuNDhsLTcuMTctMTguNzRoLTQ5LjA2bC02Ljk4LDE4Ljc0Yy0uMjUuNzQtLjgsMS41Ni0xLjY1LDIuNDgtLjg2LjkyLTIuMzMsMS4zOC00LjQxLDEuMzhoLTIyLjZaTTM5My4wOCwyOTEuOTRoMzQuMThsLTE3LjI3LTQ4LjUxLTE2LjksNDguNTFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNDkzLjM5LDM0MWMtMS4zNSwwLTIuNDUtLjQzLTMuMzEtMS4yOS0uODYtLjg2LTEuMjktMS45Ni0xLjI5LTMuMzF2LTExOS40M2MwLTEuMzUuNDMtMi40NSwxLjI5LTMuMzFzMS45Ni0xLjI5LDMuMzEtMS4yOWgyNC42MmMxLjM1LDAsMi40NS40MywzLjMxLDEuMjkuODYuODYsMS4yOSwxLjk2LDEuMjksMy4zMXYxMTkuNDNjMCwxLjM1LS40MywyLjQ1LTEuMjksMy4zMXMtMS45NiwxLjI5LTMuMzEsMS4yOWgtMjQuNjJaIi8+PC9nPjwvc3ZnPg==" width="99" height="22" alt="Sisältöä on muokattu tekoälyllä"></footer></body></html>

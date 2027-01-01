@@ -1,0 +1,556 @@
+<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><title>Eskon kannettava</title><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABgFBMVEWmaVOokFfeoFjtnzLk0m7ozpuzo5Pcbx/pWU8pHxKDMB+ZbCz/fwx7VSnYUEz3lTb3lznctpHg1sN/fwB5ZVV/f3+wXh3/Pz/yeyTDbUv2p1Hnm1H/8HRkJBS1VRTBPzrufSHwli3/qlXoWU/7mTn6xyr8wxv4p0vwiS4AAACpShZSJhD1m0P7x3IwFQqyUxfttypvNhb3uhiURhfwykn51k73tVYoDARmKRKROS2PRSzYditIGg3wpjT4uWT+9NjWlxi1Qzn75m/LaSf56s/XU0napyvqqBdyRSyLPBT11W0YCQHneyf60zZ2NibRTET3YFWRVzDQmiqxZC7KiBCtPTSnaRS0eBTqWVCzlm/76o1yRBOSVhP/f3+veC7NehT+8YhaMg5LNyluVEaQaUnCWxnJZhvOk1XpWU6SZzaziC7bpBjYtkvLuGz/AAA1IxioWC/QhDLUiUfVtpLp1bL9+eRURjSJWki8gxnERTz5V1H11oxMLSN/AABwKSOPZBrOzJidAAAAgHRSTlP///vk////8qX/9vYC/xdPoP//Av8CFwRQ/06vCtau/5kRA/7+///+/gD+/v7+///////////+//7///7+/////////////////////v/+//////7/////0v////8C/////////////0///////wH//////////////wj//wL//8EWZyYAAAcJSURBVHjajZeHe6LKGsbHkr57tp56T7n3CgIBERQVUAyosWtiX6Mxyab3Xnaz5V8/31hRk03e51FkmPc3XxkVEAM6WWVO9qY/OJ6tD9N7J8zqCfYieK0yzN6Qe3HxGYy9thEDVpmfppcHV5YRQre36EHGIkp+yRvdedM/YQLC/g8m/+L7m4+gzaSyNOo20OYX/nRm5vcu4QMmoJPVz8Ph5xU2wwcCPPvFGPJ/ym9+5AN8IJ9H/TQ+r56gz4w5fgx2JC+sJRHmssqQ/+Y0wHrPRGUwfXma+YyYveWRUPNWV5igoyLP8/n+IGJZPqQGaTormgJb3mPQr6PdM1CY4iiKoktsINMjLIZ4PnkBoxwdVM29+BXtjVZaLYiiKLNiIRhV2W89ACtGOcpSEFlWZs3V3UPTowAlhCYvJ+ubPA8Z96pg/M5BWTIzqF5/z5s7PI3G9t+nzQWst5OZDM+GupMNVQ5NnmYyk7EJy7eh/YTGNsunretYLLZww/OZ0y25O1gJ1aGJfGbyOjYMcIwDHLcLALh+nzkNbNb7gK2FyQzPf4xdx5DyFECZAMLC2xt+5rI/2VCvrjf5mcmFhatb4ykArIYJsYm3bxq9gi+Ku1CW2PXCVT3veArgmK3H2nWc2B9EqxTewGDs6k3SeBqwmEKXV1cT9X110LAlpWS9fHNZTyqOpwGOxVlvab+giuaLindePSvIo/6HAZCye97tlk07Zlkpbc/Pp4zl5wEcSgkIrGKoWIpRMZYUa3DenR+f+RjgnN6JyjeWY7v9fsJ+XLe8ZCkq2FSeBVh2GGfJEkFkRbFG2iNdHTTPg6lvzwJU2P0Dq/V8be28KJADxYstd1JdegqwZNzW7VKxWoykpVwOfE5nF+Ahfb6I5aP66YcAY+t4ZT0SWY/cFSPkiDwk6UsXjlHlccBS4Xh9fQUU8flqR/YRgBOUO2itW4byMAMq+2lYfWVixUc6SaGWBk/P2BdZFSL25NKDgMq+SxMiePn2gvqRzzkOyB3oAmlPLj4AqFjWJSmdXk93IxZ037C3o2JNSJBH+XGAgdZJMhKRfP2cdfIhgND0eDzkQf/fAfXrtyJBn7Bd6HZOt+XG7OCt6kAQvP+MAFS7T8j5fNIh7J1DXD2nM1HMjfs9zvKax5OIHyFjCFCx2PGu8x+lIYiy0I7do+dMzv5HvQqAssdnMcwAtV06IQ4Hj6ecaAOEMomDBWlaHOvw8DABZjcMlvVEXDUBKhafB2ddBIuTLOtObIxbpYF8El5B8gu2eE3XE2triURnP3UAynF7z+g66QFv+U7wS6Z2jCgHkd5Va/p31AdU9o88eK+XdTJxGBckqTMRigpllUgIJh7XNC2hCbhDTlxjoXjXnO0BDEu6nIBhoVY+jJPYjr2SED9ofX/Z2Nhge9oQG81mtXYHFYBMhZZqdACqL7EmkB5NOMJeXMxi63tjg4X7lAAfAoFXllkWPvEwloFbjw1vVU+Q5JyCAUsvSdsaVFry5bD34HsDW/kQK4qplBdrHgQHfJJKiWyID+A/3kZVF+YUDJgjyzUbLppQrIkhfHskih3XsLxtAEAxBdYIye5iAwBGSytKUFq92r4xAjNMdnc0/6hS7AwryjUMmJ2D1RO1Bh8IiSkvuErRbXeXMRWNRoOgbDaLDztTU9ttLLydeUNso8miJdXiI2FxiEjEbnDAnB3wZWma6EijCILjuic0KBvcgUlASH5BL48lvboRgDs4+CvZie7AgtmesS/K76e4/meKAxpNA4M9TSKJgNQzvPfMvb0dDdIcvorncn6XizIjeiculyvcg6kb90hvQm/ZUsm9Q3PW8MDkSg/mjYRDdedoF+zlPWrCHaQMcXNgdg38FDUI+mFpFCVurYRRU+TFIE1QYE6nB0FrxFPSqAvW5eJQki9gFwa42otS4aHkHxeVLNxTHMpswXSO4MKdkNugiWcROHY3zHHI4uqk3B2E2uFQnuHXgqEwuFDbH57wExTunv/+uX5C84phOCAbvPnTvY7hDPyDAnLUaC443a5SyTBN2NBrUwLYMlR+7dyL7/EHveVKnV2qaQQtJ/008Rr98VC/ud6YN7khFloXXFvWVoFl1TYJSh6U8xRNvEJ/WscJ0Mn+olwLnh9kGf8iyfmtXao7QfIHZZYjbC8Q80fHzw1/dzjTSdgVtu7u7sJGD5vWinpDVu0Vg/7P/Ae2rQtv/UebjxlweXAdvtA0AKKv4aHrxc//s1HU7i7sfcpP0I8gaHptjTad0dlsdF7+68+v7xDzjvllFjKUvedQOwIj8E8GPUagzSfZqamge45hvuJH3xcMZMGV8iEvgVOku/rRJoIAprJ//4Kt+OEbDq9sGmUVRbr3m/VjAk5h6je8fgeA9fOr1zZKlNu2pwFT//3tHfO1/fj/L48h5QMGhAd9AAAAAElFTkSuQmCC"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}:root{color-scheme:light;--bg:#fff;--fg:#1d2528;--m:#566468;--l:#d5dcdd;--a:#9c1f18;--s:#f5e3e1;--w:#fff1dc;--wl:#b4520e}
+
+:root[data-theme=dark]{--bg:#15191a;--fg:#e7ecec;--m:#a3b0b2;--l:#364143;--a:#7fd0d8;--s:#1e2829;--w:#3a2913;--wl:#f0a860}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,sans-serif}main,header{max-width:46rem;margin:auto;padding:1.5rem 1.1rem}
+header p{color:var(--m)}a{color:var(--a)}section{border-top:4px solid var(--a);padding-top:1rem;margin-bottom:5rem}h1{font-size:clamp(1.5rem,7vw,2rem);line-height:1.2}h2{font-size:1.4rem;line-height:1.3;margin-top:3rem}
+li{margin:.45rem 0}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:1rem}th,td{text-align:left;vertical-align:top;padding:.5rem .7rem;border-bottom:1px solid var(--l)}
+pre{background:var(--s);padding:1rem;overflow-x:auto;border-radius:8px;font-size:.9rem}code{font-family:ui-monospace,monospace}figure{margin:1.5rem 0}figure svg{width:100%;height:auto;display:block;font-family:system-ui,sans-serif}figcaption{color:var(--m);font-size:.95rem;margin-top:.4rem}
+details{border:1px solid var(--l);border-radius:8px;padding:.7rem 1rem;margin:1rem 0}summary{cursor:pointer;font-weight:600;color:var(--a)}.vahv{background:var(--w);border-left:5px solid var(--wl);padding:.8rem 1rem;border-radius:4px}
+fieldset{border:1px solid var(--l);border-radius:8px;margin:1rem 0;padding:.6rem 1rem;min-width:0}legend{font-weight:600}label{display:block;padding:.4rem 0;cursor:pointer}.palaute{background:var(--s);padding:.6rem .8rem;border-radius:6px}.vt.vt{display:inline-flex;margin:0;align-items:center;gap:6px;border:2px solid #141527;border-radius:99px;padding:3px 11px 3px 7px;font-size:.86rem;line-height:1.3;font-weight:500;color:#141527!important;background:#fff;text-align:left}.vt.vt b{display:inline;font:inherit;font-weight:700;color:inherit!important}.vt svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.vt.vt-arvioidaan{background:#ffd23f}.vt.vt-loppuun{background:#8be0b3}.vt-kertaus{border-style:dashed}
+.vt-rivi{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0}.vt-laatikko{background:#fff;border-radius:20px;padding:18px 22px;margin:18px 0}.vt-laatikko h2,.vt-laatikko h3{font-size:1.1rem;margin:0 0 12px}.vt-laatikko.vt-lista{padding:18px 22px;margin:18px 0}.vt-laatikko>p{margin:0}.vt-lista.vt-lista{list-style:none;padding:0;margin:0;display:grid;gap:16px}.vt-lista li{margin:0;padding:0}.vt-lista.vt-lista p{margin:6px 0 0}.vt-lista.vt-lista .vt-missa{font-size:.94rem;opacity:.85;margin-top:2px}.vt-pieni{margin:14px 0 18px}.vt-pieni summary{cursor:pointer;font-weight:700}.vt-pieni[open] summary{margin-bottom:12px}.vt-pieni[open] .vt-rivi{display:none}
+.vt-taulu{position:relative;overflow-x:auto;background:#fff;border-radius:20px;padding:6px 12px}.vt-taulu table{border-collapse:collapse;width:100%;min-width:820px;font-size:.92rem}.vt-taulu th,.vt-taulu td{padding:8px;border-bottom:1px solid #e6ddd6;text-align:left;vertical-align:middle;color:#141527;background:none}.vt-taulu td:first-child{min-width:230px}.vt-taulu td+td,.vt-taulu thead th+th{text-align:center}.vt-taulu tr.vt-osio th{padding-top:18px;font-size:1rem}.vt-taulu .vt{padding:3px;border-radius:50%}.vt-taulu .vt svg{width:20px;height:20px}.vt-piilo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vt-selitys{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:14px 0}</style></head><body><header><h1>Eskon kannettava</h1><p><a href="index.html">Takaisin kurssin etusivulle</a></p><aside class="vahv"><strong>Kurssi on työn alla.</strong> Ohjeita ei ole vielä kokeiltu oikeilla laitteilla. Asiantuntija ei ole tarkistanut turvallisuusohjeita, kuten virran irrottamista ja akkujen käsittelyä, joten ne ovat vahvistamatta. Ohjeita ei anneta opiskelijoille ennen tarkistusta.</aside><ol><li><a href="#01-viesti-ruudulla">Viesti, joka täyttää ruudun</a>, 2 tuntia 30 minuuttia</li><li><a href="#02-kuvat-turvaan">Kahdentoista vuoden kuvat turvaan</a>, 2 tuntia 20 minuuttia</li><li><a href="#03-tutki-kannettava">Tutki kannettava ennen avaamista</a>, 2 tuntia 20 minuuttia</li><li><a href="#04-avaa-ja-irrota-akku">Avaa kannettava ja irrota akku ensin</a>, 2 tuntia 45 minuuttia</li><li><a href="#05-puhdista-ja-vaihda">Puhdista ja vaihda yksi osa</a>, 2 tuntia 40 minuuttia</li><li><a href="#06-asenna-windows">Asenna Windows puhtaalle levylle</a>, 3 tuntia 10 minuuttia</li><li><a href="#07-perustele-ja-opasta">Luovuta kone niin, että Esko pärjää</a>, 2 tuntia 20 minuuttia</li><li><a href="#08-arvioitava-eskon-kannettava">05 Arvioitava tehtävä: Eskon kannettava</a>, 6 tuntia</li></ol></header><main><section id="01-viesti-ruudulla"><h1 id="01-viesti-ruudulla-viesti-joka-täyttää-ruudun">Viesti, joka täyttää ruudun</h1>
+<h2 id="01-viesti-ruudulla-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 30 minuuttia. <strong>Tarvitset:</strong> paperia, kynän, harjoituskannettavan ja parin, opettajan tai tekoälyn, joka esittää Eskoa.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> rauhoittaa asiakkaan, erottaa pelottavan nettisivun oikeasta haittaohjelmasta ja tehdä ensimmäiset viisi asiaa oikeassa järjestyksessä.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Asiakkaan ja laitteen tarpeet</b> kertausta</span><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Toimenpiteen valinta</b> kertausta</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Asiakkaan ja laitteen tarpeet</b> kertausta</span><p>Opiskelija selvittää asiakkaan tarpeet ja laitteen asennus- ja huoltotarpeet.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Jarin ja Annan Xbox 360. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Toimenpiteen valinta</b> kertausta</span><p>Opiskelija valitsee tarvittavan toimenpiteen.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Jarin ja Annan Xbox 360. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><p>Opiskelija opastaa ja tukee asiakasta laitteen käytössä.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita akusta, virran irrottamisesta ja kannettavan avaamisesta. Koulun oma ohje vaurioituneesta akusta puuttuu.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: Esko on jo melkein maksanut</td>
+<td>8 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: ota Esko vastaan</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: etsi huijauksen merkit</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: kaksi eri tilannetta, kaksi eri alkua</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: viisi ensimmäistä minuuttia</td>
+<td>40 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: kirjoita Eskolle</td>
+<td>30 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> Eskolla on ohje, jonka avulla hän osaa toimia, jos sama tapahtuu kotona uudelleen.</p>
+<h2 id="01-viesti-ruudulla-esko-on-jo-melkein-maksanut">Esko on jo melkein maksanut</h2>
+<p>Esko tulee Pajaan kannettava sylissä, kansi auki. Ruudulla on punainen ikkuna. Siinä lukee, että kone on lukittu, tiedostot tuhotaan ja apua saa soittamalla numeroon heti. Koneesta kuuluu hälytysääni. Esko on hengästynyt ja kysyy: "Ehdinkö vielä soittaa?"</p>
+<p>Ensimmäinen työsi on Esko, ei kone. Pelästynyt ihminen ei kuule ohjeita. Sano rauhallisesti: "Hyvä, että tulit. Et soita minnekään. Me katsotaan tämä yhdessä." Hiljennä ääni koneen näppäimestä. Kun meteli loppuu, kumpikin ajattelee paremmin.</p>
+<p>Viesti on tehty niin, ettei ajattelemiseen jää aikaa. Siinä on lähtölaskenta, punainen väri, ison yrityksen nimi ja puhelinnumero. Kiire on huijarin tärkein työkalu. Jos Esko soittaa, ystävällinen ääni pyytää asentamaan ohjelman, jolla konetta voi ohjata etänä. Sen jälkeen hän pyytää pankkitunnuksia tai maksua.</p>
+<p>Useimmiten tällainen ikkuna on tavallinen <strong>nettisivu</strong>, joka on avattu koko ruudun kokoiseksi. Mitään ei ole lukittu. Microsoft kertoo <a href="https://support.microsoft.com/fi-fi/help/4013405/windows-protect-from-tech-support-scams">ohjeessaan</a>, että sen virheilmoituksissa ei ole koskaan puhelinnumeroa. Jo numero ruudulla paljastaa siis huijauksen.</p>
+<p>Joskus kone on oikeasti saanut <strong>kiristysohjelman</strong>. Se salaa tiedostot, eikä niitä saa auki. Ruudulla on silloin maksuohje, ja tiedostojen nimet ovat muuttuneet. Tilanne on vakavampi, ja se hoidetaan toisin.</p>
+<p>Kysy kolme asiaa heti: <strong>Soititko? Asensitko jotain? Annoitko tunnuksia tai maksoitko?</strong> Kysy ne ilman moitetta. Esko häpeää jo valmiiksi. Jos hän epäröi, sano: "Tämä tapahtuu monelle, myös tietokoneiden kanssa työskenteleville." Jos hän on antanut pankkitunnuksensa, kone saa odottaa. Silloin hän soittaa pankkiinsa heti, pankin omasta sovelluksesta tai kortin takaa löytyvään numeroon.</p>
+<h2 id="01-viesti-ruudulla-harjoitus-ota-esko-vastaan">Harjoitus: Ota Esko vastaan</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Pari tai opettaja esittää Eskoa. Hän lukee kortin, mutta sinä et.</p>
+<details><summary>Eskon kortti, vain Eskon esittäjälle</summary>
+<p>Olet 68 ja peloissasi. Puhut nopeasti. Ikkuna tuli, kun etsit reseptiä. Soitit numeroon, mutta suljit puhelun, kun mies alkoi puhua englantia. Kerrot soitosta vain, jos sinulta kysytään suoraan. Et ole asentanut mitään etkä antanut tunnuksia. Koneella on 12 vuoden valokuvat lapsenlapsista, eikä niitä ole missään muualla. Kone on myös ollut pitkään kuuma ja hidas, ja akku kestää vain puoli tuntia. Jos sinua kuunnellaan rauhassa, rauhoitut.</p>
+</details>
+
+<ol type="1">
+<li>Tervehdi ja sano yksi rauhoittava lause.</li>
+<li>Kysy kolme kiireellistä kysymystä.</li>
+<li>Kysy vasta sitten, mitä koneella tehdään ja mitä siinä on tallella.</li>
+<li>Kysy muista vaivoista: lämpö, ääni, akku, nopeus.</li>
+<li>Toista, mitä kuulit, ja kerro, mitä seuraavaksi tapahtuu.</li>
+<li>Kirjoita työtilaus. Merkitse valokuvat kohtaan "ei saa kadota".</li>
+</ol>
+<p><strong>Valmis, kun</strong> tiedät soitosta, valokuvista ja akusta ja Esko on rauhallisempi kuin tullessaan.</p>
+<p>Jos teet yksin, anna kortti tekoälylle ja pyydä sitä vastaamaan Eskona yksi viesti kerrallaan.</p>
+<h2 id="01-viesti-ruudulla-harjoitus-etsi-huijauksen-merkit">Harjoitus: Etsi huijauksen merkit</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Kuva on tehty tätä harjoitusta varten. Numero ei ole oikea.</p>
+<figure><svg viewBox="0 0 860 500" role="img" aria-label="Harjoituskuva huijausviestistä. Yläreunassa näkyy selaimen osoiterivi, jossa on outo osoite. Punaisella pohjalla lukee: VAROITUS! Tietokoneesi on lukittu. Tiedostot tuhotaan, aikaa 04.59. Älä sammuta koneesi. Soita heti tekniseen tukeen, numero 0X0 000 0000. Alhaalla painike: Maksa ja avaa."><rect width="860" height="500" rx="12" fill="#3a3f44"/><rect x="14" y="14" width="832" height="40" rx="6" fill="#e8eaed"/><circle cx="36" cy="34" r="7" fill="#9aa0a6"/><circle cx="58" cy="34" r="7" fill="#9aa0a6"/><rect x="82" y="21" width="600" height="26" rx="13" fill="#fff"/><text x="100" y="40" font-size="16" fill="#333">turva-tuki-windows-apu.esimerkki/lukittu</text><text x="764" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#333">HARJOITUS</text><rect x="14" y="54" width="832" height="432" fill="#a31515"/><text x="430" y="112" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">VAROITUS!!</text><text x="430" y="156" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">Tietokoneesi on LUKITTU virus takia</text><text x="430" y="196" text-anchor="middle" font-size="20" fill="#fff">Kaikki tiedostot ja pankki tiedot tuhotaan, aikaa:</text><rect x="340" y="214" width="180" height="62" rx="8" fill="#111"/><text x="430" y="258" text-anchor="middle" font-size="40" font-weight="700" fill="#ffd54a">04:59</text><text x="430" y="314" text-anchor="middle" font-size="20" fill="#fff">ÄLÄ SAMMUTA koneesi tai menetät kaiken</text><rect x="160" y="336" width="540" height="62" rx="8" fill="#fff"/><text x="430" y="375" text-anchor="middle" font-size="24" font-weight="700" fill="#a31515">Soita HETI tekniseen tukeen: 0X0 000 0000</text><rect x="310" y="414" width="240" height="44" rx="22" fill="#ffd54a"/><text x="430" y="443" text-anchor="middle" font-size="19" font-weight="700" fill="#111">Maksa ja avaa</text></svg><figcaption>Harjoituskuva. Viesti, osoite ja numero on keksitty tätä kurssia varten.</figcaption></figure>
+
+<ol type="1">
+<li>Etsi kuvasta kuusi asiaa, joista huomaat huijauksen.</li>
+<li>Kirjoita jokaisesta, miksi se saa ihmisen toimimaan nopeasti tai väärin.</li>
+<li>Kirjoita, miten oikea Windowsin varoitus eroaa tästä.</li>
+<li>Näytä kuva jollekin ja pyydä häntä sanomaan ensimmäinen ajatuksensa.</li>
+</ol>
+<p><strong>Valmis, kun</strong> kuudella merkillä on selitys.</p>
+<details><summary>Mallivastaus</summary>
+<p>1. Puhelinnumero: oikeassa ilmoituksessa sitä ei ole. 2. Lähtölaskenta: luo kiireen. 3. Uhkaus tiedostojen tuhoamisesta. 4. Kielto sammuttaa kone: estää sinua pääsemästä pois. 5. Selaimen osoiterivi näkyy yläreunassa, joten kyse on nettisivusta. 6. Kömpelö kieli ja iso yritys, jonka nimeä ei kerrota tarkasti.</p>
+</details>
+
+<h2 id="01-viesti-ruudulla-kaksi-eri-tilannetta-kaksi-eri-alkua">Kaksi eri tilannetta, kaksi eri alkua</h2>
+<p>Miten tiedät, kumpi Eskolla on? Kokeile, saatko ikkunan pois. Paina näppäintä <strong>F11</strong> tai pidä <strong>Esc</strong> painettuna. Jos selaimen reunat tulevat esiin, kyse on nettisivusta. Jos ikkuna ei lähde, paina yhtä aikaa <strong>Ctrl, Alt ja Delete</strong>, avaa Tehtävienhallinta ja sulje selain. Kun selain avataan uudelleen, vanhoja sivuja ei palauteta.</p>
+<p>Katso sitten Eskon tiedostoja. Hän avaa itse yhden kuvan ja yhden asiakirjan. Jos ne aukeavat ja nimet ovat ennallaan, tiedostoja ei ole salattu.</p>
+<p>Jos tiedostot <strong>eivät</strong> aukea ja niillä on outo pääte, toimi näin. Irrota kone verkosta: verkkojohto irti ja langaton yhteys pois. Näin ohjelma ei leviä muihin koneisiin. Älä sammuta konetta. <a href="https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/publication/KiristyshaittaohjelmaToimintaohje.pdf">Kyberturvallisuuskeskuksen ohjeessa</a> neuvotaan pitämään laite päällä, koska sen muistissa voi olla tietoa, josta on apua. Ohje on tehty yrityksille, mutta sama sopii tähänkin. Ota ruudusta kuva puhelimella ja kutsu opettaja. Lunnaita ei makseta. Maksaminen ei takaa, että tiedostot palaavat.</p>
+<p>Älä kytke koneeseen muistitikkua tai ulkoista levyä, ennen kuin tiedät, kumpi tilanne on. Kiristysohjelma salaa myös ne, ja silloin häviäisi ainoakin kopio.</p>
+<p>Jos Esko ehti antaa etäyhteyden, tilanne on näiden kahden välissä. Tiedostot voivat olla kunnossa, mutta joku toinen on käynyt koneella. Irrota verkko, poista asennettu ohjelma, tarkista kone kokonaan Windowsin suojauksella ja vaihda salasanat <strong>toisella laitteella</strong>. Windowsin asentaminen puhtaasti on silloin varmin ratkaisu.</p>
+<p>Kirjaa, mitä teit ja missä järjestyksessä. Esko voi tarvita tietoa pankille tai poliisille.</p>
+<h2 id="01-viesti-ruudulla-harjoitus-viisi-ensimmäistä-minuuttia">Harjoitus: Viisi ensimmäistä minuuttia</h2>
+<p>Aikaa kuluu noin 40 minuuttia. Harjoittelet koneella, jossa ei ole haittaohjelmaa.</p>
+<ol type="1">
+<li>Avaa selaimessa mikä tahansa turvallinen sivu ja paina F11. Nyt sivu täyttää ruudun kuten Eskolla.</li>
+<li>Poistu siitä kolmella tavalla: F11, Tehtävienhallinta ja selaimen sulkeminen näppäimillä Alt ja F4.</li>
+<li>Katkaise langaton yhteys tehtäväpalkista. Etsi myös, onko koneessa lentokonetila.</li>
+<li>Etsi Windowsin suojauksesta kohta, josta tehdään täydellinen tarkistus. Käynnistä pikatarkistus ja katso tulos.</li>
+<li>Katso asennettujen ohjelmien luettelo päivämäärän mukaan. Mikä asennettiin viimeksi?</li>
+<li>Tee yhden sivun toimintakortti: vasemmalla nettisivu, oikealla salatut tiedostot, alhaalla etäyhteys annettu. Kirjoita jokaiseen ensimmäiset viisi tekoa.</li>
+</ol>
+<p><strong>Valmis, kun</strong> poistut koko ruudun sivusta alle kymmenessä sekunnissa ja kortti on valmis.</p>
+<details><summary>Mallivastaus: kortin kolme alkua</summary>
+<p><strong>Nettisivu:</strong> ääni pois, F11 tai Tehtävienhallinta, selain kiinni, avaa kaksi tiedostoa, tarkista kone.</p>
+<p><strong>Salatut tiedostot:</strong> verkko irti, kone jää päälle, kuva ruudusta, mitään ei kytketä koneeseen, kutsu opettaja.</p>
+<p><strong>Etäyhteys annettu:</strong> verkko irti, pankki tarvittaessa heti, ohjelma pois, salasanat toisella laitteella, puhdas asennus.</p>
+</details>
+
+<h2 id="01-viesti-ruudulla-harjoitus-kirjoita-eskolle">Harjoitus: Kirjoita Eskolle</h2>
+<p>Aikaa kuluu noin 30 minuuttia. Esko haluaa jääkaapin oveen lapun. Kirjoita se niin, että pelästynyt ihminen osaa lukea sen.</p>
+<ol type="1">
+<li>Enintään neljä ohjetta. Jokaisessa on yksi teko.</li>
+<li>Iso teksti ja tyhjää tilaa.</li>
+<li>Yksi lause, joka kertoo, ettei ole kiire.</li>
+<li>Mihin hän soittaa: Pajan numeron paikka ja pankin numeron paikka. Jätä numerot tyhjiksi.</li>
+</ol>
+<p>Pyydä sitten jotakuta lukemaan lappu viidessä sekunnissa. Mitä hän muistaa siitä?</p>
+<p><strong>Valmis, kun</strong> lukija muistaa vähintään kaksi ohjetta.</p>
+<details><summary>Mallivastaus</summary>
+<p><strong>Ei ole kiire.</strong><br>1. Älä soita ruudulla näkyvään numeroon.<br>2. Paina F11. Jos ikkuna jää, sulje kone virtanapista.<br>3. Jos annoit pankkitunnukset, soita heti pankkiin: ______<br>4. Kysy apua Pajasta: ______</p>
+<p>Kotona sammuttaminen on riittävän hyvä ohje, koska lähes aina kyse on pelkästä nettisivusta. Pajassa tutkit tilanteen tarkemmin.</p>
+</details>
+
+<h2 id="01-viesti-ruudulla-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="1"><legend>Ruudulla lukee Microsoftin nimi ja puhelinnumero. Mistä tiedät, että se on huijaus?</legend><label><input type="radio" name="01-viesti-ruudulla0" value="0"> Teksti on punainen</label><label><input type="radio" name="01-viesti-ruudulla0" value="1"> Microsoftin virheilmoituksissa ei ole puhelinnumeroa</label><label><input type="radio" name="01-viesti-ruudulla0" value="2"> Koneesta kuuluu ääni</label><p class="palaute" hidden aria-live="polite">Väri ja ääni voivat kuulua oikeaankin varoitukseen. Puhelinnumero ei kuulu.</p></fieldset><fieldset data-o="0"><legend>Eskon tiedostot eivät aukea, ja niiden nimet ovat muuttuneet. Mitä teet ensin?</legend><label><input type="radio" name="01-viesti-ruudulla1" value="0"> Irrotan koneen verkosta</label><label><input type="radio" name="01-viesti-ruudulla1" value="1"> Kytken ulkoisen levyn ja kopioin kaiken</label><label><input type="radio" name="01-viesti-ruudulla1" value="2"> Maksan, jotta tiedostot palaavat</label><p class="palaute" hidden aria-live="polite">Verkosta irrottaminen estää leviämistä. Ulkoinen levy voisi salautua myös.</p></fieldset><fieldset data-o="2"><legend>Esko kertoo antaneensa pankkitunnuksensa puhelimessa. Mikä on kiireellisintä?</legend><label><input type="radio" name="01-viesti-ruudulla2" value="0"> Puhdistaa kone</label><label><input type="radio" name="01-viesti-ruudulla2" value="1"> Poistaa etäohjelma</label><label><input type="radio" name="01-viesti-ruudulla2" value="2"> Hän soittaa pankkiinsa</label><p class="palaute" hidden aria-live="polite">Rahat ovat vaarassa nyt. Kone voi odottaa.</p></fieldset></div>
+</section><section id="02-kuvat-turvaan"><h1 id="02-kuvat-turvaan-kahdentoista-vuoden-kuvat-turvaan">Kahdentoista vuoden kuvat turvaan</h1>
+<h2 id="02-kuvat-turvaan-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 20 minuuttia. <strong>Tarvitset:</strong> harjoituskannettavan, tyhjän muistitikun tai ulkoisen levyn, laturin ja opettajan tekemän kansion, jossa on harjoituskuvia.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> kopioida asiakkaan tiedostot, todistaa, että kopio on ehjä, ja tehdä työn katsomatta hänen yksityisiä asioitaan.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Määräykset</b> kertausta</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Määräykset</b> kertausta</span><p>Opiskelija noudattaa asennus- ja huoltotöihin liittyviä määräyksiä.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Lumin tulostin. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><p>Opiskelija testaa laitteen toiminnan ja varmistaa, että se on luovutettavissa asiakkaalle.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><p>Opiskelija opastaa ja tukee asiakasta laitteen käytössä.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita akusta, virran irrottamisesta ja kannettavan avaamisesta. Koulun oma ohje vaurioituneesta akusta puuttuu.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: levyn voi ostaa, kuvia ei</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: etsi kaikki, mikä on tärkeää</td>
+<td>30 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: kopioi ja todista</td>
+<td>45 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: avain toisen ihmisen kotiin</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: palauta yksi kadonnut kansio</td>
+<td>21 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: tee Eskolle varmuuskopion tapa</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> tiedostot ovat kahdessa paikassa, kopio on avattu ja Eskolla on tapa jatkaa kopiointia itse.</p>
+<h2 id="02-kuvat-turvaan-levyn-voi-ostaa-kuvia-ei">Levyn voi ostaa, kuvia ei</h2>
+<p>Haluaisit jo avata koneen. Ruuvimeisseli on kädessä. Laita se vielä pois. Eskon koneessa on kahdentoista vuoden valokuvat, eikä niitä ole missään muualla. Jos levy hajoaa huollossa, kone korjataan, mutta kuvat ovat poissa.</p>
+<p>Siksi järjestys on aina sama: <strong>ensin tiedostot, sitten ruuvit</strong>. Näin tehdään myös silloin, kun vaihdat vain tuulettimen. Useimmiten kopiota ei tarvita. Et kuitenkaan tiedä etukäteen, milloin se kerta tulee.</p>
+<p>Missä tiedostot ovat? Asiakas sanoo "työpöydällä". Katso silti muualtakin. Kuvia voi olla kansioissa Kuvat, Lataukset, Asiakirjat ja Työpöytä, ja joskus suoraan levyn juuressa. Jotkut ovat vain <strong>pilvessä</strong>. Silloin kansiossa näkyy tiedoston nimi, mutta sen vieressä on pilven kuva. Jos kopioit sen ilman verkkoa, se ei siirry. Sähköpostit, selaimen kirjanmerkit ja ohjelmien omat tiedot jäävät helposti huomaamatta. Kysy Eskolta, mitä ohjelmia hän käyttää.</p>
+<p>Kun kopio on tehty, moni katsoo kansiota ja sanoo "siellä se on". Nimi ei todista vielä mitään. <strong>Todista kopio</strong> kolmella tavalla: vertaa tiedostojen määrää, vertaa kokoa ja avaa muutama tiedosto kopiosta. Jos alkuperäisessä on 3 412 tiedostoa ja kopiossa 3 398, neljätoista puuttuu. Etsi ne ennen kuin jatkat.</p>
+<p>Kopio ei saa olla samassa koneessa. Jos siirrät kuvat toiseen kansioon samalle levylle, sinulla on yhä yksi levy, joka voi hajota. Käytä ulkoista levyä tai muistitikkua, ja merkitse se Eskon nimellä ja päivämäärällä.</p>
+<p>Kun työ on valmis ja Esko on tarkistanut kuvansa, Pajan kopio <strong>poistetaan</strong> hänen luvallaan. Asiakkaan kuvat eivät jää varmuuden vuoksi laatikkoon.</p>
+<h2 id="02-kuvat-turvaan-harjoitus-etsi-kaikki-mikä-on-tärkeää">Harjoitus: Etsi kaikki, mikä on tärkeää</h2>
+<p>Aikaa kuluu noin 30 minuuttia. Opettaja on piilottanut harjoituskoneelle kuvia ja asiakirjoja viiteen paikkaan.</p>
+<ol type="1">
+<li>Kirjoita lista paikoista, joista etsit.</li>
+<li>Käy paikat läpi ja merkitse, mitä löytyi.</li>
+<li>Käytä resurssienhallinnan hakua. Hae kuvia hakusanalla <code>kind:picture</code>.</li>
+<li>Katso kansion ominaisuuksista tiedostojen määrä ja koko.</li>
+<li>Tarkista, onko jokin tiedosto vain pilvessä.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Paikka</th>
+<th>Tiedostoja</th>
+<th>Koko</th>
+<th>Kopioidaanko?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kuvat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Asiakirjat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Työpöytä</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Lataukset</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Muu</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> viisi paikkaa on löytynyt tai voit näyttää, mistä etsit.</p>
+<p>Jos opettaja ei ole tehnyt kansioita, tee ne itse. Lataa kymmenen vapaasti käytettävää kuvaa, jaa ne viiteen paikkaan ja odota seuraavaan päivään.</p>
+<h2 id="02-kuvat-turvaan-harjoitus-kopioi-ja-todista">Harjoitus: Kopioi ja todista</h2>
+<p>Aikaa kuluu noin 45 minuuttia. Kytke laturi, jotta kone ei sammu kesken.</p>
+<ol type="1">
+<li>Tarkista, että ulkoisella levyllä on tilaa enemmän kuin tiedostojen koko.</li>
+<li>Tee sinne kansio: <code>Esko-2027-01-15</code>. Käytä oikeaa päivää.</li>
+<li>Kopioi tiedostot. Käytä kopiointia, älä siirtämistä. Jos kopiointi katkeaa, alkuperäinen on silloin yhä tallella.</li>
+<li>Jos yksi tiedosto ei kopioidu, ohita se ja kirjaa nimi.</li>
+<li>Vertaa määrää ja kokoa.</li>
+<li>Avaa kopiosta viisi tiedostoa: ensimmäinen, viimeinen ja kolme keskeltä.</li>
+<li>Irrota levy Windowsin kautta. Kytke se <strong>toiseen koneeseen</strong> ja avaa yksi kuva.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Alkuperäinen</th>
+<th>Kopio</th>
+<th>Sama?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tiedostojen määrä</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Koko</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Viisi avattua tiedostoa</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Avautuu toisessa koneessa</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Valmis, kun</strong> jokaisella rivillä lukee "sama" tai erolle on selitys.</p>
+<details><summary>Miksi kopio avataan toisessa koneessa?</summary>
+<p>Jos kuva avautuu vain samalla koneella, se voi olla pelkkä pikakuvake alkuperäiseen. Toisessa koneessa huomaat sen heti.</p>
+</details>
+
+<h2 id="02-kuvat-turvaan-avain-toisen-ihmisen-kotiin">Avain toisen ihmisen kotiin</h2>
+<p>Eskon kone on auki edessäsi. Näet sähköpostin, pankin nimen selaimessa ja kansion, jonka nimi on "Yksityinen". Kukaan ei katso. Mitä teet?</p>
+<p>Ajattele, että Esko antaisi sinulle kotiavaimensa, jotta korjaisit hanan. Et avaisi hänen lipastoaan, vaikka se olisi raollaan. Kone on sama asia. Saat luvan tehdä <strong>sen työn, josta sovittiin</strong>. Kopioit kansion "Yksityinen", koska Esko pyysi kaikkia tiedostoja, mutta et avaa sitä.</p>
+<p>Jotkut tiedostot pitää avata, jotta kopio tulee todistetuksi. Kysy silloin Eskolta, mitkä viisi kuvaa voi katsoa. Vielä parempi on, että hän avaa ne itse.</p>
+<p>Salasanoja et tarvitse lähes koskaan. Jos kone vaatii kirjautumisen, Esko kirjoittaa salasanan. Jos hän jättää koneen huoltoon, sovi hänen kanssaan, miten kirjautuminen hoidetaan. Salasanaa ei kirjoiteta työtilaukseen, koneen tarraan eikä viestiin. Kun huolto on ohi, hän vaihtaa sen itse.</p>
+<p>Mitä teet, jos näet vahingossa jotain, mistä huolestut? Et kerro siitä kavereille etkä kopioi sitä. Kerro opettajalle. Hän tietää, mitä seuraavaksi tehdään.</p>
+<p>Luottamus menee nopeasti. Yksi valokuva, jonka joku näytti kahvitauolla, riittää. Sen jälkeen kukaan samassa kylässä ei tuo konettaan Pajaan. Siksi sanot jo alussa, mitä aiot katsoa: "Kopioin kaikki kansiot. Avaan viisi kuvaa, jotka sinä valitset." Esko tietää silloin, mihin hän antoi luvan, ja voi sanoa ei.</p>
+<p>Sama koskee omia kuviasi työstä. Kun kuvaat konetta raporttiin, sulje ruutu tai käännä se pois. Muuten kuvassa on Eskon sähköposti, ja se lähtee palautuksen mukana.</p>
+<h2 id="02-kuvat-turvaan-harjoitus-palauta-yksi-kadonnut-kansio">Harjoitus: Palauta yksi kadonnut kansio</h2>
+<p>Aikaa kuluu noin 21 minuuttia. Kopiosta on hyötyä vasta, kun sen saa takaisin.</p>
+<ol type="1">
+<li>Poista harjoituskoneelta yksi kansio, josta sinulla on todistettu kopio. Pyydä opettajalta ensin lupa.</li>
+<li>Palauta se ulkoiselta levyltä oikeaan paikkaan.</li>
+<li>Vertaa määrää ja avaa kolme tiedostoa.</li>
+<li>Kirjaa, kauanko palauttaminen kesti.</li>
+<li>Arvioi: jos kansio olisi sata kertaa suurempi, kauanko Esko odottaisi?</li>
+</ol>
+<p><strong>Valmis, kun</strong> kansio on paikallaan ja tiedät, kauanko palautus kestää.</p>
+<h2 id="02-kuvat-turvaan-harjoitus-tee-eskolle-varmuuskopion-tapa">Harjoitus: Tee Eskolle varmuuskopion tapa</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Kun kone on kunnossa, kuvat ovat taas yhdessä paikassa, ellei mikään muutu.</p>
+<ol type="1">
+<li>Kirjoita Eskolle kolme vaihtoehtoa: ulkoinen levy kerran kuussa, pilvi tai molemmat.</li>
+<li>Kirjoita jokaiseen hinta, vaiva ja mitä voi mennä pieleen.</li>
+<li>Valitse yksi, joka sopii 68-vuotiaalle, joka ei pidä uusista ohjelmista.</li>
+<li>Kirjoita siitä ohje, jossa on enintään viisi vaihetta.</li>
+<li>Lisää yksi lause: miten Esko huomaa, jos kopiointi ei ole toiminut.</li>
+</ol>
+<p><strong>Valmis, kun</strong> ohjeessa on teko, päivä ja tarkistus.</p>
+<details><summary>Mallivastaus</summary>
+<p>"Kuun ensimmäisenä päivänä: 1. Kytke sininen levy. 2. Avaa Kuvat-kansio. 3. Vedä uudet kuvat levyn kansioon. 4. Avaa yksi kuva levyltä. 5. Irrota levy ja laita se kaappiin, ei koneen viereen. Jos kuva ei aukea kohdassa neljä, soita minulle."</p>
+<p>Levy säilytetään irti koneesta, koska silloin sama haittaohjelma ei pääse siihen.</p>
+</details>
+
+<h2 id="02-kuvat-turvaan-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="1"><legend>Kopiossa on 3 398 tiedostoa ja alkuperäisessä 3 412. Mitä teet?</legend><label><input type="radio" name="02-kuvat-turvaan0" value="0"> Jatkan, koska ero on pieni</label><label><input type="radio" name="02-kuvat-turvaan0" value="1"> Etsin puuttuvat ennen kuin jatkan</label><label><input type="radio" name="02-kuvat-turvaan0" value="2"> Poistan alkuperäisestä ylimääräiset</label><p class="palaute" hidden aria-live="polite">Puuttuvat neljätoista voivat olla juuri ne tärkeät.</p></fieldset><fieldset data-o="0"><legend>Miksi kopio samalle levylle toiseen kansioon ei riitä?</legend><label><input type="radio" name="02-kuvat-turvaan1" value="0"> Jos levy hajoaa, molemmat häviävät</label><label><input type="radio" name="02-kuvat-turvaan1" value="1"> Kansion nimi muuttuu</label><label><input type="radio" name="02-kuvat-turvaan1" value="2"> Kuvien laatu huononee</label><p class="palaute" hidden aria-live="polite">Kopion pitää olla eri laitteessa.</p></fieldset><fieldset data-o="2"><legend>Näet kansion nimeltä Yksityinen. Esko pyysi kopioimaan kaiken. Mitä teet?</legend><label><input type="radio" name="02-kuvat-turvaan2" value="0"> Avaan sen, jotta tiedän, mitä kopioin</label><label><input type="radio" name="02-kuvat-turvaan2" value="1"> Jätän sen pois ja olen hiljaa</label><label><input type="radio" name="02-kuvat-turvaan2" value="2"> Kopioin sen avaamatta</label><p class="palaute" hidden aria-live="polite">Lupa koskee kopiointia, ei katsomista.</p></fieldset></div>
+</section><section id="03-tutki-kannettava"><h1 id="03-tutki-kannettava-tutki-kannettava-ennen-avaamista">Tutki kannettava ennen avaamista</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="04-avaa-ja-irrota-akku"><h1 id="04-avaa-ja-irrota-akku-avaa-kannettava-ja-irrota-akku-ensin">Avaa kannettava ja irrota akku ensin</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="05-puhdista-ja-vaihda"><h1 id="05-puhdista-ja-vaihda-puhdista-ja-vaihda-yksi-osa">Puhdista ja vaihda yksi osa</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section><section id="06-asenna-windows"><h1 id="06-asenna-windows-asenna-windows-puhtaalle-levylle">Asenna Windows puhtaalle levylle</h1>
+<h2 id="06-asenna-windows-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 3 tuntia 10 minuuttia. <strong>Tarvitset:</strong> kannettavan, jonka levyn saa tyhjentää, laturin, tyhjän vähintään 8 gigatavun muistitikun, toisen tietokoneen, verkkoyhteyden ja tiedostojen kopion.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> tehdä asennustikun, asentaa Windowsin puhtaasti ja palauttaa asiakkaan tiedostot.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Toimenpiteen valinta</b> kertausta</span><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Turvallinen asennus</b> kertausta</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Toimenpiteen valinta</b> kertausta</span><p>Opiskelija valitsee tarvittavan toimenpiteen.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Jarin ja Annan Xbox 360. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-kertaus"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v5h5"/></svg><b>Turvallinen asennus</b> kertausta</span><p>Opiskelija varmistaa, että asennus on turvallinen.</p><p class="vt-missa">Vaatimus on tehty loppuun tehtävässä Lumin tulostin. Tässä harjoittelet sitä lisää.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><p>Opiskelija testaa laitteen toiminnan ja varmistaa, että se on luovutettavissa asiakkaalle.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita akusta, virran irrottamisesta ja kannettavan avaamisesta. Koulun oma ohje vaurioituneesta akusta puuttuu.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: milloin puhdas asennus kannattaa?</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: tarkista viisi asiaa</td>
+<td>25 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: tee asennustikku</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: kohta, josta ei pääse takaisin</td>
+<td>6 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: asenna Windows</td>
+<td>65 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: viimeistele ja palauta tiedostot</td>
+<td>47 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> Windows on päivitetty, tiedostot ovat takaisin paikoillaan ja kaikki laitteen osat toimivat.</p>
+<h2 id="06-asenna-windows-milloin-puhdas-asennus-kannattaa">Milloin puhdas asennus kannattaa?</h2>
+<p>Puhdas asennus poistaa levyltä kaiken ja laittaa tilalle uuden Windowsin. Se on tehokas lääke, mutta sillä on sivuvaikutuksia: ohjelmat, asetukset ja kirjanmerkit häviävät. Esko joutuu opettelemaan koneensa uudelleen.</p>
+<p>Siksi kysyt ensin, <strong>mitä sillä korjataan</strong>. Jos levy on uusi ja tyhjä, muuta mahdollisuutta ei ole. Jos joku on ollut koneella etäyhteydellä, puhdas asennus on varmin tapa päästä eroon siitä, mitä hän jätti. Jos kone on vain hidas, katso ensin lämpö, levy ja käynnistyvät ohjelmat.</p>
+<p>Windowsissa on myös kevyempi vaihtoehto. Asetuksista löytyy toiminto <strong>Palauta tämä tietokone</strong>, joka asentaa Windowsin uudelleen ja voi säilyttää omat tiedostot. <a href="https://support.microsoft.com/en-us/help/4026602/">Microsoftin ohjeen</a> mukaan ohjelmat ja asetukset poistuvat silloinkin. Se riittää moneen ongelmaan, eikä tikkua tarvita. Kopio otetaan silti ensin.</p>
+<p>Tarkista, että kone <strong>kelpaa</strong> Windows 11:een. Jos ei, sama pohdinta kuin Pajan tiskikoneessa: toinen käyttöjärjestelmä, rajattu käyttö tai kierrätys. Älä asenna Eskolle järjestelmää, joka ei saa päivityksiä. Hän on juuri tullut huijatuksi, ja hän tarvitsee turvallisen koneen enemmän kuin moni muu.</p>
+<p>Entä <strong>lisenssi</strong>? Useimmissa kannettavissa oikeus Windowsiin on tallessa koneessa tai liitetty siihen verkossa. Kun asennat saman version, esimerkiksi Homen Homen tilalle, Windows tunnistaa sen itse, kun se pääsee verkkoon. Tuoteavainta ei yleensä tarvita. Netistä ostettu viiden euron avain on huono idea, vaikka se toimisi hetken.</p>
+<p>Kerro Eskolle ennen työtä, mitä häviää. "Kuvat säilyvät. Ohjelmat asennetaan uudelleen, ja selaimen salasanat eivät ehkä palaa." Kun hän kuulee sen nyt, se on tieto. Jälkikäteen se on pettymys.</p>
+<h2 id="06-asenna-windows-harjoitus-tarkista-viisi-asiaa">Harjoitus: Tarkista viisi asiaa</h2>
+<p>Aikaa kuluu noin 25 minuuttia. Et jatka, ennen kuin jokaisessa on vastaus.</p>
+<ol type="1">
+<li><strong>Kopio.</strong> Avaa kopiosta kolme tiedostoa vielä kerran.</li>
+<li><strong>Lupa.</strong> Kirjaa, että levyn saa tyhjentää, ja kenen luvalla.</li>
+<li><strong>Versio.</strong> Katso Asetuksista, onko koneessa Home vai Pro ja onko se aktivoitu.</li>
+<li><strong>Salaus.</strong> Jos levy on salattu BitLockerilla, omistaja hakee palautusavaimen omalta Microsoft-tililtään. Sinä et kirjaudu hänen tililleen.</li>
+<li><strong>Ohjelmat.</strong> Kuvaa asennettujen ohjelmien luettelo. Kysy, mitä niistä käytetään.</li>
+</ol>
+<p>Jos kone ei käynnisty, kohdat 3 ja 5 kysytään asiakkaalta.</p>
+<p><strong>Valmis, kun</strong> viidessä kohdassa on vastaus ja opettaja on antanut luvan tyhjentää levyn.</p>
+<h2 id="06-asenna-windows-harjoitus-tee-asennustikku">Harjoitus: Tee asennustikku</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Tikun tekeminen kestää, joten lue sillä aikaa seuraava teksti.</p>
+<ol type="1">
+<li>Ota tyhjä tikku, jossa on vähintään 8 gigatavua. <strong>Kaikki tikulla oleva häviää.</strong> Katso vielä kerran, mitä siinä on.</li>
+<li>Mene toisella koneella <a href="https://support.microsoft.com/help/15088/">Microsoftin sivulle</a>, joka kertoo asennusmedian tekemisestä, ja lataa työkalu sen kautta. Älä lataa Windowsia mistään muualta.</li>
+<li>Käynnistä työkalu. Valitse kieli ja versio.</li>
+<li>Valitse kohde <strong>USB-muistitikku</strong>. Tarkista aseman kirjain.</li>
+<li>Odota loppuun. Poista tikku Windowsin kautta.</li>
+<li>Merkitse tikku teipillä: "Windows 11" ja päivämäärä.</li>
+</ol>
+<p><strong>Valmis, kun</strong> tikku on valmis ja merkitty.</p>
+<p>Jos koululla on valmis asennustikku, käytä sitä ja harjoittele tekeminen parin kanssa.</p>
+<h2 id="06-asenna-windows-kohta-josta-ei-pääse-takaisin">Kohta, josta ei pääse takaisin</h2>
+<p>Asennusohjelma kysyy kielen, näppäimistön ja lisenssin. Niissä voi painaa takaisin. Sitten tulee ruutu, jossa kysytään, <strong>mihin Windows asennetaan</strong>. Siinä näkyy luettelo levyistä ja niiden osista. Kun painat poista ja hyväksyt, tiedot ovat poissa. Peru-painiketta ei ole.</p>
+<p>Pysähdy siis tässä. Nosta kädet näppäimistöltä. Kysy itseltäsi kolme asiaa: onko kopio avattu tänään, onko tämä oikea kone ja mikä näistä levyistä on oikea?</p>
+<p>Jos luettelossa on <strong>kaksi levyä</strong>, vertaa kokoja. 256 gigatavun levy näkyy noin 238:na, koska kone laskee gigatavut eri tavalla kuin kauppa. Jos ulkoinen levy, jolla Eskon kopio on, on vielä kiinni, sekin näkyy luettelossa. Irrota se ennen asennusta. Silloin väärää levyä ei voi valita.</p>
+<p>Yhdellä levyllä voi olla monta osaa, <strong>osiota</strong>. Pieniä ovat käynnistys ja palautus, suurin on Windows ja tiedostot. Puhtaassa asennuksessa ne kaikki poistetaan siltä levyltä, jolloin jäljelle jää yksi rivi: kohdentamaton tila. Valitse se ja jatka. Windows tekee tarvitsemansa osat itse.</p>
+<p>Sen jälkeen kone kopioi tiedostoja ja käynnistyy muutaman kerran. Kun kone käynnistyy ensimmäisen kerran uudelleen, asennus voi alkaa alusta, jos tikku on yhä kiinni ja kone käynnistyy siltä. Irrota tikku silloin ja käynnistä uudelleen. Mitään ei ole mennyt rikki.</p>
+<p>Laturi pysyy kiinni koko ajan. Jos ruutu on musta useita minuutteja, odota. Microsoft kertoo, että ruutu voi olla mustana jopa yli vartin, kun konetta palautetaan. Kärsimätön virtanapin painallus on tavallinen syy epäonnistumiseen.</p>
+<h2 id="06-asenna-windows-harjoitus-asenna-windows">Harjoitus: Asenna Windows</h2>
+<p>Aikaa kuluu noin 65 minuuttia. Suuri osa on odottamista.</p>
+<ol type="1">
+<li>Kytke laturi. Irrota ulkoinen levy. Kytke asennustikku.</li>
+<li>Käynnistä kone ja avaa käynnistysvalikko. Näppäin on valmistajan mukaan usein <strong>Esc, F9, F12</strong> tai <strong>F2</strong>. Etsi oikea huolto-ohjeesta.</li>
+<li>Valitse tikku.</li>
+<li>Valitse kieli ja näppäimistö: suomi.</li>
+<li>Jos ohjelma kysyy avainta eikä sinulla ole sitä, valitse, että avainta ei ole. Valitse sama versio, joka koneessa oli.</li>
+<li>Valitse mukautettu asennus tai kohta, jossa kerrot, että levyltä poistetaan kaikki.</li>
+<li><strong>Pysähdy levyn valinnassa.</strong> Näytä ruutu opettajalle. Poista osat oikealta levyltä ja valitse kohdentamaton tila.</li>
+<li>Odota. Kirjaa, mitä ruudulla tapahtuu ja milloin.</li>
+<li>Kun Windows kysyy käyttäjää, harjoituskoneeseen tehdään opettajan neuvoma tili. Asiakkaan koneessa asiakas kirjautuu itse.</li>
+</ol>
+<p><strong>Valmis, kun</strong> työpöytä näkyy.</p>
+<p><strong>Jos ohjelma ei löydä levyä</strong>, kirjaa ilmoitus. Syy voi olla irronnut levy tai puuttuva ohjain. Tarkista ensin koneen alkuvalikosta, näkyykö levy siellä.</p>
+<h2 id="06-asenna-windows-harjoitus-viimeistele-ja-palauta-tiedostot">Harjoitus: Viimeistele ja palauta tiedostot</h2>
+<p>Aikaa kuluu noin 47 minuuttia.</p>
+<ol type="1">
+<li>Yhdistä verkkoon ja hae Windowsin päivitykset. Käynnistä uudelleen, kunnes uusia ei tule.</li>
+<li>Avaa <strong>Laitehallinta</strong>. Jos jossakin on keltainen kolmio, hae ohjain valmistajan sivulta mallin nimellä.</li>
+<li>Tarkista Asetuksista, että Windows on aktivoitu.</li>
+<li>Tarkista, että Windowsin suojaus on päällä.</li>
+<li>Kytke kopio ja palauta tiedostot oikeisiin kansioihin. Vertaa määrää.</li>
+<li>Asenna ne ohjelmat, joita asiakas käyttää. Lataa ne tekijän omalta sivulta.</li>
+<li>Kokeile kaikki, mitä mittasit alussa: näppäimet, kamera, ääni ja verkko.</li>
+<li>Irrota kopio ja laita se talteen.</li>
+</ol>
+<p><strong>Valmis, kun</strong> päivityksiä ei ole jäljellä, Laitehallinnassa ei ole varoituksia ja tiedostojen määrä täsmää.</p>
+<details><summary>Mallivastaus: mitä kirjataan</summary>
+<p>"Windows 11 Home asennettu puhtaasti 15.1. klo 12.40. Aktivoitu. Päivitykset haettu, 0 jäljellä. Ohjain asennettu: langaton verkko, valmistajan sivulta. Tiedostoja palautettu 3 412, sama määrä kuin kopiossa. Kopio säilytetään 30 päivää asiakkaan luvalla."</p>
+</details>
+
+<h2 id="06-asenna-windows-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="0"><legend>Levyn valinnassa näkyy kaksi levyä. Toinen on ulkoinen levy, jolla kopio on. Mitä teet?</legend><label><input type="radio" name="06-asenna-windows0" value="0"> Irrotan ulkoisen levyn ja jatkan vasta sitten</label><label><input type="radio" name="06-asenna-windows0" value="1"> Valitsen suuremman</label><label><input type="radio" name="06-asenna-windows0" value="2"> Poistan molemmat</label><p class="palaute" hidden aria-live="polite">Kun kopio ei ole kiinni, sitä ei voi poistaa vahingossa.</p></fieldset><fieldset data-o="2"><legend>Asennus alkaa alusta ensimmäisen uudelleenkäynnistyksen jälkeen. Mistä se johtuu todennäköisesti?</legend><label><input type="radio" name="06-asenna-windows1" value="0"> Levy on rikki</label><label><input type="radio" name="06-asenna-windows1" value="1"> Lisenssi puuttuu</label><label><input type="radio" name="06-asenna-windows1" value="2"> Kone käynnistyi uudelleen asennustikulta</label><p class="palaute" hidden aria-live="polite">Irrota tikku ja käynnistä uudelleen.</p></fieldset><fieldset data-o="1"><legend>Kone on vain hidas ja kuuma. Kannattaako Windows asentaa heti puhtaasti?</legend><label><input type="radio" name="06-asenna-windows2" value="0"> Kyllä, se auttaa aina</label><label><input type="radio" name="06-asenna-windows2" value="1"> Ei vielä, tutkin ensin lämmön ja levyn</label><label><input type="radio" name="06-asenna-windows2" value="2"> Kyllä, jos tikku on valmiina</label><p class="palaute" hidden aria-live="polite">Puhdas asennus ei poista pölyä eikä korjaa hidasta levyä.</p></fieldset></div>
+</section><section id="07-perustele-ja-opasta"><h1 id="07-perustele-ja-opasta-luovuta-kone-niin-että-esko-pärjää">Luovuta kone niin, että Esko pärjää</h1>
+<h2 id="07-perustele-ja-opasta-näin-etenet">Näin etenet</h2>
+<p><strong>Aika:</strong> noin 2 tuntia 20 minuuttia. <strong>Tarvitset:</strong> huolletun kannettavan, testitulokset, työtilauksen ja parin, opettajan tai tekoälyn, joka esittää Eskoa.</p>
+<p><strong>Tämän osan jälkeen osaat</strong> tehdä luovutustestin, perustella työn asiakkaan omilla sanoilla ja opettaa häntä niin, että hän onnistuu itse.</p>
+<details class="vt-pieni"><summary>Ammattitaitovaatimukset tässä osassa<span class="vt-rivi"><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Perustelu asiakkaalle</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span></span></summary><ul class="vt-lista"><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Testaus</b> osittain</span><p>Opiskelija testaa laitteen toiminnan ja varmistaa, että se on luovutettavissa asiakkaalle.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Perustelu asiakkaalle</b> osittain</span><p>Opiskelija perustelee asiakkaalle laitteelle tehdyt huoltotoimenpiteet.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Asiakkaan opastus</b> osittain</span><p>Opiskelija opastaa ja tukee asiakasta laitteen käytössä.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li><li><span class="vt vt-osittain"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><b>Dokumentointi</b> osittain</span><p>Opiskelija dokumentoi vian ja suoritetut työt työpaikan käytänteiden mukaisesti.</p><p class="vt-missa">Harjoittelet osaa vaatimuksesta. Teet sen loppuun tehtävässä Eskon kannettava.</p></li></ul></details><aside class="vahv"><strong>Turvallisuusohjeet ovat vahvistamatta.</strong> Asiantuntija ei ole vielä tarkistanut ohjeita akusta, virran irrottamisesta ja kannettavan avaamisesta. Koulun oma ohje vaurioituneesta akusta puuttuu.</aside>
+
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mitä teet</th>
+<th>Aika</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lue: miksi lasku on 78 euroa?</td>
+<td>7 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: luovutustesti</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: perustele kolme kertaa</td>
+<td>30 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Lue: opetettu ja opittu</td>
+<td>6 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Harjoitus: opasta Esko</td>
+<td>35 minuuttia</td>
+</tr>
+<tr class="even">
+<td>Harjoitus: lue oma raporttisi</td>
+<td>22 minuuttia</td>
+</tr>
+<tr class="odd">
+<td>Kertauskysymykset</td>
+<td>5 minuuttia</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tämä osa on valmis, kun</strong> Esko osaa tehdä kolme asiaa itse ja tietää, mistä hän maksoi.</p>
+<h2 id="07-perustele-ja-opasta-miksi-lasku-on-78-euroa">Miksi lasku on 78 euroa?</h2>
+<p>Esko katsoo laskua. Kone näyttää samalta kuin tuodessa. Siihen on mennyt sinulta monta tuntia, mutta hän näkee saman mustan kannen. Miksi hän maksaisi?</p>
+<p><strong>Perusteleminen</strong> tarkoittaa, että yhdistät jokaisen työn johonkin, mitä Esko itse sanoi. Hän ei pyytänyt SSD-levyä. Hän sanoi: "Ehdin keittää kahvit, ennen kuin se aukeaa." Aloita siitä. "Sanoit, että ehdit keittää kahvit. Nyt kone aukeaa noin 20 sekunnissa, koska vaihdoin levyn nopeampaan."</p>
+<p>Kaava on yksinkertainen: <strong>mitä sanoit, mitä löysin, mitä tein, mitä siitä on hyötyä</strong>. Jokaiseen työhön riittää kaksi virkettä. Jos et keksi, mihin asiakkaan huoleen jokin työ liittyy, mieti, olisiko se pitänyt tehdä lainkaan.</p>
+<p>Näytä, älä vain kerro. Kuva pölymatosta on parempi kuin viisi lausetta. Testitaulukossa on kaksi saraketta, ja Esko ymmärtää ne silmäyksellä. Anna hänen myös itse käynnistää kone ja katsoa kelloa.</p>
+<p>Kerro rehellisesti se, mitä et tehnyt. "Akku kestää yhä puoli tuntia. Uusi maksaisi noin 60 euroa. Jos pidät konetta laturissa, sitä ei tarvita." Esko voi päättää myöhemmin, ja hän muistaa, ettet yrittänyt myydä väkisin.</p>
+<p>Kun asiakas kysyy vaikean kysymyksen, älä arvaa. "Kestääkö tämä nyt viisi vuotta?" Et tiedä. Voit sanoa: "En voi luvata sitä. Levy on uusi, mutta muut osat ovat seitsemän vuotta vanhoja. Siksi kuvat kannattaa kopioida joka kuukausi." Vastaus on hyödyllisempi kuin lupaus.</p>
+<p>Vältä sanaa "vain". "Mä vain puhdistin sen" kertoo, ettei työ ollut minkään arvoinen. Sano sen sijaan, mitä teit ja mitä siitä seurasi.</p>
+<h2 id="07-perustele-ja-opasta-harjoitus-luovutustesti">Harjoitus: Luovutustesti</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Luovutustesti tehdään, kun luulet olevasi valmis.</p>
+<ol type="1">
+<li>Ota alun taulukko ja täytä sarake "jälkeen".</li>
+<li>Lisää kolme testiä Eskon omasta päivästä: reseptin haku, kuvien katselu ja sähköposti.</li>
+<li>Anna koneen olla päällä 30 minuuttia. Seuraa lämpöä ja ääntä.</li>
+<li>Sulje kansi, odota viisi minuuttia ja avaa. Herääkö kone?</li>
+<li>Sammuta ja käynnistä kolme kertaa.</li>
+<li>Katso kone ulkoa: sormenjäljet, teipinpalat, ruuvit. Pyyhi se.</li>
+<li>Kirjoita jokaiseen riviin: <strong>luovutetaan</strong>, <strong>korjataan vielä</strong> tai <strong>kerrotaan asiakkaalle</strong>.</li>
+</ol>
+<p><strong>Valmis, kun</strong> yhdelläkään rivillä ei lue "korjataan vielä".</p>
+<p>Jos jokin meni huonommaksi kuin ennen huoltoa, älä luovuta. Palaa viimeisimpään muutokseen.</p>
+<h2 id="07-perustele-ja-opasta-harjoitus-perustele-kolme-kertaa">Harjoitus: Perustele kolme kertaa</h2>
+<p>Aikaa kuluu noin 30 minuuttia. Sama työ selitetään eri ihmisille eri tavalla.</p>
+<ol type="1">
+<li>Kirjoita luettelo kaikesta, mitä teit.</li>
+<li>Kirjoita perustelu <strong>Eskolle</strong>: mitä sanoit, mitä löysin, mitä tein, mitä siitä on hyötyä.</li>
+<li>Kirjoita sama <strong>Eskon tyttärelle</strong>, joka maksaa laskun. Hän on töissä ja lukee viestin puhelimesta. Kolme virkettä.</li>
+<li>Kirjoita sama <strong>seuraavalle huoltajalle</strong>. Nyt saat käyttää ammattisanoja ja lukuja.</li>
+<li>Alleviivaa Eskon tekstistä jokainen sana, jota hän ei käyttäisi itse. Vaihda ne.</li>
+</ol>
+<p><strong>Valmis, kun</strong> kolme tekstiä kertoo saman asian kolmella tavalla.</p>
+<details><summary>Mallivastaus</summary>
+<p><strong>Eskolle:</strong> "Sanoit, että kone on kuuma ja humisee. Sen sisällä oli paksu pölykerros, josta ilma ei päässyt läpi. Puhdistin sen, ja nyt kone pysyy hiljaisena. Pidä se sohvallakin tarjottimen päällä, niin se pysyy viileänä."</p>
+<p><strong>Tyttärelle:</strong> "Isäsi kone on valmis. Jäähdytys puhdistettiin, levy vaihdettiin ja kuvat ovat tallessa kahdessa paikassa. Hinta on sovittu 78 euroa."</p>
+<p><strong>Huoltajalle:</strong> "Tuulettimen rivat puhdistettu, putkea ei irrotettu. Levy vaihdettu, 256 gigatavua. Windows 11 Home, puhdas asennus. Akusta jäljellä 45 prosenttia, ei vaihdettu."</p>
+</details>
+
+<h2 id="07-perustele-ja-opasta-opetettu-ja-opittu">Opetettu ja opittu</h2>
+<p>Näytät Eskolle, miten kuvat kopioidaan. Hän nyökkää ja sanoo: "Joo joo, selvä." Kotona hän istuu koneen edessä eikä muista mitään. Kumman vika se on?</p>
+<p>Nyökkääminen tarkoittaa usein "olet kiltti, en halua vaivata sinua". Opetus onnistui vasta, kun Esko <strong>teki sen itse</strong>. Anna hiiri hänelle heti alussa. Kun sinä teet, hän katsoo. Kun hän tekee, hän oppii.</p>
+<p>Valitse <strong>enintään kolme asiaa</strong>. Muisti täyttyy, ja neljäs työntää ensimmäisen ulos. Mitkä kolme? Ne, jotka suojaavat häntä tai joita hän tarvitsee heti: miten toimia pelottavan ikkunan kanssa, miten kuvat kopioidaan ja mistä kone pysyy viileänä. Muut voi kertoa ensi kerralla.</p>
+<p>Käytä samoja sanoja kuin Esko. Jos hän sanoo selainta "netiksi", sano "netti". Voit opettaa oikean sanan myöhemmin, jos siitä on hyötyä. Nyt tavoitteena on, että hän onnistuu.</p>
+<p>Odota. Kun Esko etsii painiketta, laske hiljaa kymmeneen. Hiljaisuus tuntuu pitkältä sinusta, mutta hän tarvitsee sen. Jos hän jää jumiin, kysy "mitä näet nyt?" ennen kuin osoitat.</p>
+<p>Pyydä lopuksi häntä <strong>opettamaan asia sinulle</strong>. "Näytä minulle, niin kuin en osaisi." Silloin kuulet, mitä hän ymmärsi ja mikä jäi auki. Korjaa paperiohjeesta juuri se kohta.</p>
+<p>Ohje jää kotiin, kun sinä et ole siellä. Siksi siinä on vain ne kolme asiaa, suurella tekstillä ja numeroituna. Kirjoita alas myös, mitä saa kysyä ja keneltä. Moni vanhempi ihminen jättää kysymättä, koska luulee kysymyksen tyhmäksi. Sano siis ääneen, että soittaa saa.</p>
+<h2 id="07-perustele-ja-opasta-harjoitus-opasta-esko">Harjoitus: Opasta Esko</h2>
+<p>Aikaa kuluu noin 35 minuuttia. Pari, opettaja tai joku muu esittää Eskoa. Hän saa tehdä vain sen, mitä ohjaat, ja kysyä, jos sana on outo.</p>
+<ol type="1">
+<li>Valitse kolme asiaa ja kirjoita ne ohjeeksi.</li>
+<li>Anna hiiri Eskolle. Ohjaa puhumalla.</li>
+<li>Kirjaa jokainen kohta, jossa hän pysähtyi yli viideksi sekunniksi.</li>
+<li>Pyydä häntä opettamaan asia sinulle.</li>
+<li>Korjaa ohje.</li>
+<li>Kokeile korjattua ohjetta niin, että olet täysin hiljaa.</li>
+</ol>
+<p>Jos teet yksin, pyydä tekoälyä: "Esitä 68-vuotiasta Eskoa. Ohjaan sinua kopioimaan kuvia ulkoiselle levylle. Kerro, mitä luulet, että minun pitää tehdä, ja kysy jokaisesta sanasta, jota et ymmärrä."</p>
+<p><strong>Valmis, kun</strong> Esko tekee kolme asiaa pelkän paperin avulla.</p>
+<h2 id="07-perustele-ja-opasta-harjoitus-lue-oma-raporttisi">Harjoitus: Lue oma raporttisi</h2>
+<p>Aikaa kuluu noin 22 minuuttia. Kirjoita tai täydennä kannettavan huoltoraportti samalla mallilla kuin konsolin.</p>
+<ol type="1">
+<li>Lue raportti Eskona. Löydätkö kahdessa minuutissa, mitä tehtiin ja mitä sinun pitää tehdä?</li>
+<li>Lue se seuraavana huoltajana. Tiedätkö, mikä osa vaihdettiin, mihin ja milloin?</li>
+<li>Lue se ihmisenä, joka ei pidä sinusta. Mitä väitettä hän epäilisi? Lisää sen viereen testi tai kuva.</li>
+<li>Tarkista, ettei mukana ole salasanaa, palautusavainta, sähköpostia tai yksityisiä kuvia.</li>
+</ol>
+<p><strong>Valmis, kun</strong> raportti kestää kolme lukijaa.</p>
+<h2 id="07-perustele-ja-opasta-kertauskysymykset">Kertauskysymykset</h2>
+<div class="visa"><fieldset data-o="2"><legend>Mikä on paras perustelu Eskolle?</legend><label><input type="radio" name="07-perustele-ja-opasta0" value="0"> Vaihdoin SSD:n, lukunopeus nousi kymmenkertaiseksi</label><label><input type="radio" name="07-perustele-ja-opasta0" value="1"> Mä vain vaihdoin yhden osan</label><label><input type="radio" name="07-perustele-ja-opasta0" value="2"> Sanoit, että ehdit keittää kahvit. Nyt kone aukeaa 20 sekunnissa</label><p class="palaute" hidden aria-live="polite">Se alkaa Eskon omasta huolesta ja päättyy hyötyyn.</p></fieldset><fieldset data-o="0"><legend>Mistä tiedät, että Esko oppi kopioimaan kuvat?</legend><label><input type="radio" name="07-perustele-ja-opasta1" value="0"> Hän teki sen itse ja näytti sen sinulle</label><label><input type="radio" name="07-perustele-ja-opasta1" value="1"> Hän nyökkäsi</label><label><input type="radio" name="07-perustele-ja-opasta1" value="2"> Hän sai ohjeen paperilla</label><p class="palaute" hidden aria-live="polite">Nyökkäys ja paperi eivät vielä kerro osaamisesta.</p></fieldset><fieldset data-o="1"><legend>Esko kysyy, kestääkö kone viisi vuotta. Mitä vastaat?</legend><label><input type="radio" name="07-perustele-ja-opasta2" value="0"> Kestää varmasti</label><label><input type="radio" name="07-perustele-ja-opasta2" value="1"> Sitä en voi luvata. Kerron, mikä on uutta, mikä vanhaa ja miksi kopiot ovat tärkeitä</label><label><input type="radio" name="07-perustele-ja-opasta2" value="2"> En vastaa, koska kysymys on vaikea</label><p class="palaute" hidden aria-live="polite">Rehellinen vastaus auttaa häntä varautumaan.</p></fieldset></div>
+</section><section id="08-arvioitava-eskon-kannettava"><h1 id="08-arvioitava-eskon-kannettava-05-arvioitava-tehtävä-eskon-kannettava">05 Arvioitava tehtävä: Eskon kannettava</h1><p class="vahv"><strong>Tämä osa ei ole vielä luettavissa.</strong> Siinä on ohjeita laitteen avaamisesta, akuista, virran irrottamisesta, juottamisesta tai kytkennän muuttamisesta. Osa avataan, kun asiantuntija on tarkistanut ne.</p></section></main><script>document.querySelectorAll('fieldset').forEach(f=>{const p=f.querySelector('.palaute'),t=p.textContent;f.addEventListener('change',e=>{p.hidden=false;p.textContent=(e.target.value===f.dataset.o?'Oikein. ':'Ei aivan. Mieti uudelleen: ')+t})});</script><footer class="ai-merkinta"><style>.ai-merkinta{clear:both;box-sizing:border-box;width:100%;margin:0;padding:22px 24px;display:flex;justify-content:center;background:none;border:0}.ai-merkinta img{display:block;height:22px;width:99px;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}</style><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJDYWxxdWVfMSIgZGF0YS1uYW1lPSJDYWxxdWUgMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIyMjYgMTM5IDEyNDEgMjc3Ij48ZGVmcz48c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbC1ydWxlOiBldmVub2RkOwogICAgICAgIG9wYWNpdHk6IC41OwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM3Ni42NSw0MTAuNzdoOTM5LjQ4Yzg1LjU1LDAsMTQ1LjU0LTU5Ljk0LDE0NS41NC0xMzMuMmgwYzAtNzMuMjctNTkuOTktMTMzLjIxLTE0NS41NC0xMzMuMjFIMzgxLjY1Yy04NS41NSwwLTE1MC41NCw1OS45NC0xNTAuNTQsMTMzLjJoMGMwLDczLjI2LDY0Ljk5LDEzMy4yLDE1MC41NCwxMzMuMiIvPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTYyNi40NiwzMjUuNjNjLS45MiwwLTEuNzItLjMyLTIuNC0uOTYtLjY5LS42NC0xLjAzLTEuNDYtMS4wMy0yLjQ3di04OS4yNWMwLTEuMDEuMzQtMS44MywxLjAzLTIuNDcuNjktLjY0LDEuNDktLjk2LDIuNC0uOTZoMTIuNzdjMS4zNywwLDIuNC4zNywzLjA5LDEuMS42OS43MywxLjE3LDEuMjgsMS40NCwxLjY1bDI1LjI3LDQ2LjU1LDI1LjU0LTQ2LjU1Yy4xOC0uMzcuNjItLjkxLDEuMy0xLjY1LjY5LS43MywxLjcyLTEuMSwzLjA5LTEuMWgxMi43N2MxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtMTQuMDFjLS45MiwwLTEuNjktLjMyLTIuMzMtLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTU1LjQ3bC0xNy40NCwzMi42OGMtLjQ2LjgyLTEuMDUsMS41Ni0xLjc5LDIuMi0uNzMuNjQtMS42OS45Ni0yLjg4Ljk2aC02LjQ1Yy0xLjE5LDAtMi4xNS0uMzItMi44OC0uOTYtLjczLS42NC0xLjMzLTEuMzctMS43OS0yLjJsLTE3LjQ0LTMyLjY4djU1LjQ3YzAsMS4wMS0uMzIsMS44My0uOTYsMi40Ny0uNjQuNjQtMS40Mi45Ni0yLjMzLjk2aC0xNC4wMVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik03ODQuMjgsMzI3Yy04LjMzLDAtMTUuNTItMS4zNy0yMS41Ni00LjEyLTYuMDQtMi43NS0xMC43Ni02Ljg5LTE0LjE0LTEyLjQzLTMuMzktNS41NC01LjIyLTEyLjUyLTUuNDktMjAuOTQtLjA5LTMuOTMtLjE0LTcuODUtLjE0LTExLjc0cy4wNC03Ljg1LjE0LTExLjg4Yy4yNy04LjI0LDIuMTMtMTUuMTcsNS41Ni0yMC44LDMuNDMtNS42Myw4LjE5LTkuODYsMTQuMjgtMTIuNyw2LjA5LTIuODQsMTMuMi00LjI2LDIxLjM1LTQuMjZzMTUuMTMsMS40MiwyMS4yMSw0LjI2YzYuMDksMi44NCwxMC44Nyw3LjA3LDE0LjM1LDEyLjcsMy40OCw1LjYzLDUuMzEsMTIuNTYsNS40OSwyMC44LjE4LDQuMDMuMjgsNy45OS4yOCwxMS44OHMtLjA5LDcuODEtLjI4LDExLjc0Yy0uMjcsOC40Mi0yLjExLDE1LjQtNS40OSwyMC45NC0zLjM5LDUuNTQtOC4xLDkuNjgtMTQuMTQsMTIuNDMtNi4wNCwyLjc1LTEzLjE4LDQuMTItMjEuNDIsNC4xMlpNNzg0LjI4LDMwOS4yOWM1LjMxLDAsOS42OC0xLjYyLDEzLjExLTQuODgsMy40My0zLjI1LDUuMjQtOC40NCw1LjQyLTE1LjU4LjE4LTQuMDMuMjctNy44LjI3LTExLjMzcy0uMDktNy4yNS0uMjctMTEuMTljLS4wOS00Ljc2LS45Ni04LjY1LTIuNjEtMTEuNjctMS42NS0zLjAyLTMuODItNS4yNC02LjUyLTYuNjYtMi43LTEuNDItNS44NC0yLjEzLTkuNDEtMi4xM3MtNi43My43MS05LjQ3LDIuMTNjLTIuNzUsMS40Mi00LjkyLDMuNjQtNi41Miw2LjY2LTEuNiwzLjAyLTIuNSw2LjkxLTIuNjgsMTEuNjctLjA5LDMuOTQtLjE0LDcuNjctLjE0LDExLjE5cy4wNCw3LjMuMTQsMTEuMzNjLjI3LDcuMTQsMi4xLDEyLjM0LDUuNDksMTUuNTgsMy4zOSwzLjI1LDcuNzgsNC44OCwxMy4xOCw0Ljg4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg1Ni42OSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgzNC40N2M5LjE1LDAsMTYuOCwxLjQ0LDIyLjkzLDQuMzMsNi4xMywyLjg4LDEwLjgyLDcuMDksMTQuMDcsMTIuNjMsMy4yNSw1LjU0LDQuOTYsMTIuMzgsNS4xNSwyMC41My4wOSw0LjAzLjE0LDcuNTUuMTQsMTAuNTdzLS4wNSw2LjUtLjE0LDEwLjQ0Yy0uMjcsOC41MS0xLjk3LDE1LjU2LTUuMDgsMjEuMTUtMy4xMSw1LjU4LTcuNjksOS43My0xMy43MywxMi40My02LjA0LDIuNy0xMy41OSw0LjA1LTIyLjY2LDQuMDVoLTM1LjE1Wk04NzUuMDksMzA3LjkyaDE2LjA3YzQuNTgsMCw4LjMzLS42OSwxMS4yNi0yLjA2LDIuOTMtMS4zNyw1LjEtMy41NSw2LjUyLTYuNTIsMS40Mi0yLjk3LDIuMTctNi44NCwyLjI3LTExLjYuMDktMi42NS4xNi01LjAzLjIxLTcuMTQuMDQtMi4xMS4wNC00LjIxLDAtNi4zMi0uMDUtMi4xLS4xMi00LjQ0LS4yMS03LS4xOC02Ljg3LTEuOTUtMTEuOTItNS4yOS0xNS4xNy0zLjM0LTMuMjUtOC40OS00Ljg4LTE1LjQ1LTQuODhoLTE1LjM4djYwLjY5WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTk2NC42NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAxOCwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2MS4yNGMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3YxMS42N2MwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDMuMjV2MjMuMjFoNDAuNTFjMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTEuNjdjMCwuOTItLjMyLDEuNy0uOTYsMi4zM3MtMS40Ni45Ni0yLjQ3Ljk2aC00MC41MXYzMi41NGMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTQuNTZaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTExMi4yNSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTE2NS41NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2Mi4yYzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ni45NiwyLjQ3djEwLjk5YzAsLjkyLS4zMiwxLjY5LS45NiwyLjMzcy0xLjQ3Ljk2LTIuNDcuOTZoLTQ0LjQ5djIxLjU2aDQxLjQ3YzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ny45NiwyLjQ3djEwLjE2YzAsLjkyLS4zMiwxLjctLjk2LDIuMzMtLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDEuNDd2MjIuMjVoNDUuNTljMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTAuODVjMCwxLjAxLS4zMiwxLjgzLS45NiwyLjQ3LS42NC42NC0xLjQ3Ljk2LTIuNDcuOTZoLTYzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTI2Mi43LDMyNS42M2MtMS4wMSwwLTEuODMtLjMyLTIuNDctLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTg5LjI1YzAtMS4wMS4zMi0xLjgzLjk2LTIuNDcuNjQtLjY0LDEuNDYtLjk2LDIuNDctLjk2aDM0LjQ3YzkuMTUsMCwxNi44LDEuNDQsMjIuOTMsNC4zMyw2LjEzLDIuODgsMTAuODIsNy4wOSwxNC4wNywxMi42MywzLjI1LDUuNTQsNC45NiwxMi4zOCw1LjE1LDIwLjUzLjA5LDQuMDMuMTQsNy41NS4xNCwxMC41N3MtLjA1LDYuNS0uMTQsMTAuNDRjLS4yNyw4LjUxLTEuOTcsMTUuNTYtNS4wOCwyMS4xNS0zLjExLDUuNTgtNy42OSw5LjczLTEzLjczLDEyLjQzLTYuMDQsMi43LTEzLjU5LDQuMDUtMjIuNjYsNC4wNWgtMzUuMTVaTTEyODEuMSwzMDcuOTJoMTYuMDdjNC41OCwwLDguMzMtLjY5LDExLjI2LTIuMDYsMi45My0xLjM3LDUuMS0zLjU1LDYuNTItNi41MiwxLjQyLTIuOTcsMi4xNy02Ljg0LDIuMjctMTEuNi4wOS0yLjY1LjE2LTUuMDMuMjEtNy4xNC4wNC0yLjExLjA0LTQuMjEsMC02LjMyLS4wNS0yLjEtLjEyLTQuNDQtLjIxLTctLjE4LTYuODctMS45NS0xMS45Mi01LjI5LTE1LjE3LTMuMzQtMy4yNS04LjQ5LTQuODgtMTUuNDUtNC44OGgtMTUuMzh2NjAuNjlaIi8+PC9nPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTM0OS45LDM0MWMtLjk4LDAtMS44Ny0uNC0yLjY2LTEuMTktLjgtLjc5LTEuMTktMS42OC0xLjE5LTIuNjYsMC0uNjEuMDYtMS4xNi4xOC0xLjY1bDQzLjE4LTExNy45NmMuMzctMS4zNSwxLjEzLTIuNTQsMi4zLTMuNTgsMS4xNi0xLjA0LDIuNzgtMS41Niw0Ljg3LTEuNTZoMjcuMTljMi4wOCwwLDMuNy41Miw0Ljg3LDEuNTYsMS4xNiwxLjA0LDEuOTMsMi4yNCwyLjMsMy41OGw0Mi45OSwxMTcuOTZjLjI0LjQ5LjM3LDEuMDQuMzcsMS42NSwwLC45OC0uNCwxLjg3LTEuMTksMi42Ni0uOC44LTEuNzUsMS4xOS0yLjg1LDEuMTloLTIyLjZjLTEuODQsMC0zLjIyLS40Ni00LjEzLTEuMzgtLjkyLS45Mi0xLjUtMS43NS0xLjc1LTIuNDhsLTcuMTctMTguNzRoLTQ5LjA2bC02Ljk4LDE4Ljc0Yy0uMjUuNzQtLjgsMS41Ni0xLjY1LDIuNDgtLjg2LjkyLTIuMzMsMS4zOC00LjQxLDEuMzhoLTIyLjZaTTM5My4wOCwyOTEuOTRoMzQuMThsLTE3LjI3LTQ4LjUxLTE2LjksNDguNTFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNDkzLjM5LDM0MWMtMS4zNSwwLTIuNDUtLjQzLTMuMzEtMS4yOS0uODYtLjg2LTEuMjktMS45Ni0xLjI5LTMuMzF2LTExOS40M2MwLTEuMzUuNDMtMi40NSwxLjI5LTMuMzFzMS45Ni0xLjI5LDMuMzEtMS4yOWgyNC42MmMxLjM1LDAsMi40NS40MywzLjMxLDEuMjkuODYuODYsMS4yOSwxLjk2LDEuMjksMy4zMXYxMTkuNDNjMCwxLjM1LS40MywyLjQ1LTEuMjksMy4zMXMtMS45NiwxLjI5LTMuMzEsMS4yOWgtMjQuNjJaIi8+PC9nPjwvc3ZnPg==" width="99" height="22" alt="Sisältöä on muokattu tekoälyllä"></footer></body></html>
