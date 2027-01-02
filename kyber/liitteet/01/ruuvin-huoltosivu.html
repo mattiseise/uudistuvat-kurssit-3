@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruuvi: huollon kirjautuminen</title>
+<!-- Harjoitussivu. Konepaja Ruuvi, tunnukset ja koodit ovat keksittyjä. -->
+<style>
+body{font:18px/1.5 sans-serif;max-width:34rem;margin:3rem auto;padding:0 1rem;color:#1d2530}
+header{background:#20485c;color:#fff;padding:1rem 1.4rem;border-radius:12px}
+label{display:block;margin:1rem 0}input{font:inherit;padding:.5rem;width:100%;box-sizing:border-box}
+button{font:inherit;padding:.6rem 1.4rem}
+#tulos{margin-top:1.2rem;font-weight:bold}
+</style>
+</head>
+<body>
+<header><b>Konepaja Ruuvi</b></header>
+<h1>Huollon kirjautuminen</h1>
+<p>Tämä sivu on vain huoltohenkilöstölle.</p>
+<!-- Muista poistaa ennen julkaisua: testitunnus on huoltaja. Terveisin sivun tekijä -->
+<label>Tunnus <input id="tunnus" autocomplete="off"></label>
+<label>Salasana <input id="salasana" type="password" autocomplete="off"></label>
+<button id="kirjaudu">Kirjaudu</button>
+<p id="tulos" role="status"></p>
+<script>
+document.getElementById('kirjaudu').onclick = function () {
+  var t = document.getElementById('tunnus').value;
+  var s = document.getElementById('salasana').value;
+  // Tarkistetaan salasana tässä, niin palvelinta ei tarvitse muuttaa.
+  if (t === 'huoltaja' && s === 'Mutteri1987') {
+    document.getElementById('tulos').textContent = 'Tervetuloa. Huoltokoodi: RUUVI-' + [7, 4, 1, 9].join('');
+  } else {
+    document.getElementById('tulos').textContent = 'Väärä tunnus tai salasana.';
+  }
+};
+</script>
+</body>
+</html>

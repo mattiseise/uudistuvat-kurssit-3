@@ -1,0 +1,21 @@
+# Ruuvin huoltosivun kirjautumisloki. Keksitty harjoitusaineisto.
+# päivä kello osoite sivu tulos   (200 = kirjautuminen onnistui, 401 = väärä tunnus tai salasana)
+2027-01-11 07:52:10 10.20.30.21 /huolto/kirjaudu 200
+2027-01-11 08:03:44 10.20.30.34 /huolto/kirjaudu 401
+2027-01-11 08:04:02 10.20.30.34 /huolto/kirjaudu 200
+2027-01-11 09:31:15 10.20.30.21 /huolto/kirjaudu 200
+2027-01-11 11:20:37 10.20.30.42 /huolto/kirjaudu 200
+2027-01-11 12:58:09 10.20.30.34 /huolto/kirjaudu 200
+2027-01-11 14:45:51 10.20.30.42 /huolto/kirjaudu 401
+2027-01-11 14:46:20 10.20.30.42 /huolto/kirjaudu 401
+2027-01-11 14:46:49 10.20.30.42 /huolto/kirjaudu 200
+2027-01-11 16:10:03 10.20.30.21 /huolto/kirjaudu 200
+2027-01-12 02:14:07 10.20.30.77 /huolto/kirjaudu 401
+2027-01-12 02:14:09 10.20.30.77 /huolto/kirjaudu 401
+2027-01-12 02:14:11 10.20.30.77 /huolto/kirjaudu 401
+2027-01-12 02:14:13 10.20.30.77 /huolto/kirjaudu 401
+2027-01-12 02:14:15 10.20.30.77 /huolto/kirjaudu 401
+2027-01-12 02:16:40 10.20.30.77 /huolto/kirjaudu 200
+2027-01-12 07:49:33 10.20.30.21 /huolto/kirjaudu 200
+2027-01-12 08:01:12 10.20.30.34 /huolto/kirjaudu 200
+2027-01-12 10:17:28 10.20.30.42 /huolto/kirjaudu 200
