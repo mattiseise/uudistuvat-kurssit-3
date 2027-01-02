@@ -1,3 +1,4 @@
+// Servo saa virran omasta syötöstä. Yhteinen maa (GND).
 #include <Servo.h>
 
 const int NAPPI = 2;
@@ -8,8 +9,8 @@ Servo portti;
 
 void setup() {
   pinMode(NAPPI, INPUT_PULLUP);
+  portti.write(KIINNI);            // aloituskulma ennen kuin moottori herää
   portti.attach(MOOTTORI);
-  portti.write(KIINNI);
 }
 
 void loop() {
@@ -23,5 +24,9 @@ void loop() {
       portti.write(kulma);         // sulkeutuu
       delay(15);
     }
+    while (digitalRead(NAPPI) == LOW) {
+      delay(10);                   // odota, että nappi vapautetaan
+    }
+    delay(30);
   }
 }

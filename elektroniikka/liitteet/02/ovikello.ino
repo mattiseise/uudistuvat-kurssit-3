@@ -13,5 +13,9 @@ void loop() {
     tone(SUMMERI, 523);              // matala ääni
     delay(500);
     noTone(SUMMERI);                 // hiljaa
+    while (digitalRead(NAPPI) == LOW) {
+      delay(10);                     // odota, että nappi vapautetaan
+    }
+    delay(30);
   }
 }
